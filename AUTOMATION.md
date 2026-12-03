@@ -1,0 +1,40 @@
+# Maryland Fur Babies site: rules of record
+
+Static site on GitHub Pages (repo `friendsenemy/marylandfurbabies`, branch `main`, direct commits). Site: https://marylandfurbabies.org
+
+## Property-giving pages (added 2026-12-02)
+
+Source text lives in `content/*.md`. Never edit the generated `index.html` / `index.md` by hand.
+
+1. Edit or add `content/<path-with-__-for-slashes>.md` (front matter: title ≤60 chars, description 120–160, h1, eyebrow, intro, crumb, optional `parent: Name|/url/`, source_page, updated).
+2. Run `python3 tools/build_give.py` (needs `pip install markdown`). It writes `/<path>/index.html` and a matching `/<path>/index.md`, with NGO + WebPage + BreadcrumbList + FAQPage schema built from the text.
+3. Run `python3 tools/check_duplicates.py <new index.html>`. A score of 0.30 or more against any page is a FAIL: rewrite, never noindex.
+4. Add the page to `sitemap.xml`, `sitemap.md`, `llms.txt` and the footer list in `tools/build_give.py`.
+5. After pushing, ping IndexNow (key `924aa19d66a75fb793bc450e38d78881`, key file at the site root).
+
+## Page rules
+
+- Every page opens with `## The short answer`: one self-contained paragraph that answers the page's question and names Maryland Fur Babies and EIN 83-4101673.
+- State or county pages must lead with facts specific to that place (real statute, office, tax or procedure). No shared boilerplate with a place name swapped in.
+- Every factual claim about another organization comes from that organization's own page, with the date checked. No "best", no invented numbers, reviews or testimonials.
+- Never quote a donor a deduction figure. Always say the donor orders and pays for the appraisal.
+- Be honest about when donating is the wrong choice, and that some property is declined.
+- Tax content is general information; keep the "not tax or legal advice" line.
+
+## Privacy and voice (site-wide)
+
+- The organization is the subject ("we feed street cat colonies"). No names of people, no family story, no street address: "Baltimore, Maryland" only.
+- Donation asks never name a suggested amount.
+- The rescue does not take intake, adoption or placement requests online; point people to county animal services.
+- No sponsorship offers.
+
+## Forms and tracking
+
+- The property form posts to FormSubmit and lands in dustin@marylandfurbabies.org. Each page has a unique `source_page`.
+- `assets/give.js` adds where the visitor came from (ad, AI assistant, referring site) to the email subject and hidden fields, and fires a `generate_lead` event. Never send form contents to any tracking tool.
+
+## AI discovery files
+
+- `robots.txt` allows all crawlers and points to `llms.txt` and `sitemap.md`.
+- `llms.txt` must pass the llms.txt validator: only link items inside `##` sections.
+- `.nojekyll` must stay, so the `.md` files are served as plain Markdown.

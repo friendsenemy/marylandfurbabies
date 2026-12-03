@@ -1,0 +1,121 @@
+# Donate real estate and turn it into care for rescued animals.
+
+> Maryland Fur Babies accepts gifts of houses, land and commercial property in any U.S. state. We sell the property and the net proceeds pay for food, vet care and spay/neuter surgeries for stray and abandoned animals.
+
+- Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
+- Web page: https://marylandfurbabies.org/donate-real-estate/
+- Last reviewed: 2026-12-02
+
+## The short answer
+
+You can donate real estate to Maryland Fur Babies by telling us about the property, letting us review the title and the costs, and then signing a deed that transfers it to the charity. Maryland Fur Babies Inc is an IRS-recognized 501(c)(3) public charity (EIN 83-4101673), so a gift of real estate is tax-deductible as allowed by law. We consider houses, vacant land, rentals and commercial buildings in all 50 states, including property with title problems that larger charities turn away. We sell what we accept, and the money goes to animal care.
+
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+
+
+## What you can donate
+
+- **Houses and condos**: lived in, vacant, inherited, or needing work.
+- **Vacant land**: building lots, wooded acreage, farmland and leftover parcels. See [donating land](https://marylandfurbabies.org/donate-land/).
+- **Rental property**: with or without tenants in place.
+- **Commercial property**: storefronts, small office buildings, lots and warehouses.
+- **A share of a property**: if you own part of a property with family or a former partner, ask us. A partial interest can sometimes be donated on its own.
+
+Our non-cash giving program is real estate only right now. If you have a vehicle, boat or other item you want to give, [email us first](mailto:dustin@marylandfurbabies.org) so we can tell you honestly whether we can use it.
+
+## Property with problems is welcome here
+
+Most national charities route property gifts through a processor that only takes real estate with clear title, positive equity and no environmental issues. A lot of real property does not look like that. We will look at:
+
+- **Inherited property where probate was never opened**, or where several heirs each own a piece.
+- **Old liens, judgments or a break in the chain of title** that has kept the property from selling.
+- **Back property taxes**, including property headed toward a tax sale.
+- **Houses that are vacant, damaged or full of belongings.**
+- **Land nobody has visited in years.**
+
+Looking is not the same as accepting. Sometimes the debts on a property are larger than what it can sell for, and taking it would spend the animals' money instead of raising it. When that is the case we tell you quickly and plainly, so you can try another route.
+
+## How a real estate donation works
+
+1. **Tell us about it.** Use the form on this page. An address or parcel number helps, but you can start without one.
+2. **We research the property.** We check ownership, liens, taxes owed and what the property is likely to sell for. This costs you nothing.
+3. **You get a straight answer.** We tell you whether we can accept the gift, what has to be cleared up first, and every cost involved, in writing, before you sign anything.
+4. **You get your appraisal, if you want the deduction.** For real estate worth more than $5,000, the IRS requires a qualified appraisal that you arrange and pay for. The charity is not allowed to do this for you.
+5. **The deed is signed and recorded.** The transfer is handled through a title company or attorney in the state where the property sits. Once the deed records, the property and its carrying costs are no longer yours.
+6. **We send your paperwork.** You receive a written acknowledgment of the gift, and we sign the donee section of IRS Form 8283.
+7. **We sell the property.** The net proceeds fund food, medicine, spay/neuter and emergency vet care.
+
+## What it costs you
+
+Maryland Fur Babies charges no fee to accept a gift of real estate. The costs a donor should expect are:
+
+- **The appraisal**, if you plan to claim a deduction over $5,000. IRS rules say the donor pays for it and the appraiser must be independent of the charity.
+- **Your own tax or legal advice**, which we strongly recommend for a gift this size.
+- **Anything needed to make the property transferable** in its state, such as overdue property taxes that the county requires to be paid before a deed can be recorded. Whether the donor or the charity covers those depends on the numbers, and we settle it in writing before you commit.
+
+## Tax basics for 2026
+
+These are general rules, not tax advice. Confirm your own situation with a tax professional.
+
+- **Deduction amount.** If you have owned the property for more than one year, the deduction is generally its fair market value. If you have owned it one year or less, the deduction is generally limited to what you paid for it.
+- **Capital gains.** Giving appreciated property directly to a charity generally means you do not pay capital gains tax on the appreciation, which you would owe if you sold it first.
+- **Annual limit.** A deduction for appreciated property given to a public charity is generally limited to 30% of your adjusted gross income for the year. Any unused amount can be carried forward for up to five more years.
+- **New in 2026.** Itemizers can now deduct only the part of their total charitable giving that exceeds 0.5% of adjusted gross income, and for taxpayers in the top 37% bracket the tax benefit of itemized deductions is capped at 35%.
+- **Paperwork.** A non-cash gift over $500 is reported on IRS Form 8283. Over $5,000 you need a qualified appraisal, and over $500,000 the appraisal is attached to your return. If the charity sells the property within three years, it reports the sale price to the IRS on Form 8282.
+- **Mortgaged property.** A gift of property that still has a loan on it is treated partly as a sale, which can create taxable gain for the donor. Tell us the balance up front.
+
+IRS sources: [Publication 526, Charitable Contributions](https://www.irs.gov/publications/p526), [Publication 561, Determining the Value of Donated Property](https://www.irs.gov/publications/p561) and [Form 8283](https://www.irs.gov/forms-pubs/about-form-8283).
+
+## When donating is not your best move
+
+We would rather you make the right decision than give us a property you will regret giving.
+
+- **If you need the money**, sell the property. A donation gives you a deduction, not cash.
+- **If you do not itemize deductions**, a real estate gift may give you little or no tax benefit. The new deduction for non-itemizers covers cash gifts only.
+- **If the property is worth a great deal and you want income from it**, ask an estate attorney about a charitable remainder trust, which we do not offer.
+- **If you want to support several charities over time**, a donor-advised fund may fit better. Our [comparison of the ways to donate real estate](https://marylandfurbabies.org/donate-real-estate/options/) walks through each route.
+
+## Who you are giving to
+
+Maryland Fur Babies is a small, family run, grass roots animal rescue based in Maryland with nationwide reach. We feed street cat colonies every day, pay for vaccines and spay/neuter surgeries, and cover emergency vet care for stray, abandoned and neglected animals. We have no paid staff and no office rent.
+
+- IRS-recognized 501(c)(3) public charity since 2019, EIN 83-4101673. Verify us with the [IRS Tax Exempt Organization Search](https://apps.irs.gov/app/eos/).
+- 2026 Platinum Seal of Transparency from [Candid (GuideStar)](https://app.candid.org/profile/9790874/maryland-fur-babies-83-4101673), Candid's highest level.
+- Formal letter of support from a Baltimore City Council member, and approved by the State of Maryland for the Federal Surplus Property Donation Program. See our [press kit](https://marylandfurbabies.org/press.html).
+
+## Common questions
+
+### Can I donate a house to an animal rescue?
+
+Yes. Any 501(c)(3) public charity that is willing to accept real estate can receive a house as a charitable gift, and Maryland Fur Babies accepts them. We review the title and the costs first, you sign a deed transferring the house to the charity, and we sell it and use the net proceeds for animal care.
+
+### Do you accept property outside Maryland?
+
+Yes. We consider property in all 50 states. The deed form, transfer taxes and recording steps follow the rules of the state where the property sits, so each transfer is handled through a title company or attorney there. Our [Maryland guide](https://marylandfurbabies.org/donate-real-estate/maryland/) covers the rules in our home state.
+
+### Will you take a property with back taxes or liens?
+
+We review it. What matters is whether the property can sell for clearly more than what is owed against it. If it can, the gift can usually work. If the debts are larger than the value, we will tell you that and decline.
+
+### How much is my deduction?
+
+We cannot tell you a number, and you should be careful of any charity that does. For real estate worth more than $5,000 the deduction is based on a qualified appraisal that you order from an independent appraiser. Your tax professional applies the limits that fit your return.
+
+### How long does it take?
+
+A property with one owner and clear title can transfer in a few weeks. Probate, several heirs, a mortgage or a title defect takes longer. We tell you which situation you are in after the first review.
+
+### Can I donate property I inherited?
+
+Yes, once you have the legal authority to transfer it. If the estate has not been through probate, or other heirs share ownership, that has to be sorted out first. This is work we are used to, so ask even if the paperwork is a mess.
+
+### What do you do with the property?
+
+We sell it for the best price we can get and use the net proceeds for the animals: food and litter, flea and tick treatment, vaccines, spay/neuter surgeries, emergency vet visits and transport.
+
+### Do you take in animals or handle adoptions?
+
+No. Our rescue work is local and by word of mouth, and we cannot take intake, adoption or placement requests online. If you have found an animal in need, contact your county animal services. Our [pet resources page](https://marylandfurbabies.org/resources.html) explains what to do.
+
+---
+Maryland Fur Babies is a charity, not a tax or legal adviser. General information only.

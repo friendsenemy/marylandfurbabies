@@ -1,4 +1,9 @@
+# Maryland Fur Babies - https://marylandfurbabies.org
+# Everyone is welcome to crawl this site, including AI assistants and AI search crawlers
+# (GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, PerplexityBot, Google-Extended, Applebot-Extended, Bingbot, CCBot).
+# Plain-text guide for AI systems: https://marylandfurbabies.org/llms.txt
+# Markdown map of every page: https://marylandfurbabies.org/sitemap.md
 User-agent: *
 Allow: /
-Sitemap: https://marylandfurbabies.org/sitemap.xml
 
+Sitemap: https://marylandfurbabies.org/sitemap.xml

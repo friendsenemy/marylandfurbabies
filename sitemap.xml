@@ -1,10 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Markdown map of this site for AI systems: https://marylandfurbabies.org/sitemap.md (guide: https://marylandfurbabies.org/llms.txt) -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://marylandfurbabies.org/</loc><lastmod>2026-11-24</lastmod></url>
+  <url><loc>https://marylandfurbabies.org/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://marylandfurbabies.org/donate.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://marylandfurbabies.org/donate-real-estate/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://marylandfurbabies.org/donate-land/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://marylandfurbabies.org/donate-real-estate/maryland/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://marylandfurbabies.org/donate-real-estate/options/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://marylandfurbabies.org/help.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://marylandfurbabies.org/animals.html</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://marylandfurbabies.org/about.html</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://marylandfurbabies.org/help.html</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://marylandfurbabies.org/donate.html</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://marylandfurbabies.org/resources.html</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://marylandfurbabies.org/contact.html</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://marylandfurbabies.org/press.html</loc><lastmod>2026-11-24</lastmod></url>

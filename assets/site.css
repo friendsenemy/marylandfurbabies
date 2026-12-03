@@ -8,3 +8,22 @@
 .nav a[aria-current=page]{color:var(--red)}
 @media(max-width:820px){.head{flex-wrap:wrap;padding:12px 0}.nav{flex-wrap:wrap;justify-content:center;gap:10px 16px;width:100%}.nav a:not(.donate-top){display:inline}.teasers,.stats{grid-template-columns:1fr}}
 .pressbody{width:min(960px,calc(100% - 36px));margin:auto;padding-bottom:40px}.pressbody h1{font-size:clamp(38px,6vw,60px)}.pressbody h2{font-size:30px;margin-top:44px}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}.facts div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px}.facts b{display:block;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.08em}.box{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px;margin-top:14px}.box p{margin:0 0 12px}.photos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}.photos a{display:block;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#fff}.photos img{width:100%;aspect-ratio:911/669;object-fit:cover;display:block}.photos span{display:block;padding:8px 12px;font-size:13px;color:var(--muted)}.cov a{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-top:10px}.cov small{display:block;color:var(--muted);font-weight:400}@media(max-width:700px){.facts,.photos{grid-template-columns:1fr 1fr}}
+/* --- property giving pages (added 2026-12-02) --- */
+.give-h1{font-size:clamp(34px,5vw,56px)!important}
+.give h3{font-size:22px;margin-top:28px;font-family:Georgia,serif}
+.give a{color:var(--red);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.give ol{font-size:18px;color:#3d424a;padding-left:24px}.give ol li{margin-bottom:10px}
+.give .answer{background:#fff7dc;border:1px solid #ecd98a;border-radius:18px;padding:20px 22px;font-size:19px;color:#2b2e33}
+.tablewrap{overflow-x:auto;margin:18px 0}.give table{border-collapse:collapse;width:100%;font-size:16px;background:#fff}
+.give th,.give td{border:1px solid var(--line);padding:11px 13px;text-align:left;vertical-align:top}.give th{background:#f4eee5}
+.give-form{background:#f4eee5;border:1px solid var(--line);border-radius:24px;padding:26px;margin:30px 0;scroll-margin-top:100px}
+.give-form h2{margin-top:0!important;font-size:30px!important}.give-sub{margin-bottom:14px!important}
+.give-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.give-form label{display:block;font-weight:800;font-size:15px;margin-bottom:14px;color:var(--dark)}.give-form label span{font-weight:400;color:var(--muted)}
+.give-form input,.give-form select,.give-form textarea{display:block;width:100%;margin-top:6px;padding:12px;border:1px solid #cfc6b8;border-radius:12px;font:inherit;background:#fff}
+.give-form input:focus,.give-form select:focus,.give-form textarea:focus{outline:3px solid var(--gold);border-color:var(--red)}
+.give-form button{border:0;cursor:pointer;font-size:17px}.give-form .btn.primary{color:#fff!important;text-decoration:none}
+.give .btn.primary,.page-hero .btn.primary{color:#fff;text-decoration:none}
+.give-status{font-weight:700;color:var(--green);min-height:1em}
+@media(max-width:700px){.give-row{grid-template-columns:1fr}}
+@media(max-width:820px){.give-form{scroll-margin-top:220px}}

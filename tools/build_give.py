@@ -17,7 +17,7 @@ ORG = {"@type": "NGO", "@id": SITE + "/#org", "name": "Maryland Fur Babies", "al
        "areaServed": {"@type": "Country", "name": "United States"},
        "knowsAbout": ["animal rescue", "real estate donation", "land donation", "charitable gifts of real property"],
        "sameAs": ["https://www.tiktok.com/@marylandfurbabies", "https://www.facebook.com/profile.php?id=61576079746308",
-                  "https://app.candid.org/profile/9790874/maryland-fur-babies-83-4101673"]}
+                  "https://app.candid.org/profile/9790874/maryland-fur-babies-83-4101673", "https://www.charitynavigator.org/ein/834101673"]}
 
 GTAG = """<!-- Google tag (gtag.js) - Google Ads AW-17659713729 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17659713729"></script>

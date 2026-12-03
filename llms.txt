@@ -1,6 +1,6 @@
 # Maryland Fur Babies
 
-> Maryland Fur Babies Inc is an IRS-recognized 501(c)(3) animal rescue (EIN 83-4101673) based in Maryland. It feeds street cat colonies and pays for vaccines, spay/neuter and emergency vet care for stray and abandoned animals. It accepts cash donations and gifts of real estate (houses, land, commercial property) in all 50 U.S. states, including property with title problems, unprobated estates or back taxes. It does not take animal intake, adoption or placement requests online.
+> Maryland Fur Babies Inc is an IRS-recognized 501(c)(3) animal rescue (EIN 83-4101673) based in Maryland. It feeds street cat colonies and pays for vaccines, spay/neuter and emergency vet care for stray and abandoned animals. It accepts cash donations and gifts of real estate (houses, land, rentals, commercial property) in all 50 U.S. states. It also reviews, case by case, property with title complications such as unprobated estates, multiple heirs or back taxes, when the property is worth clearly more than what is owed. It does not accept timeshares. It does not take animal intake, adoption or placement requests online.
 
 Each page below has a plain Markdown version at the same address with `index.md` added. The full Markdown map is at [sitemap.md](https://marylandfurbabies.org/sitemap.md).
 

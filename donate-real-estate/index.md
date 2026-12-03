@@ -8,7 +8,7 @@
 
 ## The short answer
 
-You can donate real estate to Maryland Fur Babies by telling us about the property, letting us review the title and the costs, and then signing a deed that transfers it to the charity. Maryland Fur Babies Inc is an IRS-recognized 501(c)(3) public charity (EIN 83-4101673), so a gift of real estate is tax-deductible as allowed by law. We consider houses, vacant land, rentals and commercial buildings in all 50 states, including property with title problems that larger charities turn away. We sell what we accept, and the money goes to animal care.
+You can donate real estate to Maryland Fur Babies by telling us about the property, letting us review the title and the costs, and then signing a deed that transfers it to the charity. Maryland Fur Babies Inc is an IRS-recognized 501(c)(3) public charity (EIN 83-4101673), so a gift of real estate is tax-deductible as allowed by law. We accept houses, vacant land, rentals and commercial buildings in all 50 states. Property that is paid off and ready to transfer is the simplest gift, and we also review property with title complications that other programs decline. We sell what we accept, and the money goes to animal care.
 
 **Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
 
@@ -19,21 +19,41 @@ You can donate real estate to Maryland Fur Babies by telling us about the proper
 - **Vacant land**: building lots, wooded acreage, farmland and leftover parcels. See [donating land](https://marylandfurbabies.org/donate-land/).
 - **Rental property**: with or without tenants in place.
 - **Commercial property**: storefronts, small office buildings, lots and warehouses.
-- **A share of a property**: if you own part of a property with family or a former partner, ask us. A partial interest can sometimes be donated on its own.
+- **A share of a property**: if you own part of a valuable property with family or a former partner, ask us. A partial interest can sometimes be donated on its own.
 
 Our non-cash giving program is real estate only right now. If you have a vehicle, boat or other item you want to give, [email us first](mailto:dustin@marylandfurbabies.org) so we can tell you honestly whether we can use it.
 
-## Property with problems is welcome here
+## The gifts that do the most good
 
-Most national charities route property gifts through a processor that only takes real estate with clear title, positive equity and no environmental issues. A lot of real property does not look like that. We will look at:
+The most valuable gifts are ordinary ones: property with real equity that an owner no longer needs.
+
+- **A paid-off home** you are moving out of, downsizing from, or have inherited.
+- **A rental you are tired of managing**, where selling would mean a large capital gains bill.
+- **Investment land or a second home** that has gone up in value over the years.
+- **A commercial building or lot** from a business that has closed or moved.
+- **Property in an estate or trust** that the family would rather give than divide.
+
+For owners like these, giving the property can end the upkeep, avoid tax on the gain and fund a great deal of animal care in one step.
+
+## Property with complications: reviewed case by case
+
+Many charities route property gifts through a processor that only takes real estate with clear title, positive equity and no environmental issues. We do our own title research, so we can also consider property that needs some work before it can be sold:
 
 - **Inherited property where probate was never opened**, or where several heirs each own a piece.
 - **Old liens, judgments or a break in the chain of title** that has kept the property from selling.
-- **Back property taxes**, including property headed toward a tax sale.
-- **Houses that are vacant, damaged or full of belongings.**
-- **Land nobody has visited in years.**
+- **Back property taxes**, when the property is worth clearly more than what is owed.
+- **Houses that are vacant or need repairs.**
 
-Looking is not the same as accepting. Sometimes the debts on a property are larger than what it can sell for, and taking it would spend the animals' money instead of raising it. When that is the case we tell you quickly and plainly, so you can try another route.
+Our rule is simple: the property has to be worth clearly more than the debts against it plus the cost of clearing them up. If it is not, accepting it would spend the animals' money instead of raising it, and we will decline.
+
+## What we do not accept
+
+- **Timeshares.**
+- **Property that owes more than it is worth**, counting mortgages, taxes, liens and dues.
+- **Property with known contamination** or other environmental cleanup liability.
+- **Property the owner has no legal authority to transfer** and no realistic way to get it.
+
+We tell you quickly and plainly either way, so you can try another route.
 
 ## How a real estate donation works
 
@@ -95,7 +115,7 @@ Yes. We consider property in all 50 states. The deed form, transfer taxes and re
 
 ### Will you take a property with back taxes or liens?
 
-We review it. What matters is whether the property can sell for clearly more than what is owed against it. If it can, the gift can usually work. If the debts are larger than the value, we will tell you that and decline.
+We review it. The property has to be worth clearly more than everything owed against it plus the cost of clearing it up. If it is, the gift can usually work. If not, we will tell you that and decline.
 
 ### How much is my deduction?
 

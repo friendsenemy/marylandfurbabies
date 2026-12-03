@@ -35,7 +35,7 @@ This is what Maryland Fur Babies offers. You deal with the charity itself. We re
 
 **Strengths.** One point of contact, and the whole net sale price goes to the cause you chose. A charity doing its own work can choose to take on property with title defects, unprobated estates or back taxes when the numbers support it.
 
-**Limits.** We are a small organization and we decline property where the debts outweigh the value. We do not offer charitable gift annuities or trusts. Details: [how our real estate donations work](/donate-real-estate/).
+**Limits.** We are a small organization. We decline timeshares and any property where the debts and cleanup costs outweigh the value. We do not offer charitable gift annuities or trusts. Details: [how our real estate donations work](/donate-real-estate/).
 
 ## Route 2: a charity that uses a processor
 

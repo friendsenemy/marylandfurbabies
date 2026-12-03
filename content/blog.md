@@ -11,7 +11,7 @@ updated: 2026-12-03
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 5 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 6 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
 
@@ -22,6 +22,10 @@ How it works · 2026-12-03. After a house is donated, the charity almost always 
 ### [Donating real estate before December 31: what actually has to be done.](/blog/donate-real-estate-before-december-31/)
 
 Deadlines · 2026-12-03. What has to be finished by December 31 for a house or land gift to count on this year's tax return, what can wait until spring, and when to stop rushing.
+
+### [Can you donate property to a church?](/blog/donate-property-to-a-church/)
+
+What charities accept · 2026-12-03. A house or land given to a church is deductible like any gift to a public charity, even if the church has no IRS letter. See who must approve it and the forms.
 
 ### [Can you donate a house that still has a mortgage?](/blog/donate-house-with-a-mortgage/)
 

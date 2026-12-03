@@ -90,7 +90,7 @@ IRS sources: [Publication 526, Charitable Contributions](https://www.irs.gov/pub
 
 ## When donating is not your best move
 
-We would rather you make the right decision than give us a property you will regret giving.
+We would rather you make the right decision than give us a property you will regret giving. If your first wish is to give to your own congregation, read [how donating property to a church works](https://marylandfurbabies.org/blog/donate-property-to-a-church/) before you decide.
 
 - **If you need the money**, sell the property. A donation gives you a deduction, not cash.
 - **If you do not itemize deductions**, a real estate gift may give you little or no tax benefit. The new deduction for non-itemizers covers cash gifts only.

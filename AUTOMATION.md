@@ -12,6 +12,15 @@ Source text lives in `content/*.md`. Never edit the generated `index.html` / `in
 4. Add the page to `sitemap.xml`, `sitemap.md`, `llms.txt` and the footer list in `tools/build_give.py`.
 5. After pushing, ping IndexNow (key `924aa19d66a75fb793bc450e38d78881`, key file at the site root).
 
+## State pages
+
+The 50 state pages (Maryland is hand-written) come from `tools/states_a.txt` and `tools/states_b.txt`: one block per state with its own lead, two sections and two questions. To change a state, edit its block, then run `python3 tools/gen_states.py`, `python3 tools/build_give.py`, `python3 tools/update_maps.py` and the duplicate check on every page. Keep the shared closing text short: the highest pair score must stay under 0.25. Only state a transfer-tax rule you have confirmed; otherwise say it is confirmed with the recording office first.
+
+## Getting pages to search engines
+
+- `tools/update_maps.py` rebuilds `sitemap.xml`, `sitemap.md` and the property sections of `llms.txt` from the built pages.
+- `.github/workflows/indexnow.yml` sends every sitemap URL to IndexNow on each push to main (Bing, Copilot and others). Google does not use IndexNow: it reads `sitemap.xml` once the site is verified in Search Console.
+
 ## Page rules
 
 - Every page opens with `## The short answer`: one self-contained paragraph that answers the page's question and names Maryland Fur Babies and EIN 83-4101673.

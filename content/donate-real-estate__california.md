@@ -1,0 +1,39 @@
+---
+title: Donate Real Estate in California | Deed & Tax Rules
+description: A grant deed, a Preliminary Change of Ownership Report and a stated transfer tax exemption. Donate California property to a 501(c)(3) animal rescue.
+h1: Donating real estate in California: what the deed rules require.
+eyebrow: California real estate donations
+intro: A grant deed, a Preliminary Change of Ownership Report and a stated transfer tax exemption. Maryland Fur Babies, a 501(c)(3) animal rescue, accepts California property.
+crumb: California
+parent: Donate real estate|/donate-real-estate/
+source_page: re-california
+updated: 2026-12-03
+---
+
+## The short answer
+
+California real estate is transferred by grant deed and recorded with the County Recorder in one of 58 counties. A Preliminary Change of Ownership Report is filed with the deed, and the documentary transfer tax exemption for a gift has to be written on the deed itself. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts California houses, land and commercial property after a free title review.
+
+[[FORM]]
+
+## The paperwork that travels with a California deed
+
+The Preliminary Change of Ownership Report, form BOE-502-A, tells the county assessor what kind of transfer took place. Without it the recorder adds a fee. Documentary transfer tax is based on consideration, and a true gift has none, but the recorder will not assume that: the deed must declare the exemption. Several cities, including Los Angeles, San Francisco and Oakland, have their own transfer taxes with their own exemption rules.
+
+## Community property and desert parcels
+
+California is a community property state, so a spouse normally signs even if not named on title. The state also has huge numbers of undeveloped desert lots sold decades ago in places such as California City, Salton City, Lake Los Angeles and the Antelope Valley. Some have paved streets and utilities nearby. Many do not, and their value depends heavily on which side of that line they fall.
+
+## Next step
+
+Send the address or parcel number with the form above. We check ownership, taxes and liens at no cost and reply in writing. The federal deduction rules are on our main [real estate donation page](/donate-real-estate/), and other routes are in [six ways to donate real estate, compared](/donate-real-estate/options/).
+
+## Common questions
+
+### Is documentary transfer tax owed when I donate California property?
+
+A gift with no consideration and no loan being taken over is generally exempt, and the exemption is stated on the deed. Property with a mortgage is treated differently.
+
+### Will the property be reassessed?
+
+A transfer to a charity is a change of ownership for property tax purposes. That affects the charity as the new owner, not the donor.

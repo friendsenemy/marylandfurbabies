@@ -1,0 +1,39 @@
+---
+title: Donate Real Estate in Pennsylvania | Deed & Tax Rules
+description: Transfer tax can apply by computed value, so the exclusion is checked first. How to donate a house or land in Pennsylvania to a 501(c)(3) animal rescue.
+h1: Donating real estate in Pennsylvania: what the deed rules require.
+eyebrow: Pennsylvania real estate donations
+intro: Transfer tax can apply by computed value, so the exclusion is checked first. Maryland Fur Babies, a 501(c)(3) animal rescue, accepts Pennsylvania property.
+crumb: Pennsylvania
+parent: Donate real estate|/donate-real-estate/
+source_page: re-pennsylvania
+updated: 2026-12-03
+---
+
+## The short answer
+
+Pennsylvania deeds are recorded with the Recorder of Deeds in each of 67 counties. Pennsylvania's realty transfer tax can be charged on a property's computed value even when no money changes hands, so the exclusion that applies to a gift is confirmed before recording. A Statement of Value is filed whenever a deed claims an exclusion. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Pennsylvania houses, land and commercial property after a free title review.
+
+[[FORM]]
+
+## Statement of Value and local shares
+
+The Realty Transfer Tax Statement of Value, form REV-183, explains the transaction and the exclusion claimed. The tax has a state part and a local part split between the municipality and school district, and Philadelphia and Pittsburgh have higher local rates and their own certification forms. Many counties also require a uniform parcel identifier to be certified on the deed.
+
+## The Poconos and the coal region
+
+In Monroe, Pike, Wayne and Carbon counties, private communities sold tens of thousands of lots to buyers from New York and New Jersey. Nearly all have association dues, and many lots are too wet or rocky for a septic system. In the anthracite and bituminous regions, coal rights were severed long ago and subsidence is a known risk. In Philadelphia, a deed cannot be recorded without a water and tax certification. We check each of these.
+
+## Next step
+
+Send the address or parcel number with the form above. We check ownership, taxes and liens at no cost and reply in writing. The federal deduction rules are on our main [real estate donation page](/donate-real-estate/), and other routes are in [six ways to donate real estate, compared](/donate-real-estate/options/).
+
+## Common questions
+
+### Will transfer tax be owed if I donate Pennsylvania property?
+
+It depends on whether an exclusion applies. We confirm with the county recorder before any deed is signed.
+
+### Can I donate a lot in a Poconos community?
+
+We review them individually. Send the community name, lot number, yearly dues and any amount past due.

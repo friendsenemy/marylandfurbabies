@@ -4,7 +4,7 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/donate-real-estate/
-- Last reviewed: 2026-12-02
+- Last reviewed: 2026-12-03
 
 ## The short answer
 
@@ -15,9 +15,9 @@ You can donate real estate to Maryland Fur Babies by telling us about the proper
 
 ## What you can donate
 
-- **Houses and condos**: lived in, vacant, inherited, or needing work.
+- **Houses and condos**: lived in, vacant, inherited, or needing work. See [donating an inherited house](https://marylandfurbabies.org/donate-inherited-house/).
 - **Vacant land**: building lots, wooded acreage, farmland and leftover parcels. See [donating land](https://marylandfurbabies.org/donate-land/).
-- **Rental property**: with or without tenants in place.
+- **Rental property**: with or without tenants in place. See [donating a rental property](https://marylandfurbabies.org/donate-rental-property/).
 - **Commercial property**: storefronts, small office buildings, lots and warehouses.
 - **A share of a property**: if you own part of a valuable property with family or a former partner, ask us. A partial interest can sometimes be donated on its own.
 
@@ -102,6 +102,12 @@ Maryland Fur Babies is a small, family run, grass roots animal rescue based in M
 - IRS-recognized 501(c)(3) public charity since 2019, EIN 83-4101673. Verify us with the [IRS Tax Exempt Organization Search](https://apps.irs.gov/app/eos/).
 - 2026 Platinum Seal of Transparency from [Candid (GuideStar)](https://app.candid.org/profile/9790874/maryland-fur-babies-83-4101673), Candid's highest level.
 - Formal letter of support from a Baltimore City Council member, and approved by the State of Maryland for the Federal Surplus Property Donation Program. See our [press kit](https://marylandfurbabies.org/press.html).
+
+## Real estate donation rules by state
+
+Deed form, recording office and transfer tax are set by the state where the property sits, not the state where you live. Each guide below covers what that state requires.
+
+[Alabama](https://marylandfurbabies.org/donate-real-estate/alabama/) · [Alaska](https://marylandfurbabies.org/donate-real-estate/alaska/) · [Arizona](https://marylandfurbabies.org/donate-real-estate/arizona/) · [Arkansas](https://marylandfurbabies.org/donate-real-estate/arkansas/) · [California](https://marylandfurbabies.org/donate-real-estate/california/) · [Colorado](https://marylandfurbabies.org/donate-real-estate/colorado/) · [Connecticut](https://marylandfurbabies.org/donate-real-estate/connecticut/) · [Delaware](https://marylandfurbabies.org/donate-real-estate/delaware/) · [Florida](https://marylandfurbabies.org/donate-real-estate/florida/) · [Georgia](https://marylandfurbabies.org/donate-real-estate/georgia/) · [Hawaii](https://marylandfurbabies.org/donate-real-estate/hawaii/) · [Idaho](https://marylandfurbabies.org/donate-real-estate/idaho/) · [Illinois](https://marylandfurbabies.org/donate-real-estate/illinois/) · [Indiana](https://marylandfurbabies.org/donate-real-estate/indiana/) · [Iowa](https://marylandfurbabies.org/donate-real-estate/iowa/) · [Kansas](https://marylandfurbabies.org/donate-real-estate/kansas/) · [Kentucky](https://marylandfurbabies.org/donate-real-estate/kentucky/) · [Louisiana](https://marylandfurbabies.org/donate-real-estate/louisiana/) · [Maine](https://marylandfurbabies.org/donate-real-estate/maine/) · [Maryland](https://marylandfurbabies.org/donate-real-estate/maryland/) · [Massachusetts](https://marylandfurbabies.org/donate-real-estate/massachusetts/) · [Michigan](https://marylandfurbabies.org/donate-real-estate/michigan/) · [Minnesota](https://marylandfurbabies.org/donate-real-estate/minnesota/) · [Mississippi](https://marylandfurbabies.org/donate-real-estate/mississippi/) · [Missouri](https://marylandfurbabies.org/donate-real-estate/missouri/) · [Montana](https://marylandfurbabies.org/donate-real-estate/montana/) · [Nebraska](https://marylandfurbabies.org/donate-real-estate/nebraska/) · [Nevada](https://marylandfurbabies.org/donate-real-estate/nevada/) · [New Hampshire](https://marylandfurbabies.org/donate-real-estate/new-hampshire/) · [New Jersey](https://marylandfurbabies.org/donate-real-estate/new-jersey/) · [New Mexico](https://marylandfurbabies.org/donate-real-estate/new-mexico/) · [New York](https://marylandfurbabies.org/donate-real-estate/new-york/) · [North Carolina](https://marylandfurbabies.org/donate-real-estate/north-carolina/) · [North Dakota](https://marylandfurbabies.org/donate-real-estate/north-dakota/) · [Ohio](https://marylandfurbabies.org/donate-real-estate/ohio/) · [Oklahoma](https://marylandfurbabies.org/donate-real-estate/oklahoma/) · [Oregon](https://marylandfurbabies.org/donate-real-estate/oregon/) · [Pennsylvania](https://marylandfurbabies.org/donate-real-estate/pennsylvania/) · [Rhode Island](https://marylandfurbabies.org/donate-real-estate/rhode-island/) · [South Carolina](https://marylandfurbabies.org/donate-real-estate/south-carolina/) · [South Dakota](https://marylandfurbabies.org/donate-real-estate/south-dakota/) · [Tennessee](https://marylandfurbabies.org/donate-real-estate/tennessee/) · [Texas](https://marylandfurbabies.org/donate-real-estate/texas/) · [Utah](https://marylandfurbabies.org/donate-real-estate/utah/) · [Vermont](https://marylandfurbabies.org/donate-real-estate/vermont/) · [Virginia](https://marylandfurbabies.org/donate-real-estate/virginia/) · [Washington](https://marylandfurbabies.org/donate-real-estate/washington/) · [Washington DC](https://marylandfurbabies.org/donate-real-estate/district-of-columbia/) · [West Virginia](https://marylandfurbabies.org/donate-real-estate/west-virginia/) · [Wisconsin](https://marylandfurbabies.org/donate-real-estate/wisconsin/) · [Wyoming](https://marylandfurbabies.org/donate-real-estate/wyoming/)
 
 ## Common questions
 

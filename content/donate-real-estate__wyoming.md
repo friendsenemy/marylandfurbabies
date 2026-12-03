@@ -1,0 +1,39 @@
+---
+title: Donate Real Estate in Wyoming | Deed & Tax Rules
+description: No transfer tax, no income tax, and a confidential Statement of Consideration. How to donate a house or land in Wyoming to a 501(c)(3) animal rescue.
+h1: Donating real estate in Wyoming: what the deed rules require.
+eyebrow: Wyoming real estate donations
+intro: No transfer tax, no income tax, and a confidential Statement of Consideration. Maryland Fur Babies, a 501(c)(3) animal rescue, accepts Wyoming property.
+crumb: Wyoming
+parent: Donate real estate|/donate-real-estate/
+source_page: re-wyoming
+updated: 2026-12-03
+---
+
+## The short answer
+
+Wyoming deeds are recorded with the County Clerk in each of 23 counties. Wyoming has no real estate transfer tax and no state income tax. A Statement of Consideration is filed with most deeds and kept confidential. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Wyoming houses, land and commercial property after a free title review.
+
+[[FORM]]
+
+## Straightforward recording
+
+A Wyoming deed needs an acknowledged signature and a legal description, and for married owners a release of homestead rights by the spouse. With no transfer tax and few forms, the recording itself is quick. Valuation takes more care, because prices are not public.
+
+## Forty-acre tracts and mineral estates
+
+Wyoming ranches were subdivided into 35 and 40 acre parcels and marketed nationally, especially in Sweetwater, Carbon, Albany and Fremont counties. Many have no well, no power and only a two-track for access, and some are landlocked inside a checkerboard of federal sections. Minerals in Wyoming are frequently owned apart from the surface, sometimes by the federal government. A producing mineral interest has its own value and can be given separately.
+
+## Next step
+
+Send the address or parcel number with the form above. We check ownership, taxes and liens at no cost and reply in writing. The federal deduction rules are on our main [real estate donation page](/donate-real-estate/), and other routes are in [six ways to donate real estate, compared](/donate-real-estate/options/).
+
+## Common questions
+
+### Does Wyoming tax a deed transfer?
+
+No. There is no transfer tax and no state income tax.
+
+### Can I donate a 40 acre Wyoming parcel I bought sight unseen?
+
+We will review it. Legal access and taxes owed are what we check first.

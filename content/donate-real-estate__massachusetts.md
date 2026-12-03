@@ -1,0 +1,39 @@
+---
+title: Donate Real Estate in Massachusetts | Deed & Tax Rules
+description: Recorded land or registered land, and a municipal lien certificate to show taxes are paid. Donate Massachusetts property to a 501(c)(3) animal rescue.
+h1: Donating real estate in Massachusetts: what the deed rules require.
+eyebrow: Massachusetts real estate donations
+intro: Recorded land or registered land, and a municipal lien certificate to show taxes are paid. Maryland Fur Babies, a 501(c)(3) animal rescue, accepts Massachusetts property.
+crumb: Massachusetts
+parent: Donate real estate|/donate-real-estate/
+source_page: re-massachusetts
+updated: 2026-12-03
+---
+
+## The short answer
+
+Massachusetts has 21 registry of deeds districts, and each registry holds two kinds of title. Recorded land works the way it does in most states. Registered land has a certificate of title issued through the Land Court, and documents must be approved by that system before they are accepted. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Massachusetts houses, land and commercial property after a free title review.
+
+[[FORM]]
+
+## Finding out which kind you have
+
+Your deed tells you. A book and page reference means recorded land. A certificate number and document number mean registered land, where even small errors in a name or description will stop a filing. Some properties are part one and part the other. Massachusetts charges excise stamps on consideration, so a true gift owes none. Attorneys customarily handle transfers.
+
+## Municipal charges and septic rules
+
+Buyers and title examiners rely on a municipal lien certificate from the city or town collector, which lists unpaid real estate taxes, water and sewer bills and betterments. For a house with a septic system, Title 5 of the state environmental code requires an inspection around the time of most transfers, and a failed system can cost tens of thousands of dollars to replace. We ask about septic early for that reason.
+
+## Next step
+
+Send the address or parcel number with the form above. We check ownership, taxes and liens at no cost and reply in writing. The federal deduction rules are on our main [real estate donation page](/donate-real-estate/), and other routes are in [six ways to donate real estate, compared](/donate-real-estate/options/).
+
+## Common questions
+
+### Is my Massachusetts property registered land?
+
+If your deed refers to a certificate of title and the Land Court, yes. If it gives only a book and page, it is recorded land.
+
+### Are deed stamps owed on a gift?
+
+No. The excise is based on consideration, and a gift has none.

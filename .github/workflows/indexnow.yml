@@ -1,0 +1,23 @@
+name: Notify search engines
+on:
+  push:
+    branches: [main]
+    paths: ['**.html', 'sitemap.xml']
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wait for GitHub Pages to publish
+        run: sleep 150
+      - name: Send every sitemap URL to IndexNow (Bing, Copilot, Yandex and others)
+        run: |
+          python3 - <<'PY'
+          import re, json, urllib.request
+          urls = re.findall(r'<loc>(.*?)</loc>', open('sitemap.xml').read())
+          body = json.dumps({"host": "marylandfurbabies.org", "key": "924aa19d66a75fb793bc450e38d78881",
+                             "keyLocation": "https://marylandfurbabies.org/924aa19d66a75fb793bc450e38d78881.txt", "urlList": urls}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
+                                       headers={"Content-Type": "application/json; charset=utf-8"})
+          print(len(urls), "URLs ->", urllib.request.urlopen(req).status)
+          PY

@@ -1,0 +1,39 @@
+---
+title: Donate Real Estate in Texas | Deed & Tax Rules
+description: No transfer tax, no income tax, 254 counties, and both spouses sign for homestead. How to donate a house or land in Texas to a 501(c)(3) animal rescue.
+h1: Donating real estate in Texas: what the deed rules require.
+eyebrow: Texas real estate donations
+intro: No transfer tax, no income tax, 254 counties, and both spouses sign for homestead. Maryland Fur Babies, a 501(c)(3) animal rescue, accepts Texas property.
+crumb: Texas
+parent: Donate real estate|/donate-real-estate/
+source_page: re-texas
+updated: 2026-12-03
+---
+
+## The short answer
+
+Texas deeds are recorded with the County Clerk in each of 254 counties, the most of any state. Texas has no real estate transfer tax and no state income tax, and sale prices are not public record. It is a community property state with strong homestead protections. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Texas houses, land and commercial property after a free title review.
+
+[[FORM]]
+
+## Gift deeds, community property and homestead
+
+Texas recognizes a gift deed, and no state form goes with it. If the property is community property or the family homestead, both spouses sign. Texas property taxes are comparatively high, and a tax lien attaches every January 1 for that year, so the current year's taxes are prorated or accounted for when a gift closes. Mineral rights are often reserved by earlier owners, and the deed should say what is being given.
+
+## West Texas acreage and lake lots
+
+Hudspeth County, Culberson County and the desert east of El Paso around Horizon City hold vast grids of five, ten and twenty acre tracts sold to buyers who never saw them. Most have no road, water or power. Around Texas lakes such as Whitney, Granbury and Livingston, older subdivisions have small lots with association fees. Value in both cases depends on access and what similar lots have sold for.
+
+## Next step
+
+Send the address or parcel number with the form above. We check ownership, taxes and liens at no cost and reply in writing. The federal deduction rules are on our main [real estate donation page](/donate-real-estate/), and other routes are in [six ways to donate real estate, compared](/donate-real-estate/options/).
+
+## Common questions
+
+### Does Texas tax the transfer of real estate?
+
+No. There is no state or local deed tax in Texas.
+
+### Can I donate land in Hudspeth County?
+
+We will review it. Prices there are low, so the taxes owed and legal access decide whether it works.

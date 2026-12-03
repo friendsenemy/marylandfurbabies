@@ -1,0 +1,39 @@
+---
+title: Donate Real Estate in Tennessee | Deed & Tax Rules
+description: An oath of value on every deed, and no state income tax. How to donate a house or land in Tennessee to a 501(c)(3) animal rescue.
+h1: Donating real estate in Tennessee: what the deed rules require.
+eyebrow: Tennessee real estate donations
+intro: An oath of value on every deed, and no state income tax. Maryland Fur Babies, a 501(c)(3) animal rescue, accepts Tennessee property.
+crumb: Tennessee
+parent: Donate real estate|/donate-real-estate/
+source_page: re-tennessee
+updated: 2026-12-03
+---
+
+## The short answer
+
+Tennessee deeds are recorded with the Register of Deeds in each of 95 counties. Every deed carries a sworn statement of the consideration or the value of the property, whichever is greater, and the recordation tax is figured from that statement. Tennessee has no state income tax. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Tennessee houses, land and commercial property after a free title review.
+
+[[FORM]]
+
+## The oath of value
+
+Because Tennessee's tax looks at value and not only at what was paid, a gift does not automatically avoid it. The statute lists exemptions, and whether one covers a transfer to a charity is confirmed with the register of deeds before the deed is signed. The deed also has to name its preparer and give the owner's address and the parcel number.
+
+## Plateau and lake communities
+
+The Cumberland Plateau and East Tennessee lakes are home to large planned communities, among them Fairfield Glade, Lake Tansi, Tellico Village and Cumberland Lakes. Lots were sold through vacation promotions for decades, and each one carries monthly or annual dues. Resale prices for unimproved lots in some of these communities are very low. We compare the dues and any arrears with real sale prices before accepting one.
+
+## Next step
+
+Send the address or parcel number with the form above. We check ownership, taxes and liens at no cost and reply in writing. The federal deduction rules are on our main [real estate donation page](/donate-real-estate/), and other routes are in [six ways to donate real estate, compared](/donate-real-estate/options/).
+
+## Common questions
+
+### Is recordation tax owed on a gift in Tennessee?
+
+It may be, because the tax is tied to value. We check the exemptions with the county register first.
+
+### Can I donate a Fairfield Glade or Tellico Village lot?
+
+We review each one. Send the lot number, current dues and any balance owed.

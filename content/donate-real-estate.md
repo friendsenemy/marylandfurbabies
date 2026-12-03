@@ -6,7 +6,7 @@ eyebrow: Donate real estate
 intro: Maryland Fur Babies accepts gifts of houses, land and commercial property in any U.S. state. We sell the property and the net proceeds pay for food, vet care and spay/neuter surgeries for stray and abandoned animals.
 crumb: Donate real estate
 source_page: re-pillar
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 ## The short answer
@@ -17,9 +17,9 @@ You can donate real estate to Maryland Fur Babies by telling us about the proper
 
 ## What you can donate
 
-- **Houses and condos**: lived in, vacant, inherited, or needing work.
+- **Houses and condos**: lived in, vacant, inherited, or needing work. See [donating an inherited house](/donate-inherited-house/).
 - **Vacant land**: building lots, wooded acreage, farmland and leftover parcels. See [donating land](/donate-land/).
-- **Rental property**: with or without tenants in place.
+- **Rental property**: with or without tenants in place. See [donating a rental property](/donate-rental-property/).
 - **Commercial property**: storefronts, small office buildings, lots and warehouses.
 - **A share of a property**: if you own part of a valuable property with family or a former partner, ask us. A partial interest can sometimes be donated on its own.
 
@@ -104,6 +104,12 @@ Maryland Fur Babies is a small, family run, grass roots animal rescue based in M
 - IRS-recognized 501(c)(3) public charity since 2019, EIN 83-4101673. Verify us with the [IRS Tax Exempt Organization Search](https://apps.irs.gov/app/eos/).
 - 2026 Platinum Seal of Transparency from [Candid (GuideStar)](https://app.candid.org/profile/9790874/maryland-fur-babies-83-4101673), Candid's highest level.
 - Formal letter of support from a Baltimore City Council member, and approved by the State of Maryland for the Federal Surplus Property Donation Program. See our [press kit](/press.html).
+
+## Real estate donation rules by state
+
+Deed form, recording office and transfer tax are set by the state where the property sits, not the state where you live. Each guide below covers what that state requires.
+
+[Alabama](/donate-real-estate/alabama/) · [Alaska](/donate-real-estate/alaska/) · [Arizona](/donate-real-estate/arizona/) · [Arkansas](/donate-real-estate/arkansas/) · [California](/donate-real-estate/california/) · [Colorado](/donate-real-estate/colorado/) · [Connecticut](/donate-real-estate/connecticut/) · [Delaware](/donate-real-estate/delaware/) · [Florida](/donate-real-estate/florida/) · [Georgia](/donate-real-estate/georgia/) · [Hawaii](/donate-real-estate/hawaii/) · [Idaho](/donate-real-estate/idaho/) · [Illinois](/donate-real-estate/illinois/) · [Indiana](/donate-real-estate/indiana/) · [Iowa](/donate-real-estate/iowa/) · [Kansas](/donate-real-estate/kansas/) · [Kentucky](/donate-real-estate/kentucky/) · [Louisiana](/donate-real-estate/louisiana/) · [Maine](/donate-real-estate/maine/) · [Maryland](/donate-real-estate/maryland/) · [Massachusetts](/donate-real-estate/massachusetts/) · [Michigan](/donate-real-estate/michigan/) · [Minnesota](/donate-real-estate/minnesota/) · [Mississippi](/donate-real-estate/mississippi/) · [Missouri](/donate-real-estate/missouri/) · [Montana](/donate-real-estate/montana/) · [Nebraska](/donate-real-estate/nebraska/) · [Nevada](/donate-real-estate/nevada/) · [New Hampshire](/donate-real-estate/new-hampshire/) · [New Jersey](/donate-real-estate/new-jersey/) · [New Mexico](/donate-real-estate/new-mexico/) · [New York](/donate-real-estate/new-york/) · [North Carolina](/donate-real-estate/north-carolina/) · [North Dakota](/donate-real-estate/north-dakota/) · [Ohio](/donate-real-estate/ohio/) · [Oklahoma](/donate-real-estate/oklahoma/) · [Oregon](/donate-real-estate/oregon/) · [Pennsylvania](/donate-real-estate/pennsylvania/) · [Rhode Island](/donate-real-estate/rhode-island/) · [South Carolina](/donate-real-estate/south-carolina/) · [South Dakota](/donate-real-estate/south-dakota/) · [Tennessee](/donate-real-estate/tennessee/) · [Texas](/donate-real-estate/texas/) · [Utah](/donate-real-estate/utah/) · [Vermont](/donate-real-estate/vermont/) · [Virginia](/donate-real-estate/virginia/) · [Washington](/donate-real-estate/washington/) · [Washington DC](/donate-real-estate/district-of-columbia/) · [West Virginia](/donate-real-estate/west-virginia/) · [Wisconsin](/donate-real-estate/wisconsin/) · [Wyoming](/donate-real-estate/wyoming/)
 
 ## Common questions
 

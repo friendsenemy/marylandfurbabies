@@ -24,6 +24,18 @@ A Hawaii parcel may be in either system, and some are in both. Land Court proper
 
 The Puna and Ka'u districts of Hawaii Island contain enormous subdivisions laid out in the 1960s, including Hawaiian Paradise Park, Hawaiian Acres, Orchidland and Hawaiian Ocean View Estates. Many lots rely on catchment water and unpaved private roads, and some lie in lava hazard zones 1 and 2, where insurance and financing are hard to get. Those facts set the price.
 
+## Leasehold condos and maintenance fees
+
+A large number of Honolulu condominiums are leasehold. The owner holds the apartment but rents the land under it, and when the lease runs short the unit becomes hard to finance and hard to sell. Monthly maintenance fees in older towers can exceed what the unit would rent for. Each county also taxes property by class, and a unit used for short-term rental is taxed at a higher rate than one a resident lives in. We look at all three before answering.
+
+## Hawaii at a glance
+
+| | |
+|---|---|
+| Where deeds are kept | 5 counties |
+| State income tax | Yes |
+| Community property state | No |
+
 ## Next step
 
 Send the address or parcel number with the form above. We check ownership, taxes and liens at no cost and reply in writing. The federal deduction rules are on our main [real estate donation page](/donate-real-estate/), and other routes are in [six ways to donate real estate, compared](/donate-real-estate/options/).
@@ -37,3 +49,7 @@ No. We do not accept timeshares in any state.
 ### Can I donate a Big Island lot in a lava zone?
 
 We will review it. Send the tax map key number. Lots in zones 1 and 2 sell for much less than similar lots elsewhere.
+
+### Can I donate a leasehold condo in Honolulu?
+
+We will review it. The years left on the lease and the lease rent decide the value. Some leasehold units have little resale value and we will say so plainly.

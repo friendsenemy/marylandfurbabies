@@ -24,6 +24,18 @@ Texas recognizes a gift deed, and no state form goes with it. If the property is
 
 Hudspeth County, Culberson County and the desert east of El Paso around Horizon City hold vast grids of five, ten and twenty acre tracts sold to buyers who never saw them. Most have no road, water or power. Around Texas lakes such as Whitney, Granbury and Livingston, older subdivisions have small lots with association fees. Value in both cases depends on access and what similar lots have sold for.
 
+## Appraisal districts, MUD taxes and ag valuation
+
+Texas has no income tax and relies on property tax. Each county has a central appraisal district that sets values, and several taxing units bill against them. Newer subdivisions often sit in a municipal utility district or public improvement district that adds its own tax or assessment. Rural land is commonly under agricultural valuation, and a change of use brings a rollback covering the previous three years. Tax foreclosure sales are held on the first Tuesday of the month.
+
+## Texas at a glance
+
+| | |
+|---|---|
+| Where deeds are kept | 254 counties |
+| State income tax | None, so there is no state deduction for a gift |
+| Community property state | Yes |
+
 ## Next step
 
 Send the address or parcel number with the form above. We check ownership, taxes and liens at no cost and reply in writing. The federal deduction rules are on our main [real estate donation page](/donate-real-estate/), and other routes are in [six ways to donate real estate, compared](/donate-real-estate/options/).
@@ -37,3 +49,7 @@ No. There is no state or local deed tax in Texas.
 ### Can I donate land in Hudspeth County?
 
 We will review it. Prices there are low, so the taxes owed and legal access decide whether it works.
+
+### My Texas land has an ag valuation. Will donating it trigger rollback taxes?
+
+A change of use triggers rollback, not the transfer alone. We check with the appraisal district before anything is signed.

@@ -21,6 +21,18 @@ The Certificate of Real Estate Value, form PT-56, reports the terms of the trans
 
 East River gifts are mostly cropland and small-town houses. West River, they are grazing land and Black Hills cabin lots around Custer, Hill City and Lead. South Dakota also contains nine reservations. Land held in trust by the federal government for a tribe or an individual cannot be transferred by an ordinary deed and requires Bureau of Indian Affairs approval, while fee land inside reservation boundaries transfers normally. We confirm which you have.
 
+## Tax certificates in December
+
+South Dakota county treasurers sell tax certificates on unpaid property taxes on the third Monday of December. The holder can start tax deed proceedings three years after the sale for property inside a municipality and four years after for property outside one. Around Sioux Falls and Rapid City, houses and lots sell readily. In the Black Hills, cabin sites in Custer, Lawrence and Pennington counties depend on year-round road access and on whether a road district maintains the route.
+
+## South Dakota at a glance
+
+| | |
+|---|---|
+| Where deeds are kept | 66 counties |
+| State income tax | None, so there is no state deduction for a gift |
+| Community property state | No |
+
 ## Next step
 
 Send the address or parcel number with the form above. We check ownership, taxes and liens at no cost and reply in writing. The federal deduction rules are on our main [real estate donation page](https://marylandfurbabies.org/donate-real-estate/), and other routes are in [six ways to donate real estate, compared](https://marylandfurbabies.org/donate-real-estate/options/).
@@ -34,6 +46,10 @@ South Dakota has no personal income tax, so only the federal deduction applies.
 ### Can I donate a Black Hills cabin lot?
 
 Yes, it can be reviewed. Tell us about road maintenance, water and whether the lot sits inside the national forest boundary.
+
+### A tax certificate was sold on my South Dakota land. How long do I have?
+
+Three years from the sale if the land is in a town, four if it is not. Redeem through the county treasurer before then.
 
 ---
 Maryland Fur Babies is a charity, not a tax or legal adviser. General information only.

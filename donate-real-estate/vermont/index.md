@@ -21,6 +21,18 @@ Vermont's property transfer tax return also collects information for land use an
 
 Farm and forest land enrolled in Vermont's Use Value Appraisal program is taxed at a low rate. If it is developed or withdrawn, a land use change tax is owed, and a new owner must file to keep the land enrolled. Vermont also has many seasonal camps and second homes, some on class 4 town roads that are not plowed or maintained. Road class, septic permit status and enrollment are the three things we check on Vermont land.
 
+## Act 250, wastewater permits and town tax sales
+
+Vermont regulates land more closely than most states. Act 250 requires a state permit for larger developments and subdivisions, and nearly every new lot needs a state wastewater and water supply permit before it can be built on. A parcel divided years ago without one may not be buildable as it stands. Towns collect their own taxes and hold their own tax sales, and the owner has one year after the sale to redeem.
+
+## Vermont at a glance
+
+| | |
+|---|---|
+| Where deeds are kept | 14 counties; deeds recorded in about 250 towns |
+| State income tax | Yes |
+| Community property state | No |
+
 ## Next step
 
 Send the address or parcel number with the form above. We check ownership, taxes and liens at no cost and reply in writing. The federal deduction rules are on our main [real estate donation page](https://marylandfurbabies.org/donate-real-estate/), and other routes are in [six ways to donate real estate, compared](https://marylandfurbabies.org/donate-real-estate/options/).
@@ -34,6 +46,10 @@ In the town clerk's office of the town where the land lies.
 ### Will my land stay in current use after I donate it?
 
 Only if the new owner applies to continue it. Otherwise the change tax can apply.
+
+### My Vermont town sold my property at a tax sale. Can I still donate it?
+
+Yes, if you redeem within one year by paying the sale price plus interest. Tell us the town and the sale date.
 
 ---
 Maryland Fur Babies is a charity, not a tax or legal adviser. General information only.

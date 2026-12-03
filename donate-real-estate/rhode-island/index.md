@@ -21,6 +21,18 @@ Unpaid taxes, water and sewer charges are confirmed with a municipal lien certif
 
 Rhode Island gifts usually fall into two groups. Shore property in places such as Narragansett, Westerly and Tiverton is valuable but governed by coastal buffer and septic rules administered by the Coastal Resources Management Council. Older multifamily houses in Providence, Pawtucket, Central Falls and Woonsocket raise questions about lead paint compliance and housing code violations. We ask about both.
 
+## City and town tax sales, and lead rules for rentals
+
+Rhode Island cities and towns hold their own tax sales, and water and sewer charges can be sold the same way. The buyer receives a tax title, and after one year may petition the Superior Court to foreclose the owner's right to redeem. Providence, Pawtucket and Woonsocket have many older multi-family houses, and state law requires landlords of pre-1978 rentals to meet lead hazard standards. A buyer of such a building will ask for its lead certificate.
+
+## Rhode Island at a glance
+
+| | |
+|---|---|
+| Where deeds are kept | 5 counties; deeds recorded in 39 cities and towns |
+| State income tax | Yes |
+| Community property state | No |
+
 ## Next step
 
 Send the address or parcel number with the form above. We check ownership, taxes and liens at no cost and reply in writing. The federal deduction rules are on our main [real estate donation page](https://marylandfurbabies.org/donate-real-estate/), and other routes are in [six ways to donate real estate, compared](https://marylandfurbabies.org/donate-real-estate/options/).
@@ -34,6 +46,10 @@ At the city or town clerk's office in the municipality where the property sits.
 ### I live in another state. Can I still donate Rhode Island property?
 
 Yes. A nonresident affidavit is part of the paperwork.
+
+### My Rhode Island property was sold at a tax sale. Can I donate it?
+
+Yes, if you redeem before the court forecloses your right. The buyer can file after one year, so tell us the sale date.
 
 ---
 Maryland Fur Babies is a charity, not a tax or legal adviser. General information only.

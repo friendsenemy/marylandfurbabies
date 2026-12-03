@@ -24,6 +24,18 @@ A true gift is exempt from real estate excise tax, and the affidavit must be sup
 
 Timber and farm land taxed under Washington's designated forest land or open space programs owes compensating tax if it is removed, and a new owner must sign a notice of continuance at the time of transfer to stay in. On the coast, Ocean Shores and other Grays Harbor and Pacific County developments contain thousands of small lots, many limited by wetlands. East of the Cascades, Okanogan and Ferry counties have remote recreational tracts.
 
+## Growth management, wells and the three-year rule
+
+Washington's Growth Management Act directs development into urban growth areas, and outside them counties protect wetlands, steep slopes and stream buffers. A rural lot needs an approved septic design and a legal source of water, and in some basins new household wells are limited. When property taxes are three years delinquent, the county treasurer begins foreclosure. The owner can pay up to the day before the sale. After the sale there is no right to redeem.
+
+## Washington at a glance
+
+| | |
+|---|---|
+| Where deeds are kept | 39 counties |
+| State income tax | None on wages, so there is no state deduction for a gift |
+| Community property state | Yes |
+
 ## Next step
 
 Send the address or parcel number with the form above. We check ownership, taxes and liens at no cost and reply in writing. The federal deduction rules are on our main [real estate donation page](/donate-real-estate/), and other routes are in [six ways to donate real estate, compared](/donate-real-estate/options/).
@@ -37,3 +49,7 @@ Not on a true gift with no debt. The affidavit is filed anyway, with the gift ex
 ### Can I donate an Ocean Shores lot?
 
 We will review it. Wetland status decides whether the lot can be built on and what it will bring.
+
+### My Washington property is three years behind on taxes. What now?
+
+Contact us quickly. The taxes can be paid until the day before the county's sale, and nothing can be done afterward.

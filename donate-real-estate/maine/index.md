@@ -21,6 +21,18 @@ A large share of Maine woodland is enrolled in the Tree Growth Tax Law program, 
 
 Seasonal camps are a Maine tradition, and many sit on private roads maintained by a road association with yearly dues. Some stand on leased land owned by a timber company, in which case the camp is not a real estate gift. About half the state is unorganized territory with no town government, where the state assesses taxes and the Land Use Planning Commission handles zoning.
 
+## Shoreland rules and the 18-month tax lien
+
+Maine towns collect property tax, and when a bill goes unpaid the town records a tax lien certificate at the registry of deeds. That lien forecloses automatically eighteen months after it is filed, with no court case, and the town then owns the property. On the water, state shoreland zoning applies within 250 feet of great ponds, rivers and tidal waters, and it limits clearing, setbacks and expansion of older camps. Island lots add the question of how anyone gets there.
+
+## Maine at a glance
+
+| | |
+|---|---|
+| Where deeds are kept | 16 counties |
+| State income tax | Yes |
+| Community property state | No |
+
 ## Next step
 
 Send the address or parcel number with the form above. We check ownership, taxes and liens at no cost and reply in writing. The federal deduction rules are on our main [real estate donation page](https://marylandfurbabies.org/donate-real-estate/), and other routes are in [six ways to donate real estate, compared](https://marylandfurbabies.org/donate-real-estate/options/).
@@ -34,6 +46,10 @@ Your property tax bill or the town assessor can tell you. It matters, because wi
 ### Can I donate a camp on leased land?
 
 A camp on a land lease is personal property, not real estate. Email us and we will tell you whether we can help.
+
+### My Maine town filed a tax lien on my property. How long do I have?
+
+Eighteen months from the date the lien was recorded. It must be paid before then for you to give the property, so send us the recording date.
 
 ---
 Maryland Fur Babies is a charity, not a tax or legal adviser. General information only.

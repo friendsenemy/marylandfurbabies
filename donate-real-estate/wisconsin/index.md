@@ -21,6 +21,18 @@ The return is required for every conveyance, including those exempt from the tra
 
 A great deal of northern Wisconsin woodland is enrolled in the Managed Forest Law program, which cuts property taxes in return for a long-term forestry commitment. When enrolled land changes hands, the new owner has to file a transfer form with the Department of Natural Resources within 30 days, and withdrawing early brings a tax and fee. Cabins and lake lots are the other common northwoods gift. Shoreland zoning and private septic rules determine what can be built or rebuilt.
 
+## County tax foreclosure and shoreland zoning
+
+Wisconsin counties, and the City of Milwaukee, take tax-delinquent property themselves instead of selling liens to investors. A tax certificate is issued when taxes go unpaid, and in most counties the county can take the property about two years later. On the water, state shoreland standards require most buildings to sit at least 75 feet from the ordinary high-water mark, and older cottages built closer face limits on expansion. Door County and the northern lake counties bring us most of these.
+
+## Wisconsin at a glance
+
+| | |
+|---|---|
+| Where deeds are kept | 72 counties |
+| State income tax | Yes |
+| Community property state | Yes |
+
 ## Next step
 
 Send the address or parcel number with the form above. We check ownership, taxes and liens at no cost and reply in writing. The federal deduction rules are on our main [real estate donation page](https://marylandfurbabies.org/donate-real-estate/), and other routes are in [six ways to donate real estate, compared](https://marylandfurbabies.org/donate-real-estate/options/).
@@ -34,6 +46,10 @@ Wisconsin's electronic real estate transfer return. The register of deeds will n
 ### Is my woodland in Managed Forest Law?
 
 Your tax bill shows it. Tell us the order number if it is, because the enrollment carries over to the new owner.
+
+### What happens when taxes go unpaid on Wisconsin property?
+
+The county issues a tax certificate, and after roughly two years it can foreclose. Pay the county treasurer to redeem before then.
 
 ---
 Maryland Fur Babies is a charity, not a tax or legal adviser. General information only.

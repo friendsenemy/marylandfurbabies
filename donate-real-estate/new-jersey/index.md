@@ -21,6 +21,18 @@ The realty transfer fee does not apply when consideration is under $100, and the
 
 New Jersey municipalities sell unpaid property taxes, water and sewer charges as tax sale certificates. The holder earns interest and can foreclose after two years, or sooner if the municipality holds the certificate. A certificate has to be redeemed through the tax collector before a property can be given. In cities such as Newark, Camden, Trenton and Paterson this comes up often. We get a redemption figure from the collector first.
 
+## Oil tanks, industrial sites and carrying costs
+
+New Jersey has the highest property taxes in the country, and an empty house can cost its owner more each year than almost anywhere else. Older homes were often heated with oil stored in a buried tank, and buyers routinely ask for a tank sweep. A leaking tank has to be cleaned up before we can accept a property. Industrial property is covered by the Industrial Site Recovery Act, which requires an environmental review before certain businesses or their land change hands.
+
+## New Jersey at a glance
+
+| | |
+|---|---|
+| Where deeds are kept | 21 counties |
+| State income tax | Yes |
+| Community property state | No |
+
 ## Next step
 
 Send the address or parcel number with the form above. We check ownership, taxes and liens at no cost and reply in writing. The federal deduction rules are on our main [real estate donation page](https://marylandfurbabies.org/donate-real-estate/), and other routes are in [six ways to donate real estate, compared](https://marylandfurbabies.org/donate-real-estate/options/).
@@ -34,6 +46,10 @@ No, when the consideration is less than $100. The exemption is claimed on the af
 ### I live outside New Jersey. Does that change anything?
 
 It changes which GIT/REP form you sign. We tell you which one applies.
+
+### Does an underground oil tank stop a New Jersey donation?
+
+Not by itself. Tell us about the tank. We may ask for a sweep or soil test, and a tank that has leaked must be remediated first.
 
 ---
 Maryland Fur Babies is a charity, not a tax or legal adviser. General information only.

@@ -24,6 +24,18 @@ DC charges both a recordation tax and a transfer tax on deeds. Exemptions exist 
 
 The District taxes vacant and blighted buildings at rates many times higher than occupied homes: $5 per $100 of assessed value for a vacant property and $10 per $100 for a blighted one. An empty rowhouse can generate a five-figure tax bill each year. Owners who inherited a house they cannot use often find that giving it away is cheaper than keeping it. We are based next door in Maryland and know the DC records well.
 
+## Rowhouses, condos and co-ops
+
+Most DC gifts are one of three things. A rowhouse, often in a historic district where exterior work needs approval. A condominium, where the monthly fee and any special assessment are counted with the other debts. Or a cooperative apartment, which in DC is usually a share in a corporation with a right to occupy a unit, not a deed. A co-op is transferred through the co-op's own paperwork and its board has a say, so it takes a different path from a house.
+
+## Washington, DC at a glance
+
+| | |
+|---|---|
+| Where deeds are kept | 1 jurisdiction (the District) |
+| State income tax | Yes |
+| Community property state | No |
+
 ## Next step
 
 Send the address or parcel number with the form above. We check ownership, taxes and liens at no cost and reply in writing. The federal deduction rules are on our main [real estate donation page](/donate-real-estate/), and other routes are in [six ways to donate real estate, compared](/donate-real-estate/options/).
@@ -37,3 +49,7 @@ Yes, it can be reviewed. Send the square and lot number and tell us whether it h
 ### Do tenants affect a donation in DC?
 
 They can. District law gives tenants strong rights when a building is sold, so we need to know if anyone lives there.
+
+### Can I donate a condo in Washington, DC?
+
+Yes, we review condos. Send the address and the association's contact so we can ask for the unpaid balance, the monthly fee and any pending assessment.

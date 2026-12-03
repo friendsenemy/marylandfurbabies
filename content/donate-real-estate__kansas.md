@@ -24,6 +24,18 @@ For a gift, the Register of Deeds needs the signed and acknowledged deed, a lega
 
 In much of Kansas the oil and gas rights were split off from the surface decades ago and have been inherited separately ever since. Families often hold small fractional mineral interests across several counties. A producing mineral interest is real property, has value, and can be given to a charity by a mineral deed. A non-producing fraction may be worth very little. We look at whether there is a lease and royalty income.
 
+## Specials, and land in the Conservation Reserve Program
+
+Kansas cities finance streets and sewers in new subdivisions through special assessments, known locally as specials. They appear on the tax bill for ten to twenty years and the unpaid balance stays with the lot. Buyers in Wichita and Johnson County ask about them first. In western Kansas, a good deal of cropland is enrolled in the federal Conservation Reserve Program. A CRP contract can pass to a new owner who agrees to take it over, and leaving it early means repaying past payments.
+
+## Kansas at a glance
+
+| | |
+|---|---|
+| Where deeds are kept | 105 counties |
+| State income tax | Yes |
+| Community property state | No |
+
 ## Next step
 
 Send the address or parcel number with the form above. We check ownership, taxes and liens at no cost and reply in writing. The federal deduction rules are on our main [real estate donation page](/donate-real-estate/), and other routes are in [six ways to donate real estate, compared](/donate-real-estate/options/).
@@ -37,3 +49,7 @@ Yes, if they are producing or have clear value. Send the county, the legal descr
 ### Does my spouse need to sign a Kansas deed?
 
 Yes, in nearly every case, even if the property is in your name only.
+
+### What are specials on a Kansas tax bill?
+
+Special assessments for improvements such as paving and sewers. We ask the county for the remaining balance and count it as a debt on the property.

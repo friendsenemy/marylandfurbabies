@@ -24,6 +24,18 @@ In other states a missing witness can sometimes be fixed. In Louisiana a donatio
 
 When a Louisiana owner dies, the estate goes through a succession, and heirs are placed in possession by a court judgment. Thousands of properties never had one. That became painfully clear after Hurricanes Katrina and Rita, when families could not prove ownership of homes they had lived in for generations. A usufruct, the right of a surviving spouse to use the property for life, is also common. All of that has to be resolved or accounted for before a donation.
 
+## Usufruct, flood insurance and the new tax lien system
+
+When a married Louisiana owner dies without a will, the surviving spouse usually holds usufruct, the right to use the property, while the children hold what the law calls naked ownership. Neither can give the whole property alone. Flood insurance costs in south Louisiana have also pushed some owners to let property go. And for tax periods starting January 1, 2026, Louisiana replaced its old tax sale with a tax lien auction, so the rules that apply depend on when the taxes went unpaid.
+
+## Louisiana at a glance
+
+| | |
+|---|---|
+| Where deeds are kept | 64 parishes |
+| State income tax | Yes |
+| Community property state | Yes |
+
 ## Next step
 
 Send the address or parcel number with the form above. We check ownership, taxes and liens at no cost and reply in writing. The federal deduction rules are on our main [real estate donation page](/donate-real-estate/), and other routes are in [six ways to donate real estate, compared](/donate-real-estate/options/).
@@ -37,3 +49,7 @@ A document signed in front of a notary and two witnesses, all present together. 
 ### My parent's succession was never opened. Can the house be donated?
 
 Not yet. The heirs first need a judgment of possession. We can explain what that involves.
+
+### My mother has usufruct and we children own the house. Who signs?
+
+Everyone. The usufructuary and every naked owner sign the act of donation so that full ownership passes.

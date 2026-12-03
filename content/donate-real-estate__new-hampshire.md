@@ -24,6 +24,18 @@ For most transfers, both sides file a Declaration of Consideration with the stat
 
 More than half of New Hampshire's land is enrolled in current use, which taxes forest, farm and open land at a low value. When enrolled land is developed or cut below the minimum acreage, the town charges a land use change tax equal to 10 percent of full market value. A change of owner alone does not trigger it, but a buyer's plans might, and that affects the price. We ask whether land is in current use and how many acres.
 
+## Town tax deeds and Class VI roads
+
+New Hampshire has no general sales tax and no tax on wages, so towns rely on property tax and rates are high. When a bill goes unpaid the town places a lien, and two years later the tax collector can deed the property to the town. Many back lots front on a Class VI road, a public way the town does not maintain. Towns can refuse a building permit on a Class VI road or require the owner to sign a waiver first.
+
+## New Hampshire at a glance
+
+| | |
+|---|---|
+| Where deeds are kept | 10 counties |
+| State income tax | None on wages, so there is no state deduction for a gift |
+| Community property state | No |
+
 ## Next step
 
 Send the address or parcel number with the form above. We check ownership, taxes and liens at no cost and reply in writing. The federal deduction rules are on our main [real estate donation page](/donate-real-estate/), and other routes are in [six ways to donate real estate, compared](/donate-real-estate/options/).
@@ -37,3 +49,7 @@ No. A transfer by itself does not. The change tax applies when the land no longe
 ### Does New Hampshire have a state income tax deduction for gifts?
 
 New Hampshire does not tax earned income, so the federal deduction is the one that matters.
+
+### Can I donate land on a Class VI road in New Hampshire?
+
+We will review it. The town's policy on building permits for that road decides most of the value. Tell us the town, map and lot.

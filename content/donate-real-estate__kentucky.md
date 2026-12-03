@@ -24,6 +24,18 @@ Besides the consideration certificate, the deed must give the mailing address of
 
 In eastern Kentucky the coal, oil and gas were commonly sold off from the surface more than a century ago under broad form deeds. What a family owns today may be surface only, minerals only, or a share of either. Across the state, farms passed down without probate are now owned by many cousins. We sort out which interest you hold before discussing a gift.
 
+## When a company buys your tax bill
+
+Kentucky does not sell the property when taxes go unpaid. Each summer the county clerk sells the delinquent tax bill itself, called a certificate of delinquency, and private companies buy them. The buyer can add interest and fees set by law and can later sue to enforce the lien. Owners in Louisville, Lexington and the eastern coal counties often learn about this only when a letter arrives from a company they have never heard of.
+
+## Kentucky at a glance
+
+| | |
+|---|---|
+| Where deeds are kept | 120 counties |
+| State income tax | Yes |
+| Community property state | No |
+
 ## Next step
 
 Send the address or parcel number with the form above. We check ownership, taxes and liens at no cost and reply in writing. The federal deduction rules are on our main [real estate donation page](/donate-real-estate/), and other routes are in [six ways to donate real estate, compared](/donate-real-estate/options/).
@@ -37,3 +49,7 @@ It can be. Kentucky measures the tax by the property's fair cash value when noth
 ### What is the source of title?
 
 The deed book and page number of the deed that gave you the property. Kentucky clerks require it on the new deed.
+
+### A company bought my delinquent Kentucky tax bill. Can I still donate the property?
+
+Yes, after the bill is paid off. Ask the company for a written payoff or give us its name and we will request one. The payoff is counted with the other debts.

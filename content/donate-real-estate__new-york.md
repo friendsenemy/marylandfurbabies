@@ -24,6 +24,18 @@ State transfer tax is based on consideration, so a gift of unmortgaged property 
 
 Upstate, the common gifts are hunting land, lake lots and houses in older cities such as Buffalo, Rochester, Syracuse and Utica, where counties foreclose on unpaid taxes directly and fairly quickly. In the city, the questions are open violations, tenants and their rent status. A cooperative apartment is shares in a corporation, not real estate, and needs board approval to transfer.
 
+## City violations, upstate foreclosure and the Adirondacks
+
+A New York City building can carry Department of Buildings violations, housing code violations and judgments that act as liens, and all of them are added up in a review. Upstate, counties and cities foreclose on tax-delinquent property through a court proceeding that typically begins about two years after the taxes went unpaid. Inside the Adirondack Park, a state agency classifies private land and limits how many buildings a parcel can hold, which sets the value of large tracts.
+
+## New York at a glance
+
+| | |
+|---|---|
+| Where deeds are kept | 62 counties |
+| State income tax | Yes |
+| Community property state | No |
+
 ## Next step
 
 Send the address or parcel number with the form above. We check ownership, taxes and liens at no cost and reply in writing. The federal deduction rules are on our main [real estate donation page](/donate-real-estate/), and other routes are in [six ways to donate real estate, compared](/donate-real-estate/options/).
@@ -37,3 +49,7 @@ A co-op is corporate stock with a lease, and the board has to approve any transf
 ### Is transfer tax owed on a gift of New York property?
 
 Not when there is no consideration and no mortgage. The returns are filed anyway.
+
+### Can I donate a New York City building with open violations?
+
+We will review it. Send the borough, block and lot. Violations and judgments are counted with taxes and water charges.

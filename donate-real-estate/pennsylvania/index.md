@@ -21,6 +21,18 @@ The Realty Transfer Tax Statement of Value, form REV-183, explains the transacti
 
 In Monroe, Pike, Wayne and Carbon counties, private communities sold tens of thousands of lots to buyers from New York and New Jersey. Nearly all have association dues, and many lots are too wet or rocky for a septic system. In the anthracite and bituminous regions, coal rights were severed long ago and subsidence is a known risk. In Philadelphia, a deed cannot be recorded without a water and tax certification. We check each of these.
 
+## Three tax bills, upset sales and Clean and Green
+
+A Pennsylvania property owes tax to the county, the municipality and the school district, and the three are billed separately. In most counties a Tax Claim Bureau handles delinquencies, first with an upset sale and then with a judicial sale that clears most liens. Philadelphia and Allegheny County run their own sheriff sale systems. Farm and forest land enrolled in Clean and Green is taxed at use value, and a change of use brings rollback taxes for up to seven years plus interest.
+
+## Pennsylvania at a glance
+
+| | |
+|---|---|
+| Where deeds are kept | 67 counties |
+| State income tax | Yes |
+| Community property state | No |
+
 ## Next step
 
 Send the address or parcel number with the form above. We check ownership, taxes and liens at no cost and reply in writing. The federal deduction rules are on our main [real estate donation page](https://marylandfurbabies.org/donate-real-estate/), and other routes are in [six ways to donate real estate, compared](https://marylandfurbabies.org/donate-real-estate/options/).
@@ -34,6 +46,10 @@ It depends on whether an exclusion applies. We confirm with the county recorder 
 ### Can I donate a lot in a Poconos community?
 
 We review them individually. Send the community name, lot number, yearly dues and any amount past due.
+
+### My property is listed for an upset tax sale. Can I donate it?
+
+Yes, if the delinquent taxes are settled before the sale date. Tell us the county and the date on the notice.
 
 ---
 Maryland Fur Babies is a charity, not a tax or legal adviser. General information only.

@@ -24,6 +24,18 @@ The certificate gives the Department of Revenue the details of the transfer and 
 
 Montana gifts tend to be recreational or ranch parcels: 20-acre tracts sold from old ranches, timber ground in the west, grazing land in the east. Sale prices are not public, so appraisers rely on local knowledge. Legal access is the recurring issue. A parcel reached only across a neighbor's land or a private timber road needs a recorded easement to be marketable.
 
+## Resort valleys, the plains and sanitation review
+
+Montana is two markets. In Gallatin, Flathead, Missoula and Ravalli counties prices are high and nearly anything sells. On the eastern plains a section of dryland can cost less than a house lot in Bozeman. Parcels under 20 acres generally need state sanitation approval for water and septic before they can be built on, and many older tracts were split without it. Conservation easements are also common here, and an easement stays with the land when it is given.
+
+## Montana at a glance
+
+| | |
+|---|---|
+| Where deeds are kept | 56 counties |
+| State income tax | Yes |
+| Community property state | No |
+
 ## Next step
 
 Send the address or parcel number with the form above. We check ownership, taxes and liens at no cost and reply in writing. The federal deduction rules are on our main [real estate donation page](/donate-real-estate/), and other routes are in [six ways to donate real estate, compared](/donate-real-estate/options/).
@@ -37,3 +49,7 @@ No. There is no deed or transfer tax, only a recording fee.
 ### What happens to my water rights when I donate land?
 
 They pass with the land unless the deed holds them back. The Realty Transfer Certificate asks which you intend.
+
+### My Montana land has a conservation easement. Can I still donate it?
+
+Yes. The easement remains in place and the appraisal reflects it. We notify the land trust that holds it.

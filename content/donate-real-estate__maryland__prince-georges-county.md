@@ -1,0 +1,47 @@
+---
+title: Donate Real Estate in Prince George's County, MD
+description: Twenty-seven municipalities, older inside-the-Beltway homes and rural land in the south. Donate Prince George's County, MD property to a local 501(c)(3).
+h1: Donating a house or land in Prince George's County, Maryland.
+eyebrow: Prince George's County, Maryland
+intro: Twenty-seven municipalities, older inside-the-Beltway homes and rural land in the south. Maryland Fur Babies is a Maryland 501(c)(3) animal rescue and accepts property throughout Prince George's County.
+crumb: Prince George's County
+parent: Donate real estate|/donate-real-estate/
+parent2: Maryland|/donate-real-estate/maryland/
+source_page: re-md-prince-georges-county
+updated: 2026-12-03
+---
+
+## The short answer
+
+Prince George's County deeds are recorded with the Clerk of the Circuit Court in Upper Marlboro. The county borders Washington, DC on the east and has 27 incorporated cities and towns. Maryland Fur Babies Inc, a Maryland 501(c)(3) animal rescue (EIN 83-4101673), accepts houses, land and commercial property in Prince George's County after a free review of the title, taxes and liens.
+
+[[FORM]]
+
+## Inside the Beltway
+
+Capitol Heights, Seat Pleasant, Mount Rainier, Hyattsville and the neighborhoods around them have small houses from the 1920s through the 1950s, many still owned by the family that first bought them. We are often asked about a parent's or grandparent's house there, sometimes with the deed still in the name of someone who has died. Demand is strong this close to the District, so a house that needs a full renovation still sells. Some municipalities bill their own tax and their own rental or vacant property fees, so a property can owe both the county and the town.
+
+## South county
+
+Below Upper Marlboro, around Brandywine, Aquasco, Baden and Croom, the county is rural. Old tobacco farms have been divided among heirs, and parcels rely on wells and septic. The Patuxent and Potomac shores are in the Critical Area.
+
+## Prince George's County records
+
+| | |
+|---|---|
+| Deeds recorded with | Clerk of the Circuit Court, Upper Marlboro |
+| Estates opened with | Register of Wills, Upper Marlboro |
+| County tax sale | Usually May, per the state's published schedule |
+| Places we hear from | Bowie, Laurel, College Park, Hyattsville, Upper Marlboro, Oxon Hill, Fort Washington, Clinton, Brandywine, Capitol Heights, Landover |
+
+The statewide rules on intake sheets, lien certificates and transfer tax are on our [Maryland real estate donation page](/donate-real-estate/maryland/). Federal deduction rules are on the main [real estate donation page](/donate-real-estate/).
+
+## Common questions
+
+### My grandmother's house near Capitol Heights is still in her name. Can it be donated?
+
+Yes, after an estate is opened with the Register of Wills in Upper Marlboro so a personal representative can sign. We explain the steps.
+
+### Does the town's tax have to be paid too?
+
+Yes. County and municipal charges both have to be current for the deed to record.

@@ -24,6 +24,18 @@ Alabama requires a Real Estate Sales Validation Form, known as Form RT-1, to be 
 
 Across the Black Belt and much of rural Alabama, land has passed down for generations without a will or a probated estate, leaving dozens of relatives as co-owners. Alabama adopted the Uniform Partition of Heirs Property Act in 2014 to give those families more protection. If you hold a share of family land like this, we can look at who is on the title and tell you whether a gift is workable.
 
+## Gulf coast condos, lake lots and timberland
+
+Three kinds of Alabama property are offered to us most. Condos and lots in Baldwin and Mobile counties, around Gulf Shores and Orange Beach, where wind coverage and association dues decide what a buyer will pay. Lots on Lake Martin, Smith Lake and Lake Guntersville, where the shoreline and the dock permit matter more than the acreage. And timberland, which is held by families in nearly every county. Alabama's property taxes are among the lowest in the country, so land here is often kept for decades without much thought.
+
+## Alabama at a glance
+
+| | |
+|---|---|
+| Where deeds are kept | 67 counties |
+| State income tax | Yes |
+| Community property state | No |
+
 ## Next step
 
 Send the address or parcel number with the form above. We check ownership, taxes and liens at no cost and reply in writing. The federal deduction rules are on our main [real estate donation page](/donate-real-estate/), and other routes are in [six ways to donate real estate, compared](/donate-real-estate/options/).
@@ -37,3 +49,7 @@ At the Judge of Probate's office in the county where the land is located. Jeffer
 ### Can I donate Alabama land that was sold for taxes?
 
 Possibly. Alabama gives owners a redemption period after a tax sale, generally three years. The property has to be redeemed before it can be given, so tell us the sale date.
+
+### Can I donate Alabama timberland?
+
+Yes. The standing timber is valued together with the land, and an appraiser will usually want a forester's estimate of the timber. Tell us the acreage, the county and when it was last cut.

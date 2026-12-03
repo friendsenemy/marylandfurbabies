@@ -21,6 +21,18 @@ The first job on an Alaska gift is identifying the right recording district, bec
 
 A great deal of privately owned Alaska land came from state land sales, homesteads and remote recreational subdivisions. Many of those parcels have no road. Access may be by boat, floatplane or winter trail, which narrows the pool of buyers and affects what a parcel can sell for. Native allotments and restricted townsite lots are held under federal restrictions and cannot be given away by an ordinary deed.
 
+## Boroughs, property tax and the short season
+
+Whether Alaska land is taxed depends on where it sits. Parcels inside an organized borough or a city, such as Anchorage, Matanuska-Susitna, the Kenai Peninsula or Fairbanks North Star, get a tax bill. Large parts of the state lie in the Unorganized Borough, where no borough property tax exists at all. That is why some owners have held remote land for thirty years without a single bill. Site visits and appraisals are mostly done between late spring and early fall, so an Alaska gift started in winter usually closes in summer.
+
+## Alaska at a glance
+
+| | |
+|---|---|
+| Where deeds are kept | 34 recording districts (no counties) |
+| State income tax | None, so there is no state deduction for a gift |
+| Community property state | No (optional by written agreement) |
+
 ## Next step
 
 Send the address or parcel number with the form above. We check ownership, taxes and liens at no cost and reply in writing. The federal deduction rules are on our main [real estate donation page](https://marylandfurbabies.org/donate-real-estate/), and other routes are in [six ways to donate real estate, compared](https://marylandfurbabies.org/donate-real-estate/options/).
@@ -34,6 +46,10 @@ We will review it. Recreational buyers do purchase fly-in and boat-in land, but 
 ### Do I get a state tax deduction in Alaska?
 
 Alaska has no personal income tax, so there is no state deduction to claim. The federal deduction rules still apply.
+
+### Is there property tax on my Alaska land?
+
+Only if it is inside an organized borough or a city that levies one. Give us the recording district and legal description and we will tell you which applies.
 
 ---
 Maryland Fur Babies is a charity, not a tax or legal adviser. General information only.

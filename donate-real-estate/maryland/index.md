@@ -4,7 +4,7 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/donate-real-estate/maryland/
-- Last reviewed: 2026-12-02
+- Last reviewed: 2026-12-03
 
 ## The short answer
 
@@ -40,6 +40,12 @@ Two things come up in Baltimore more than anywhere else in the state.
 - **A vacant house collecting violation notices.** Baltimore City and several counties issue citations and register vacant buildings, and the fines add up.
 - **Waterfront and rural lots in Southern Maryland and on the Eastern Shore.** Critical area rules, percolation tests and old platted subdivisions decide whether a lot can be built on. See [donating land](https://marylandfurbabies.org/donate-land/).
 - **Property owned by a senior who has moved into care.** The house sits empty while taxes, insurance and upkeep continue. If someone holds power of attorney, check that it allows gifts of real estate, because many do not.
+
+## Maryland county guides
+
+Each county has its own clerk, finance office, tax sale date and local rules. We wrote a page for every one.
+
+[Allegany County](https://marylandfurbabies.org/donate-real-estate/maryland/allegany-county/) · [Anne Arundel County](https://marylandfurbabies.org/donate-real-estate/maryland/anne-arundel-county/) · [Baltimore City](https://marylandfurbabies.org/donate-real-estate/maryland/baltimore-city/) · [Baltimore County](https://marylandfurbabies.org/donate-real-estate/maryland/baltimore-county/) · [Calvert County](https://marylandfurbabies.org/donate-real-estate/maryland/calvert-county/) · [Caroline County](https://marylandfurbabies.org/donate-real-estate/maryland/caroline-county/) · [Carroll County](https://marylandfurbabies.org/donate-real-estate/maryland/carroll-county/) · [Cecil County](https://marylandfurbabies.org/donate-real-estate/maryland/cecil-county/) · [Charles County](https://marylandfurbabies.org/donate-real-estate/maryland/charles-county/) · [Dorchester County](https://marylandfurbabies.org/donate-real-estate/maryland/dorchester-county/) · [Frederick County](https://marylandfurbabies.org/donate-real-estate/maryland/frederick-county/) · [Garrett County](https://marylandfurbabies.org/donate-real-estate/maryland/garrett-county/) · [Harford County](https://marylandfurbabies.org/donate-real-estate/maryland/harford-county/) · [Howard County](https://marylandfurbabies.org/donate-real-estate/maryland/howard-county/) · [Kent County](https://marylandfurbabies.org/donate-real-estate/maryland/kent-county/) · [Montgomery County](https://marylandfurbabies.org/donate-real-estate/maryland/montgomery-county/) · [Prince George's County](https://marylandfurbabies.org/donate-real-estate/maryland/prince-georges-county/) · [Queen Anne's County](https://marylandfurbabies.org/donate-real-estate/maryland/queen-annes-county/) · [St. Mary's County](https://marylandfurbabies.org/donate-real-estate/maryland/st-marys-county/) · [Somerset County](https://marylandfurbabies.org/donate-real-estate/maryland/somerset-county/) · [Talbot County](https://marylandfurbabies.org/donate-real-estate/maryland/talbot-county/) · [Washington County](https://marylandfurbabies.org/donate-real-estate/maryland/washington-county/) · [Wicomico County](https://marylandfurbabies.org/donate-real-estate/maryland/wicomico-county/) · [Worcester County](https://marylandfurbabies.org/donate-real-estate/maryland/worcester-county/)
 
 ## How we handle a Maryland gift
 

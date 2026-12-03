@@ -21,6 +21,18 @@ If the consideration is something other than money, the deed says so. The requir
 
 Much rural Oregon land is taxed at a reduced farm or forest value. If it stops qualifying, the county collects additional taxes for prior years, and a change of ownership is when assessors look. Oregon's land use laws also mean a rural parcel is not automatically buildable. In Klamath and Lake counties, subdivisions such as Klamath Falls Forest Estates and the Christmas Valley area contain thousands of remote lots. We check zoning and whether the lot was lawfully created.
 
+## Growth boundaries, Measure 50 and tax foreclosure
+
+Every Oregon city has an urban growth boundary, and land outside it is held for farm or forest use with strict limits on new houses. A lot that looks like a homesite may not be one. Measure 50 limits growth in assessed value to 3% a year, so long-held property is often taxed far below market. If taxes go unpaid for three years the county starts foreclosure, and after judgment the owner generally has two more years to redeem.
+
+## Oregon at a glance
+
+| | |
+|---|---|
+| Where deeds are kept | 36 counties |
+| State income tax | Yes |
+| Community property state | No |
+
 ## Next step
 
 Send the address or parcel number with the form above. We check ownership, taxes and liens at no cost and reply in writing. The federal deduction rules are on our main [real estate donation page](https://marylandfurbabies.org/donate-real-estate/), and other routes are in [six ways to donate real estate, compared](https://marylandfurbabies.org/donate-real-estate/options/).
@@ -34,6 +46,10 @@ Only in Washington County. Everywhere else there is none.
 ### Can a house be built on my rural Oregon lot?
 
 That depends on zoning and how the lot was created. The county planning department decides, and we check before accepting.
+
+### My Oregon property is in county tax foreclosure. Is there still time?
+
+Often, yes. The redemption period usually runs two years from the judgment. Send the county and account number so we can confirm the date.
 
 ---
 Maryland Fur Babies is a charity, not a tax or legal adviser. General information only.

@@ -47,3 +47,16 @@ The 50 state pages (Maryland is hand-written) come from `tools/states_a.txt` and
 - `robots.txt` allows all crawlers and points to `llms.txt` and `sitemap.md`.
 - `llms.txt` must pass the llms.txt validator: only link items inside `##` sections.
 - `.nojekyll` must stay, so the `.md` files are served as plain Markdown.
+
+## Maryland county pages and expanded state pages (2026-12-03)
+
+- `tools/md_counties.txt` holds one hand-written block per Maryland jurisdiction (23 counties and Baltimore City). `python3 tools/gen_md_counties.py` writes `content/donate-real-estate__maryland__<county>.md`; pages publish at `/donate-real-estate/maryland/<county>/`.
+- `tools/states_more_a.txt` and `states_more_b.txt` add a third section, key facts and a third question to every state page. `gen_states.py` merges them.
+- Build order: `gen_states.py`, `gen_md_counties.py`, `build_give.py`, `update_maps.py`, then `check_duplicates.py --all`. Nothing ships over 0.30.
+- Tax sale months come from the SDAT tax sale schedule (dat.maryland.gov). Recheck each spring.
+- No city or town pages. Towns are named inside their county page. A town page is added only when it has facts of its own.
+
+## Google Ads (Ad Grants account 507-737-1142)
+
+- The property inquiry thank-you page fires the account's existing conversion so bidding has a signal.
+- Property keywords live in their own campaign because the donations campaign carries negatives (state names, "donate car") that would block them.

@@ -97,6 +97,8 @@ def build(path):
     crumbs = [('Home', '/')]
     if meta.get('parent'):
         n, h = meta['parent'].split('|'); crumbs.append((n, h))
+    if meta.get('parent2'):
+        n, h = meta['parent2'].split('|'); crumbs.append((n, h))
     crumbs.append((meta['crumb'], None))
     crumb_html = ' / '.join(f'<a href="{h}">{n}</a>' if h else n for n, h in crumbs)
     faqs = faq_pairs(body)

@@ -21,6 +21,18 @@ Michigan has both a state and a county real estate transfer tax. Neither applies
 
 Michigan's process is fast and uniform. Unpaid taxes are forfeited to the County Treasurer after one year, and the county forecloses the year after that. Once the foreclosure judgment takes effect the owner's rights end. In Wayne County and other places with many delinquent parcels, timing decides everything. If your property is forfeited but not yet foreclosed, a gift may still work if the taxes can be covered by the value.
 
+## Detroit houses, Up North cottages and uncapping
+
+When Michigan property changes hands its taxable value is uncapped the next year and resets to current assessed value. Buyers price that in, especially on a cottage held by one family for decades at a low taxable value. In Detroit, vacant houses often carry unpaid water bills and blight tickets on top of taxes, and the land bank already holds tens of thousands of parcels. Up North, hunting land and lake cottages sell well if the road and the title are clear.
+
+## Michigan at a glance
+
+| | |
+|---|---|
+| Where deeds are kept | 83 counties |
+| State income tax | Yes |
+| Community property state | No |
+
 ## Next step
 
 Send the address or parcel number with the form above. We check ownership, taxes and liens at no cost and reply in writing. The federal deduction rules are on our main [real estate donation page](https://marylandfurbabies.org/donate-real-estate/), and other routes are in [six ways to donate real estate, compared](https://marylandfurbabies.org/donate-real-estate/options/).
@@ -34,6 +46,10 @@ A stamp from the County Treasurer confirming that property taxes for the last fi
 ### My Michigan property is in forfeiture. Is it too late?
 
 Not until the foreclosure is final, which happens at the end of March in the following year. Contact us right away.
+
+### Can I donate a vacant house in Detroit?
+
+We will review it and answer plainly. Many are worth less than the charges against them. Send the address and we will check taxes, water and blight tickets.
 
 ---
 Maryland Fur Babies is a charity, not a tax or legal adviser. General information only.

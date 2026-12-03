@@ -24,6 +24,18 @@ The Preliminary Change of Ownership Report, form BOE-502-A, tells the county ass
 
 California is a community property state, so a spouse normally signs even if not named on title. The state also has huge numbers of undeveloped desert lots sold decades ago in places such as California City, Salton City, Lake Los Angeles and the Antelope Valley. Some have paved streets and utilities nearby. Many do not, and their value depends heavily on which side of that line they fall.
 
+## Inherited homes, fire zones and special taxes
+
+Three things bring California owners to us. Proposition 19, in effect since February 2021, narrowed the rule that let children keep a parent's low assessed value, so many heirs now face a much higher tax bill on a house they do not plan to live in. Homes in high fire-risk areas can be hard to insure, which shrinks the pool of buyers. And newer subdivisions often carry Mello-Roos special taxes that stay with the parcel for decades. None of these stops a gift. Each one changes the price a buyer will pay, and we count it in the review.
+
+## California at a glance
+
+| | |
+|---|---|
+| Where deeds are kept | 58 counties |
+| State income tax | Yes |
+| Community property state | Yes |
+
 ## Next step
 
 Send the address or parcel number with the form above. We check ownership, taxes and liens at no cost and reply in writing. The federal deduction rules are on our main [real estate donation page](/donate-real-estate/), and other routes are in [six ways to donate real estate, compared](/donate-real-estate/options/).
@@ -37,3 +49,7 @@ A gift with no consideration and no loan being taken over is generally exempt, a
 ### Will the property be reassessed?
 
 A transfer to a charity is a change of ownership for property tax purposes. That affects the charity as the new owner, not the donor.
+
+### I inherited a California house and the property tax jumped. Can I donate it?
+
+Yes. An inherited house usually has a stepped-up tax basis, and a gift of it can still be deducted at appraised value. See our page on [donating an inherited house](/donate-inherited-house/).

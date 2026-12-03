@@ -21,6 +21,18 @@ First, the auditor's stamp showing taxes are paid and the transfer is entered. S
 
 If your property is Torrens, the certificate of title is the final word on ownership, and the registrar's examiner must approve documents. A death, a divorce or a trust that was never noted on the certificate has to be addressed before a new deed is accepted, sometimes through a short court proceeding. We check which system your parcel is in at the start. Lake cabins and inherited farmland are the most common Minnesota gifts we would expect.
 
+## Lake cabins, septic inspections and forfeited land
+
+Minnesota's lake country brings us cabins held for generations. Counties apply shoreland rules to lots near public waters, and many counties require a septic compliance inspection when a property with a septic system is transferred. A failing system does not end a gift, but the cost to replace it is counted. When taxes go unpaid long enough, property forfeits to the state and is managed by the county, which later sells it at auction.
+
+## Minnesota at a glance
+
+| | |
+|---|---|
+| Where deeds are kept | 87 counties |
+| State income tax | Yes |
+| Community property state | No |
+
 ## Next step
 
 Send the address or parcel number with the form above. We check ownership, taxes and liens at no cost and reply in writing. The federal deduction rules are on our main [real estate donation page](https://marylandfurbabies.org/donate-real-estate/), and other routes are in [six ways to donate real estate, compared](https://marylandfurbabies.org/donate-real-estate/options/).
@@ -34,6 +46,10 @@ The county recorder's office can tell you from the legal description, and your o
 ### Is deed tax owed on a gift?
 
 Only the state minimum, a couple of dollars.
+
+### Does my cabin's septic system need an inspection before I donate it?
+
+In many Minnesota counties, yes. The rule is local. Tell us the county and lake and we will find out what the county requires.
 
 ---
 Maryland Fur Babies is a charity, not a tax or legal adviser. General information only.

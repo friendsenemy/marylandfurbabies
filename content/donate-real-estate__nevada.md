@@ -24,6 +24,18 @@ Nevada's exemptions from the transfer tax are a numbered list in the statute, an
 
 Nevada has large numbers of rural lots sold to distant buyers: in Pahrump and elsewhere in Nye County, across Elko County, and in Humboldt and Pershing counties where old railroad land grants left a checkerboard of private sections with no roads. In Las Vegas and Reno the issue is different. A homeowners association lien in Nevada can take priority over a first mortgage, so unpaid dues on a house or condo are examined closely.
 
+## Federal land and improvement districts
+
+About four fifths of Nevada is owned by the federal government, so private land is scarce near the cities and plentiful only in remote valleys. In Clark County and Henderson, many subdivisions were built with a special or local improvement district that financed roads and utilities. The assessment is billed twice a year and the unpaid balance follows the lot to the next owner. Rural parcels raise a different question: whether a domestic well can still be drilled in that basin.
+
+## Nevada at a glance
+
+| | |
+|---|---|
+| Where deeds are kept | 16 counties and Carson City |
+| State income tax | None, so there is no state deduction for a gift |
+| Community property state | Yes |
+
 ## Next step
 
 Send the address or parcel number with the form above. We check ownership, taxes and liens at no cost and reply in writing. The federal deduction rules are on our main [real estate donation page](/donate-real-estate/), and other routes are in [six ways to donate real estate, compared](/donate-real-estate/options/).
@@ -37,3 +49,7 @@ Generally yes, because Nevada is a community property state.
 ### Can I donate a lot in Pahrump?
 
 We will review it. Pahrump lots with road frontage, power and a permitted well location sell. Remote ones bring far less.
+
+### What is an SID or LID on a Nevada tax bill?
+
+A special or local improvement district assessment. We ask for the payoff and count it as a debt on the property when we review a gift.

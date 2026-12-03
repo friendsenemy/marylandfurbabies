@@ -24,6 +24,18 @@ A Real Property Transfer Declaration, form TD-1000, goes with deeds for property
 
 Colorado has thousands of rural lots sold by mail from the 1960s onward, concentrated in Costilla, Park, Huerfano and Saguache counties. Subdivisions such as San Luis Valley Ranches and Forbes Park are well known. Some lots are reachable only in summer, and many have no well or power. Buyers exist for most of them, though prices are modest, and a few subdivisions carry road or association fees.
 
+## Metro districts, mountain access and old mining claims
+
+Along the Front Range, many newer homes sit inside a metropolitan district that repays infrastructure bonds through an extra property tax, and the mill levy can be large. In the mountains the questions are access and fire: whether the road is plowed, whether the parcel can be insured, and whether the county will issue a building permit. Colorado also has thousands of patented mining claims in counties such as Clear Creek, San Juan, Park and Lake. Many are steep, narrow strips above timberline with no legal road.
+
+## Colorado at a glance
+
+| | |
+|---|---|
+| Where deeds are kept | 64 counties |
+| State income tax | Yes |
+| Community property state | No |
+
 ## Next step
 
 Send the address or parcel number with the form above. We check ownership, taxes and liens at no cost and reply in writing. The federal deduction rules are on our main [real estate donation page](/donate-real-estate/), and other routes are in [six ways to donate real estate, compared](/donate-real-estate/options/).
@@ -37,3 +49,7 @@ Each town writes its own ordinance. Most exempt transfers without consideration,
 ### Do water rights transfer with donated Colorado land?
 
 Only if the deed conveys them and you still own them. We ask about wells, ditch shares and any earlier reservation.
+
+### Can I donate a patented mining claim in Colorado?
+
+We will review it. Value depends on access, slope and the county's rules for building on mining claims. Send the claim name, survey number and county.

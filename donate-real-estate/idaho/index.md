@@ -21,6 +21,18 @@ With no transfer tax and no state transfer form, recording an Idaho deed is unco
 
 Much donated Idaho land is rural: timber ground in the Panhandle, sagebrush acreage in the south, recreational lots near lakes and rivers. Water rights in Idaho are recorded with the Department of Water Resources and do not always follow the land automatically. Easements across neighboring private or timber-company land should be in writing. We check both before accepting acreage.
 
+## The Treasure Valley, the panhandle and irrigation districts
+
+Ada and Canyon counties around Boise, Meridian and Nampa, and Kootenai and Bonner counties around Coeur d'Alene and Sandpoint, have seen some of the fastest price growth in the country, and property there sells readily. Much of southern Idaho farmland lies inside an irrigation district or canal company. The district bills an annual assessment whether or not the water is used, and an unpaid assessment is a lien on the land that can lead to its own sale.
+
+## Idaho at a glance
+
+| | |
+|---|---|
+| Where deeds are kept | 44 counties |
+| State income tax | Yes |
+| Community property state | Yes |
+
 ## Next step
 
 Send the address or parcel number with the form above. We check ownership, taxes and liens at no cost and reply in writing. The federal deduction rules are on our main [real estate donation page](https://marylandfurbabies.org/donate-real-estate/), and other routes are in [six ways to donate real estate, compared](https://marylandfurbabies.org/donate-real-estate/options/).
@@ -34,6 +46,10 @@ No. Idaho has no transfer or deed tax. A recording fee is the only charge at the
 ### Does my spouse have to sign?
 
 Usually yes. Idaho treats property acquired during marriage as community property, and title companies require both signatures.
+
+### Do irrigation district assessments matter when I donate Idaho land?
+
+Yes. We ask the district for the balance and count it with the taxes. Tell us the district or canal company named on your bill.
 
 ---
 Maryland Fur Babies is a charity, not a tax or legal adviser. General information only.

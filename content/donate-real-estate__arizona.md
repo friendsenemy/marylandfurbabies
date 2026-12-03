@@ -24,6 +24,18 @@ Arizona is a community property state. Real estate acquired during a marriage ge
 
 In the 1960s and 1970s, developers sold tens of thousands of Arizona lots by mail and from sales offices in other states. Many are in Apache, Navajo, Mohave and Cochise counties, and a large share still have no power, water or maintained road. They can be donated, but value varies enormously from one subdivision to the next. Some sell readily to off-grid buyers and some barely cover the taxes owed.
 
+## Water, power and the February lien sale
+
+In metro Phoenix and Tucson nearly any house or lot will sell. Outside the cities the questions are water and power. Many rural parcels have no well and no utility line, and owners haul water. A lot with a shared well agreement or a nearby power pole is worth much more than the same lot without one. Arizona counties also sell tax liens on unpaid property taxes every February, and a lien holder can ask a court to foreclose three years after the sale.
+
+## Arizona at a glance
+
+| | |
+|---|---|
+| Where deeds are kept | 15 counties |
+| State income tax | Yes |
+| Community property state | Yes |
+
 ## Next step
 
 Send the address or parcel number with the form above. We check ownership, taxes and liens at no cost and reply in writing. The federal deduction rules are on our main [real estate donation page](/donate-real-estate/), and other routes are in [six ways to donate real estate, compared](/donate-real-estate/options/).
@@ -37,3 +49,7 @@ Usually not. Arizona exempts gifts from the affidavit requirement, and the exemp
 ### Can I donate an Arizona lot I have never seen?
 
 Yes. The parcel number from your tax bill lets us locate it in the county assessor's records and check access and taxes.
+
+### A tax lien was sold on my Arizona land. Can I still donate it?
+
+Yes, if the lien is paid off first through the county treasurer. The payoff grows with interest, so tell us the parcel number and the year the lien was sold.

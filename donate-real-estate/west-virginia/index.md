@@ -21,6 +21,18 @@ In West Virginia the minerals under a tract are very often owned by someone othe
 
 Unpaid taxes on West Virginia property lead to a sale of the tax lien, and unredeemed parcels are certified to the State Auditor, whose deputy commissioners resell them. Separately taxed mineral interests are lost this way more often than surface, because the tax bill goes to an old address. Many tracts are also heirs property. We check the tax status of every interest involved.
 
+## The Eastern Panhandle, flood plains and mobile home titles
+
+Berkeley and Jefferson counties in the Eastern Panhandle have grown with commuters to the Washington area, and houses there sell quickly. Elsewhere, much housing stands along creeks and rivers in narrow valleys, and a flood zone designation affects both insurance and price. Many rural parcels hold a manufactured home. In West Virginia the home has its own motor vehicle title unless the owner has canceled the title and made the home part of the real estate.
+
+## West Virginia at a glance
+
+| | |
+|---|---|
+| Where deeds are kept | 55 counties |
+| State income tax | Yes |
+| Community property state | No |
+
 ## Next step
 
 Send the address or parcel number with the form above. We check ownership, taxes and liens at no cost and reply in writing. The federal deduction rules are on our main [real estate donation page](https://marylandfurbabies.org/donate-real-estate/), and other routes are in [six ways to donate real estate, compared](https://marylandfurbabies.org/donate-real-estate/options/).
@@ -34,6 +46,10 @@ Yes, if it is leased or producing. Send the county, district, and a royalty stat
 ### Is transfer tax owed on a gift of West Virginia land?
 
 No. A gift is exempt, and the declaration on the deed states that.
+
+### There is a mobile home on my West Virginia land. Does it transfer with the deed?
+
+Only if its title was canceled and it was converted to real property. Otherwise the title is signed over separately.
 
 ---
 Maryland Fur Babies is a charity, not a tax or legal adviser. General information only.

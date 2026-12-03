@@ -24,6 +24,18 @@ Under the Oklahoma Constitution a deed to the family homestead is void unless bo
 
 Mineral rights across Oklahoma have been severed and inherited separately for a century. A deed that says nothing about minerals conveys whatever the grantor owns, so it is important to say what you intend to give. In eastern Oklahoma, some land owned by citizens of the Five Tribes is restricted, and a transfer may need approval through a state district court or the Bureau of Indian Affairs. We ask about both.
 
+## The June resale
+
+Oklahoma has one tax sale that matters to owners. When property taxes have been unpaid for three years or more, the county treasurer sells the property at the tax resale, held on the second Monday of June in every county. The owner can pay the full delinquent amount at any time before the resale begins. After that the property is gone. We hear from heirs in May who have just found the notice, and there is rarely time left.
+
+## Oklahoma at a glance
+
+| | |
+|---|---|
+| Where deeds are kept | 77 counties |
+| State income tax | Yes |
+| Community property state | No |
+
 ## Next step
 
 Send the address or parcel number with the form above. We check ownership, taxes and liens at no cost and reply in writing. The federal deduction rules are on our main [real estate donation page](/donate-real-estate/), and other routes are in [six ways to donate real estate, compared](/donate-real-estate/options/).
@@ -37,3 +49,7 @@ Generally no. The tax is based on consideration, and a gift has none.
 ### Can I keep the mineral rights and donate the surface?
 
 Yes. The deed reserves the minerals to you. Say so at the start.
+
+### My Oklahoma property is listed for the June resale. Can I donate it?
+
+Only if the delinquent taxes are paid before the resale starts. Contact us as early as you can, and have the county and parcel number ready.

@@ -24,6 +24,18 @@ Form 521 reports the parties, the property and the nature of the transfer to the
 
 Nebraska farmland and pasture hold their value and sell readily, often to the neighbor already farming them. A share of an inherited quarter section is a strong gift. Houses in small towns are more variable. Nebraska also sells delinquent taxes as certificates to private investors, who can foreclose after three years, so a parcel with an outstanding tax certificate needs to be looked at with a calendar in hand.
 
+## Tax certificates in March, and irrigated acres
+
+Nebraska counties sell tax certificates for unpaid property taxes on the first Monday in March. The holder can begin foreclosure or apply for a deed three years later. In farm country the value of ground depends heavily on water. Groundwater use is managed by Natural Resources Districts, which certify which acres may be irrigated, and those certified acres are tied to the land. An appraiser will want to know how many acres are certified before valuing a quarter section.
+
+## Nebraska at a glance
+
+| | |
+|---|---|
+| Where deeds are kept | 93 counties |
+| State income tax | Yes |
+| Community property state | No |
+
 ## Next step
 
 Send the address or parcel number with the form above. We check ownership, taxes and liens at no cost and reply in writing. The federal deduction rules are on our main [real estate donation page](/donate-real-estate/), and other routes are in [six ways to donate real estate, compared](/donate-real-estate/options/).
@@ -37,3 +49,7 @@ Nebraska's Real Estate Transfer Statement. It is required with every deed, inclu
 ### Can I donate farmland that is leased to a tenant?
 
 Yes. The lease continues, and we need a copy of it or its basic terms.
+
+### Do irrigation rights transfer with donated Nebraska farmland?
+
+Certified irrigated acres generally stay with the land, and the Natural Resources District is told about the new owner. Send us the county and legal description.

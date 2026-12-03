@@ -1,0 +1,36 @@
+# The property giving blog.
+
+> Short, plain answers to the questions people ask before they give a house or land to charity. Written by a small animal rescue that accepts real estate in all 50 states.
+
+- Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
+- Web page: https://marylandfurbabies.org/blog/
+- Last reviewed: 2026-12-03
+
+## The short answer
+
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 5 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+
+## All posts
+
+### [What happens to a house after you donate it to charity?](https://marylandfurbabies.org/blog/what-happens-after-you-donate-a-house/)
+
+How it works · 2026-12-03. After a house is donated, the charity almost always sells it. Learn why, how soon, what the IRS is told about the sale price, and what you can ask for.
+
+### [Donating real estate before December 31: what actually has to be done.](https://marylandfurbabies.org/blog/donate-real-estate-before-december-31/)
+
+Deadlines · 2026-12-03. What has to be finished by December 31 for a house or land gift to count on this year's tax return, what can wait until spring, and when to stop rushing.
+
+### [Can you donate a house that still has a mortgage?](https://marylandfurbabies.org/blog/donate-house-with-a-mortgage/)
+
+Mortgages · 2026-12-03. A house that still has a loan can be given to charity, but the IRS treats part of it as a sale. See how the math works and when the gift stops making sense.
+
+### [Donating a house to the fire department for training: is there a tax deduction?](https://marylandfurbabies.org/blog/donate-house-to-fire-department-tax-deduction/)
+
+Tax deductions · 2026-12-03. Letting firefighters burn an old house for training rarely earns a tax deduction. See what the courts decided, what it costs, and what works better.
+
+### [Can you donate a timeshare to charity?](https://marylandfurbabies.org/blog/can-you-donate-a-timeshare-to-charity/)
+
+What charities accept · 2026-12-03. Most charities refuse timeshares, and the tax deduction is usually far smaller than owners expect. Here is why, how to spot a scam, and real ways out.
+
+---
+Maryland Fur Babies is a charity, not a tax or legal adviser. General information only.

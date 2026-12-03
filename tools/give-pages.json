@@ -1,10 +1,85 @@
 [
  {
+  "slug": "blog",
+  "url": "https://marylandfurbabies.org/blog/",
+  "title": "Property Giving Blog | Maryland Fur Babies",
+  "desc": "Plain answers about donating a house, land or other real estate to charity: deadlines, mortgages, appraisals, taxes and what charities really accept.",
+  "updated": "2026-12-03",
+  "published": "",
+  "h1": "The property giving blog.",
+  "tag": "",
+  "faqs": 0,
+  "words": 278
+ },
+ {
+  "slug": "blog/can-you-donate-a-timeshare-to-charity",
+  "url": "https://marylandfurbabies.org/blog/can-you-donate-a-timeshare-to-charity/",
+  "title": "Can You Donate a Timeshare to Charity? Honest Answer",
+  "desc": "Most charities refuse timeshares, and the tax deduction is usually far smaller than owners expect. Here is why, how to spot a scam, and real ways out.",
+  "updated": "2026-12-03",
+  "published": "2026-12-03",
+  "h1": "Can you donate a timeshare to charity?",
+  "tag": "What charities accept",
+  "faqs": 4,
+  "words": 920
+ },
+ {
+  "slug": "blog/donate-house-to-fire-department-tax-deduction",
+  "url": "https://marylandfurbabies.org/blog/donate-house-to-fire-department-tax-deduction/",
+  "title": "Donating a House to the Fire Department: Tax Truth",
+  "desc": "Letting firefighters burn an old house for training rarely earns a tax deduction. See what the courts decided, what it costs, and what works better.",
+  "updated": "2026-12-03",
+  "published": "2026-12-03",
+  "h1": "Donating a house to the fire department for training: is there a tax deduction?",
+  "tag": "Tax deductions",
+  "faqs": 4,
+  "words": 915
+ },
+ {
+  "slug": "blog/donate-house-with-a-mortgage",
+  "url": "https://marylandfurbabies.org/blog/donate-house-with-a-mortgage/",
+  "title": "Can You Donate a House With a Mortgage? Yes, But",
+  "desc": "A house that still has a loan can be given to charity, but the IRS treats part of it as a sale. See how the math works and when the gift stops making sense.",
+  "updated": "2026-12-03",
+  "published": "2026-12-03",
+  "h1": "Can you donate a house that still has a mortgage?",
+  "tag": "Mortgages",
+  "faqs": 4,
+  "words": 970
+ },
+ {
+  "slug": "blog/donate-real-estate-before-december-31",
+  "url": "https://marylandfurbabies.org/blog/donate-real-estate-before-december-31/",
+  "title": "Donating Real Estate Before December 31: The Deadline",
+  "desc": "What has to be finished by December 31 for a house or land gift to count on this year's tax return, what can wait until spring, and when to stop rushing.",
+  "updated": "2026-12-03",
+  "published": "2026-12-03",
+  "h1": "Donating real estate before December 31: what actually has to be done.",
+  "tag": "Deadlines",
+  "faqs": 4,
+  "words": 970
+ },
+ {
+  "slug": "blog/what-happens-after-you-donate-a-house",
+  "url": "https://marylandfurbabies.org/blog/what-happens-after-you-donate-a-house/",
+  "title": "What Happens to a House After You Donate It?",
+  "desc": "After a house is donated, the charity almost always sells it. Learn why, how soon, what the IRS is told about the sale price, and what you can ask for.",
+  "updated": "2026-12-03",
+  "published": "2026-12-03",
+  "h1": "What happens to a house after you donate it to charity?",
+  "tag": "How it works",
+  "faqs": 4,
+  "words": 942
+ },
+ {
   "slug": "donate-house-to-charity",
   "url": "https://marylandfurbabies.org/donate-house-to-charity/",
   "title": "Donate a House to Charity: How It Works in 2026",
   "desc": "How to donate a house to charity: who accepts houses, what Habitat, churches and fire departments actually do with them, the steps, and the tax deduction.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "How to donate a house to charity.",
+  "tag": "",
   "faqs": 5,
   "words": 880
  },
@@ -14,6 +89,9 @@
   "title": "Donate an Inherited House to Charity | How It Works",
   "desc": "Inherited a house you do not want to keep or sell? How heirs and executors can donate it to a 501(c)(3) animal rescue, and what probate must do first.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donate an inherited house instead of carrying it.",
+  "tag": "",
   "faqs": 5,
   "words": 823
  },
@@ -23,6 +101,9 @@
   "title": "Donate Land to Charity: Who Accepts It and Who Won't",
   "desc": "Nature Conservancy, Habitat, land trusts and governments all turn down most donated land. See what each one takes, and where land they decline can still go.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Who accepts donated land, and what to do when they say no.",
+  "tag": "",
   "faqs": 5,
   "words": 1008
  },
@@ -32,6 +113,9 @@
   "title": "Donate Land to Charity: Vacant Lots & Acreage",
   "desc": "Stop paying taxes on land you do not use. Donate a vacant lot, wooded acreage or farmland to Maryland Fur Babies, a 501(c)(3) animal rescue, in any state.",
   "updated": "2026-12-02",
+  "published": "",
+  "h1": "Donate land you no longer use. It can feed animals instead of a tax bill.",
+  "tag": "",
   "faqs": 7,
   "words": 1112
  },
@@ -41,6 +125,9 @@
   "title": "Donate Real Estate to Charity | Help Rescue Animals",
   "desc": "Donate a house, land or commercial property to Maryland Fur Babies, a 501(c)(3) animal rescue. Any U.S. state, title problems considered. Here is how it works.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donate real estate and turn it into care for rescued animals.",
+  "tag": "",
   "faqs": 8,
   "words": 2090
  },
@@ -50,6 +137,9 @@
   "title": "Donate Real Estate in Alabama | Deed & Tax Rules",
   "desc": "Recorded with the county Judge of Probate; form RT-1 goes with every deed. How to donate a house or land in Alabama to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Alabama: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 516
  },
@@ -59,6 +149,9 @@
   "title": "Donate Real Estate in Alaska | Deed & Tax Rules",
   "desc": "No transfer tax, no state income tax, and deeds are filed by recording district. How to donate a house or land in Alaska to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Alaska: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 487
  },
@@ -68,6 +161,9 @@
   "title": "Donate Real Estate in Arizona | Deed & Tax Rules",
   "desc": "No transfer tax; an Affidavit of Property Value or an exemption code goes on the deed. How to donate a house or land in Arizona to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Arizona: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 488
  },
@@ -77,6 +173,9 @@
   "title": "Donate Real Estate in Arkansas | Deed & Tax Rules",
   "desc": "Recorded with the Circuit Clerk; a transfer tax affidavit is filed even on a gift. How to donate a house or land in Arkansas to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Arkansas: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 488
  },
@@ -86,6 +185,9 @@
   "title": "Donate Real Estate in California | Deed & Tax Rules",
   "desc": "A grant deed, a Preliminary Change of Ownership Report and a stated transfer tax exemption. Donate California property to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in California: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 523
  },
@@ -95,6 +197,9 @@
   "title": "Donate Real Estate in Colorado | Deed & Tax Rules",
   "desc": "A one-cent documentary fee on consideration, and mountain towns with their own transfer taxes. Donate Colorado property to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Colorado: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 480
  },
@@ -104,6 +209,9 @@
   "title": "Donate Real Estate in Connecticut | Deed & Tax Rules",
   "desc": "Deeds are recorded by the town clerk and need two witnesses. How to donate a house or land in Connecticut to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Connecticut: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 470
  },
@@ -113,6 +221,9 @@
   "title": "Donate Real Estate in Delaware | Deed & Tax Rules",
   "desc": "Three counties, a transfer tax return with every deed, and attorney-handled closings. How to donate a house or land in Delaware to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Delaware: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 467
  },
@@ -122,6 +233,9 @@
   "title": "Donate Real Estate in Washington DC | Deed & Tax Rules",
   "desc": "Recorded with the DC Recorder of Deeds using Form FP-7/C; vacant property is taxed heavily. Donate Washington, DC property to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Washington, DC: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 475
  },
@@ -131,6 +245,9 @@
   "title": "Donate Real Estate in Florida | Deed & Tax Rules",
   "desc": "Two witnesses on the deed, documentary stamps on any mortgage, and no state income tax. How to donate a house or land in Florida to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Florida: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 487
  },
@@ -140,6 +257,9 @@
   "title": "Donate Real Estate in Georgia | Deed & Tax Rules",
   "desc": "A PT-61 filed online, a notary plus a second witness, and attorney closings. How to donate a house or land in Georgia to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Georgia: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 473
  },
@@ -149,6 +269,9 @@
   "title": "Donate Real Estate in Hawaii | Deed & Tax Rules",
   "desc": "One statewide Bureau of Conveyances and two recording systems. How to donate a house or land in Hawaii to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Hawaii: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 476
  },
@@ -158,6 +281,9 @@
   "title": "Donate Real Estate in Idaho | Deed & Tax Rules",
   "desc": "No transfer tax, community property rules, and sale prices are not public. How to donate a house or land in Idaho to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Idaho: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 440
  },
@@ -167,6 +293,9 @@
   "title": "Donate Real Estate in Illinois | Deed & Tax Rules",
   "desc": "A PTAX-203 or a stated exemption, plus municipal transfer stamps in Chicago and many suburbs. Donate Illinois property to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Illinois: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 495
  },
@@ -176,6 +305,9 @@
   "title": "Donate Real Estate in Indiana | Deed & Tax Rules",
   "desc": "The County Auditor endorses the deed first; no transfer tax. How to donate a house or land in Indiana to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Indiana: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 460
  },
@@ -185,6 +317,9 @@
   "title": "Donate Real Estate in Iowa | Deed & Tax Rules",
   "desc": "A groundwater hazard statement with every deed, and no title insurance sold in the state. How to donate a house or land in Iowa to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Iowa: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 489
  },
@@ -194,6 +329,9 @@
   "title": "Donate Real Estate in Kansas | Deed & Tax Rules",
   "desc": "No transfer tax and no mortgage registration tax; mineral interests are often separate. How to donate a house or land in Kansas to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Kansas: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 469
  },
@@ -203,6 +341,9 @@
   "title": "Donate Real Estate in Kentucky | Deed & Tax Rules",
   "desc": "A sworn consideration certificate signed by both sides, filed with the County Clerk. How to donate a house or land in Kentucky to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Kentucky: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 499
  },
@@ -212,6 +353,9 @@
   "title": "Donate Real Estate in Louisiana | Deed & Tax Rules",
   "desc": "A gift of land must be an authentic act: a notary and two witnesses. How to donate a house or land in Louisiana to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Louisiana: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 491
  },
@@ -221,6 +365,9 @@
   "title": "Donate Real Estate in Maine | Deed & Tax Rules",
   "desc": "A transfer tax declaration with every deed, and penalties when land leaves Tree Growth. How to donate a house or land in Maine to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Maine: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 500
  },
@@ -230,6 +377,9 @@
   "title": "Donate Real Estate in Maryland: Deed & Tax Rules",
   "desc": "How to donate a Maryland house or land to charity: intake sheet, lien certificate, taxes paid first, ground rent and tax sale timing. Local 501(c)(3).",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Maryland, explained by a Maryland charity.",
+  "tag": "",
   "faqs": 7,
   "words": 1456
  },
@@ -239,6 +389,9 @@
   "title": "Donate Real Estate in Allegany County, MD | Local Charity",
   "desc": "Older homes in Cumberland and Frostburg, mountain land, and coal rights owned separately. Donate Allegany County, MD property to a local 501(c)(3).",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating a house or land in Allegany County, Maryland.",
+  "tag": "",
   "faqs": 2,
   "words": 374
  },
@@ -248,6 +401,9 @@
   "title": "Donate Real Estate in Anne Arundel County, MD",
   "desc": "More than 500 miles of shoreline, old waterfront communities and Critical Area rules. Donate Anne Arundel County, MD property to a local 501(c)(3).",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating a house or land in Anne Arundel County, Maryland.",
+  "tag": "",
   "faqs": 2,
   "words": 381
  },
@@ -257,6 +413,9 @@
   "title": "Donate Real Estate in Baltimore City, MD | Local Charity",
   "desc": "Rowhouses, ground rent, water bills, vacant building notices and the May tax sale. Donate a house or land in Baltimore City, Maryland to a local 501(c)(3).",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating a house or land in Baltimore City, Maryland.",
+  "tag": "",
   "faqs": 2,
   "words": 411
  },
@@ -266,6 +425,9 @@
   "title": "Donate Real Estate in Baltimore County, MD | Local Charity",
   "desc": "No incorporated towns, a rural north held back by the growth line, and older east side rowhomes. Donate Baltimore County, MD property to a local 501(c)(3).",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating a house or land in Baltimore County, Maryland.",
+  "tag": "",
   "faqs": 2,
   "words": 373
  },
@@ -275,6 +437,9 @@
   "title": "Donate Real Estate in Calvert County, MD | Local Charity",
   "desc": "A peninsula between the Bay and the Patuxent, with cliffs, ranch-club lots and development rights. Donate Calvert County, MD property to a local 501(c)(3).",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating a house or land in Calvert County, Maryland.",
+  "tag": "",
   "faqs": 2,
   "words": 368
  },
@@ -284,6 +449,9 @@
   "title": "Donate Real Estate in Caroline County, MD | Local Charity",
   "desc": "The one Eastern Shore county with no Bay or ocean frontage: farms, small towns and the Choptank. Donate Caroline County, MD property to a local 501(c)(3).",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating a house or land in Caroline County, Maryland.",
+  "tag": "",
   "faqs": 2,
   "words": 359
  },
@@ -293,6 +461,9 @@
   "title": "Donate Real Estate in Carroll County, MD | Local Charity",
   "desc": "Farmland preservation, eight towns, and wells and septic outside the sewer areas. Donate a house or land in Carroll County, Maryland to a local 501(c)(3).",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating a house or land in Carroll County, Maryland.",
+  "tag": "",
   "faqs": 2,
   "words": 344
  },
@@ -302,6 +473,9 @@
   "title": "Donate Real Estate in Cecil County, MD | Local Charity",
   "desc": "Between Baltimore and Philadelphia on I-95, with five rivers and many seasonal communities. Donate Cecil County, MD property to a local 501(c)(3).",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating a house or land in Cecil County, Maryland.",
+  "tag": "",
   "faqs": 2,
   "words": 343
  },
@@ -311,6 +485,9 @@
   "title": "Donate Real Estate in Charles County, MD | Local Charity",
   "desc": "Waldorf and St. Charles in the north, rural Nanjemoy and river villages to the south and west. Donate Charles County, MD property to a local 501(c)(3).",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating a house or land in Charles County, Maryland.",
+  "tag": "",
   "faqs": 2,
   "words": 378
  },
@@ -320,6 +497,9 @@
   "title": "Donate Real Estate in Dorchester County, MD | Local Charity",
   "desc": "Low-lying land, marsh and flood zones south of Cambridge, and historic houses in town. Donate Dorchester County, MD property to a local 501(c)(3).",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating a house or land in Dorchester County, Maryland.",
+  "tag": "",
   "faqs": 2,
   "words": 347
  },
@@ -329,6 +509,9 @@
   "title": "Donate Real Estate in Frederick County, MD | Local Charity",
   "desc": "Maryland's largest county by land area: a fast-growing city, twelve towns and protected farmland. Donate Frederick County, MD property to a local 501(c)(3).",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating a house or land in Frederick County, Maryland.",
+  "tag": "",
   "faqs": 2,
   "words": 346
  },
@@ -338,6 +521,9 @@
   "title": "Donate Real Estate in Garrett County, MD | Local Charity",
   "desc": "Deep Creek Lake vacation property, mountain acreage, and gas and coal rights held apart. Donate Garrett County, MD property to a local 501(c)(3).",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating a house or land in Garrett County, Maryland.",
+  "tag": "",
   "faqs": 2,
   "words": 358
  },
@@ -347,6 +533,9 @@
   "title": "Donate Real Estate in Harford County, MD | Local Charity",
   "desc": "Growth kept along Route 40 and I-95, the Proving Ground, and farm country to the north. Donate a house or land in Harford County, Maryland to a local 501(c)(3).",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating a house or land in Harford County, Maryland.",
+  "tag": "",
   "faqs": 2,
   "words": 344
  },
@@ -356,6 +545,9 @@
   "title": "Donate Real Estate in Howard County, MD | Local Charity",
   "desc": "Columbia's annual charge, Ellicott City's flood history, and a rural west on wells and septic. Donate Howard County, MD property to a local 501(c)(3).",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating a house or land in Howard County, Maryland.",
+  "tag": "",
   "faqs": 2,
   "words": 359
  },
@@ -365,6 +557,9 @@
   "title": "Donate Real Estate in Kent County, MD | Local Charity",
   "desc": "Maryland's least populated county: Chestertown, Bay villages and large waterfront farms. Donate a house or land in Kent County, Maryland to a local 501(c)(3).",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating a house or land in Kent County, Maryland.",
+  "tag": "",
   "faqs": 2,
   "words": 372
  },
@@ -374,6 +569,9 @@
   "title": "Donate Real Estate in Montgomery County, MD | Local Charity",
   "desc": "Maryland's most populous county: high values, many condos and a 93,000-acre farm reserve. Donate Montgomery County, MD property to a local 501(c)(3).",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating a house or land in Montgomery County, Maryland.",
+  "tag": "",
   "faqs": 2,
   "words": 352
  },
@@ -383,6 +581,9 @@
   "title": "Donate Real Estate in Prince George's County, MD",
   "desc": "Twenty-seven municipalities, older inside-the-Beltway homes and rural land in the south. Donate Prince George's County, MD property to a local 501(c)(3).",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating a house or land in Prince George's County, Maryland.",
+  "tag": "",
   "faqs": 2,
   "words": 363
  },
@@ -392,6 +593,9 @@
   "title": "Donate Real Estate in Queen Anne's County, MD",
   "desc": "Kent Island at the foot of the Bay Bridge, with old platted lots and farmland beyond. Donate Queen Anne's County, MD property to a local 501(c)(3).",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating a house or land in Queen Anne's County, Maryland.",
+  "tag": "",
   "faqs": 2,
   "words": 338
  },
@@ -401,6 +605,9 @@
   "title": "Donate Real Estate in Somerset County, MD | Local Charity",
   "desc": "Crisfield, Deal Island and Smith Island: low prices, tidal land and a working waterfront. Donate Somerset County, MD property to a local 501(c)(3).",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating a house or land in Somerset County, Maryland.",
+  "tag": "",
   "faqs": 2,
   "words": 342
  },
@@ -410,6 +617,9 @@
   "title": "Donate Real Estate in St. Mary's County, MD | Local Charity",
   "desc": "Tidewater shoreline on three sides, a Navy town, and the earliest tax sale in the state. Donate St. Mary's County, MD property to a local 501(c)(3).",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating a house or land in St. Mary's County, Maryland.",
+  "tag": "",
   "faqs": 2,
   "words": 376
  },
@@ -419,6 +629,9 @@
   "title": "Donate Real Estate in Talbot County, MD | Local Charity",
   "desc": "About 600 miles of tidal shoreline, waterfront estates and four historic towns. Donate a house or land in Talbot County, Maryland to a local 501(c)(3).",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating a house or land in Talbot County, Maryland.",
+  "tag": "",
   "faqs": 2,
   "words": 347
  },
@@ -428,6 +641,9 @@
   "title": "Donate Real Estate in Washington County, MD | Local Charity",
   "desc": "Hagerstown at the crossing of I-70 and I-81, with orchards, battlefields and mountain land. Donate Washington County, MD property to a local 501(c)(3).",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating a house or land in Washington County, Maryland.",
+  "tag": "",
   "faqs": 2,
   "words": 327
  },
@@ -437,6 +653,9 @@
   "title": "Donate Real Estate in Wicomico County, MD | Local Charity",
   "desc": "Salisbury, the Eastern Shore's largest city, with student rentals and poultry country around it. Donate Wicomico County, MD property to a local 501(c)(3).",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating a house or land in Wicomico County, Maryland.",
+  "tag": "",
   "faqs": 2,
   "words": 342
  },
@@ -446,6 +665,9 @@
   "title": "Donate Real Estate in Worcester County, MD | Local Charity",
   "desc": "Maryland's only ocean county: Ocean City condos, Ocean Pines and farm towns inland. Donate a house or land in Worcester County, Maryland to a local 501(c)(3).",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating a house or land in Worcester County, Maryland.",
+  "tag": "",
   "faqs": 2,
   "words": 369
  },
@@ -455,6 +677,9 @@
   "title": "Donate Real Estate in Massachusetts | Deed & Tax Rules",
   "desc": "Recorded land or registered land, and a municipal lien certificate to show taxes are paid. Donate Massachusetts property to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Massachusetts: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 475
  },
@@ -464,6 +689,9 @@
   "title": "Donate Real Estate in Michigan | Deed & Tax Rules",
   "desc": "A tax certification from the County Treasurer and a Property Transfer Affidavit. How to donate a house or land in Michigan to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Michigan: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 467
  },
@@ -473,6 +701,9 @@
   "title": "Donate Real Estate in Minnesota | Deed & Tax Rules",
   "desc": "Abstract or Torrens title, the auditor's taxes-paid stamp, and a well disclosure. How to donate a house or land in Minnesota to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Minnesota: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 471
  },
@@ -482,6 +713,9 @@
   "title": "Donate Real Estate in Mississippi | Deed & Tax Rules",
   "desc": "Recorded with the Chancery Clerk; no transfer tax. How to donate a house or land in Mississippi to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Mississippi: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 459
  },
@@ -491,6 +725,9 @@
   "title": "Donate Real Estate in Missouri | Deed & Tax Rules",
   "desc": "No transfer tax, a spouse's signature required, and lake lots with association dues. How to donate a house or land in Missouri to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Missouri: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 479
  },
@@ -500,6 +737,9 @@
   "title": "Donate Real Estate in Montana | Deed & Tax Rules",
   "desc": "No transfer tax, a confidential Realty Transfer Certificate, and water rights to update. How to donate a house or land in Montana to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Montana: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 452
  },
@@ -509,6 +749,9 @@
   "title": "Donate Real Estate in Nebraska | Deed & Tax Rules",
   "desc": "Form 521 with every deed, and exemptions claimed on that form. How to donate a house or land in Nebraska to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Nebraska: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 453
  },
@@ -518,6 +761,9 @@
   "title": "Donate Real Estate in Nevada | Deed & Tax Rules",
   "desc": "A Declaration of Value with the deed, community property, and no state income tax. How to donate a house or land in Nevada to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Nevada: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 465
  },
@@ -527,6 +773,9 @@
   "title": "Donate Real Estate in New Hampshire | Deed & Tax Rules",
   "desc": "Transfer tax declarations, an inventory form, and the current use change tax. How to donate a house or land in New Hampshire to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in New Hampshire: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 492
  },
@@ -536,6 +785,9 @@
   "title": "Donate Real Estate in New Jersey | Deed & Tax Rules",
   "desc": "An Affidavit of Consideration, a GIT/REP form, and tax sale certificates. How to donate a house or land in New Jersey to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in New Jersey: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 484
  },
@@ -545,6 +797,9 @@
   "title": "Donate Real Estate in New Mexico | Deed & Tax Rules",
   "desc": "No transfer tax, community property, and subdivisions with no utilities. How to donate a house or land in New Mexico to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in New Mexico: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 449
  },
@@ -554,6 +809,9 @@
   "title": "Donate Real Estate in New York | Deed & Tax Rules",
   "desc": "Form TP-584 and an RP-5217 with every deed; New York City files through ACRIS. How to donate a house or land in New York to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in New York: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 467
  },
@@ -563,6 +821,9 @@
   "title": "Donate Real Estate in North Carolina | Deed & Tax Rules",
   "desc": "A gift deed is exempt from excise tax, and many counties check for unpaid taxes first. Donate North Carolina property to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in North Carolina: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 483
  },
@@ -572,6 +833,9 @@
   "title": "Donate Real Estate in North Dakota | Deed & Tax Rules",
   "desc": "The auditor certifies taxes are paid, and minerals are usually owned separately. How to donate a house or land in North Dakota to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in North Dakota: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 448
  },
@@ -581,6 +845,9 @@
   "title": "Donate Real Estate in Ohio | Deed & Tax Rules",
   "desc": "The County Auditor transfers the deed first, and a spouse must release dower. How to donate a house or land in Ohio to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Ohio: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 439
  },
@@ -590,6 +857,9 @@
   "title": "Donate Real Estate in Oklahoma | Deed & Tax Rules",
   "desc": "Recorded with the County Clerk; homestead needs both spouses and minerals are often severed. Donate Oklahoma property to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Oklahoma: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 443
  },
@@ -599,6 +869,9 @@
   "title": "6 Ways to Donate Real Estate to Charity, Compared",
   "desc": "Compare six ways to give real estate to charity: direct gift, processors, specialist charities, donor-advised funds, bargain sale and bequest.",
   "updated": "2026-12-02",
+  "published": "",
+  "h1": "Six ways to donate real estate to charity, and who each one suits.",
+  "tag": "",
   "faqs": 5,
   "words": 1566
  },
@@ -608,6 +881,9 @@
   "title": "Donate Real Estate in Oregon | Deed & Tax Rules",
   "desc": "No transfer tax in 35 of 36 counties, and required wording on every deed. How to donate a house or land in Oregon to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Oregon: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 448
  },
@@ -617,6 +893,9 @@
   "title": "Donate Real Estate in Pennsylvania | Deed & Tax Rules",
   "desc": "Transfer tax can apply by computed value, so the exclusion is checked first. How to donate a house or land in Pennsylvania to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Pennsylvania: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 488
  },
@@ -626,6 +905,9 @@
   "title": "Donate Real Estate in Rhode Island | Deed & Tax Rules",
   "desc": "Deeds are recorded at city or town hall, and nonresident sellers face withholding rules. Donate Rhode Island property to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Rhode Island: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 467
  },
@@ -635,6 +917,9 @@
   "title": "Donate Real Estate in South Carolina | Deed & Tax Rules",
   "desc": "Two witnesses, an affidavit of consideration, and an attorney at closing. How to donate a house or land in South Carolina to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in South Carolina: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 459
  },
@@ -644,6 +929,9 @@
   "title": "Donate Real Estate in South Dakota | Deed & Tax Rules",
   "desc": "A Certificate of Real Estate Value with the deed, and no state income tax. How to donate a house or land in South Dakota to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in South Dakota: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 464
  },
@@ -653,6 +941,9 @@
   "title": "Donate Real Estate in Tennessee | Deed & Tax Rules",
   "desc": "An oath of value on every deed, and no state income tax. How to donate a house or land in Tennessee to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Tennessee: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 467
  },
@@ -662,6 +953,9 @@
   "title": "Donate Real Estate in Texas | Deed & Tax Rules",
   "desc": "No transfer tax, no income tax, 254 counties, and both spouses sign for homestead. How to donate a house or land in Texas to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Texas: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 478
  },
@@ -671,6 +965,9 @@
   "title": "Donate Real Estate in Utah | Deed & Tax Rules",
   "desc": "No transfer tax, and a water rights addendum goes with the deed. How to donate a house or land in Utah to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Utah: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 454
  },
@@ -680,6 +977,9 @@
   "title": "Donate Real Estate in Vermont | Deed & Tax Rules",
   "desc": "Recorded by the town clerk, with an online property transfer tax return. How to donate a house or land in Vermont to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Vermont: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 462
  },
@@ -689,6 +989,9 @@
   "title": "Donate Real Estate in Virginia | Deed & Tax Rules",
   "desc": "Deeds must be prepared by the owner or a Virginia attorney, and gifts cite an exemption. How to donate a house or land in Virginia to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Virginia: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 475
  },
@@ -698,6 +1001,9 @@
   "title": "Donate Real Estate in Washington | Deed & Tax Rules",
   "desc": "A real estate excise tax affidavit with every deed, and gifts of mortgaged property are taxed. Donate Washington property to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Washington: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 472
  },
@@ -707,6 +1013,9 @@
   "title": "Donate Real Estate in West Virginia | Deed & Tax Rules",
   "desc": "Recorded with the County Clerk; minerals are taxed and owned separately from the surface. Donate West Virginia property to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in West Virginia: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 473
  },
@@ -716,6 +1025,9 @@
   "title": "Donate Real Estate in Wisconsin | Deed & Tax Rules",
   "desc": "An electronic transfer return receipt with every deed, and marital property rules. How to donate a house or land in Wisconsin to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Wisconsin: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 451
  },
@@ -725,6 +1037,9 @@
   "title": "Donate Real Estate in Wyoming | Deed & Tax Rules",
   "desc": "No transfer tax, no income tax, and a confidential Statement of Consideration. How to donate a house or land in Wyoming to a 501(c)(3) animal rescue.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Donating real estate in Wyoming: what the deed rules require.",
+  "tag": "",
   "faqs": 3,
   "words": 441
  },
@@ -734,6 +1049,9 @@
   "title": "Donate a Rental Property to Charity | Tax Guide",
   "desc": "Tired of being a landlord? Donating a rental property to a 501(c)(3) can avoid capital gains and depreciation recapture. See how it works, tenants included.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "Done being a landlord? Donate the rental.",
+  "tag": "",
   "faqs": 5,
   "words": 752
  },
@@ -743,6 +1061,9 @@
   "title": "Real Estate Donation Tax Deduction: 2026 Rules",
   "desc": "How the tax deduction for donating a house or land works in 2026: fair market value, the 30% limit, the new 0.5% floor and appraisals. Free estimator.",
   "updated": "2026-12-03",
+  "published": "",
+  "h1": "The tax deduction for donating real estate, explained for 2026.",
+  "tag": "",
   "faqs": 5,
   "words": 887
  }

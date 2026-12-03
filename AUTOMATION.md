@@ -60,3 +60,15 @@ The 50 state pages (Maryland is hand-written) come from `tools/states_a.txt` and
 
 - The property inquiry thank-you page fires the account's existing conversion so bidding has a signal.
 - Property keywords live in their own campaign because the donations campaign carries negatives (state names, "donate car") that would block them.
+
+## Daily blog engine (started 2026-12-03)
+
+- A scheduled task named "MFB daily blog engine" publishes 5 posts every weekday from `content-queue.md`, the same way the Pages of Purpose engine does. Its prompt is self-contained; this section is the readable copy.
+- A post is `content/blog__<slug>.md` and publishes at `/blog/<slug>/` with a Markdown twin. Front matter adds `tag`, `published` and `parent: Blog|/blog/`. `source_page` is `blog-<short-name>` and unique.
+- Build order with the blog: `gen_states.py`, `gen_md_counties.py`, `gen_blog_index.py`, `build_give.py`, `update_maps.py`, `check_duplicates.py`. The blog index, sitemap.xml, sitemap.md and llms.txt are regenerated, never hand-edited.
+- One question per post. 1,100 words or more. Every tax or legal fact is checked against IRS or official sources during the run; if it cannot be confirmed, the number is left out.
+- No near-duplicates: each post must score under 0.30 against every page, and no post repeats a question an existing page already answers.
+- Each post links to at least two existing pages, and its pillar page gets one sentence linking back (surgical replace, asserted).
+- One commit per post. Every push triggers `.github/workflows/indexnow.yml`, which sends every sitemap URL to IndexNow. Google reads the sitemap already submitted in Search Console.
+- Public-content rules apply: no people's names, no family story, no street address, no suggested donation amounts, never name Goodstack, nothing we do not accept presented as accepted.
+- The queue refills from Search Console queries and Google autocomplete when fewer than 5 `todo` rows remain.

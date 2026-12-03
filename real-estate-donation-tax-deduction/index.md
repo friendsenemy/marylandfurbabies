@@ -38,7 +38,7 @@ This is a rough illustration, not tax advice. It assumes the property was held m
 
 ## The paperwork
 
-1. **Qualified appraisal.** Required when you claim more than $5,000 for real estate. The appraiser must be independent, the appraisal can be dated no earlier than 60 days before the gift, and you must receive it before your return is due.
+1. **Qualified appraisal.** Required when you claim more than $5,000 for real estate. The appraiser must be independent, the appraisal can be dated no earlier than 60 days before the gift, and you must receive it before your return is due. Our post on [the appraisal rules for donated property over $5,000](https://marylandfurbabies.org/blog/donated-property-over-5000-appraisal-rules/) walks through the dates and the penalties.
 2. **Form 8283.** Filed with your return for non-cash gifts over $500. For real estate over $5,000 you complete Section B, the appraiser signs it, and the charity signs to acknowledge receipt.
 3. **Over $500,000.** A copy of the appraisal itself is attached to the return.
 4. **Written acknowledgment.** The charity gives you a letter describing the property and stating whether you received anything in return.

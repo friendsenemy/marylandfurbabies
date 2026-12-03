@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 367
+  "words": 409
  },
  {
   "slug": "blog/can-you-donate-a-timeshare-to-charity",
@@ -82,6 +82,18 @@
   "tag": "Other ways to give",
   "faqs": 4,
   "words": 1476
+ },
+ {
+  "slug": "blog/donated-property-over-5000-appraisal-rules",
+  "url": "https://marylandfurbabies.org/blog/donated-property-over-5000-appraisal-rules/",
+  "title": "Donated Property Over $5,000: The Appraisal Rules",
+  "desc": "Claiming over $5,000 for donated property triggers a qualified appraisal and Form 8283 Section B. See the 60-day window, who may appraise and the penalties.",
+  "updated": "2026-12-03",
+  "published": "2026-12-03",
+  "h1": "Donated property over $5,000: what the IRS requires before you can deduct it.",
+  "tag": "Paperwork",
+  "faqs": 4,
+  "words": 1508
  },
  {
   "slug": "blog/what-happens-after-you-donate-a-house",
@@ -1101,6 +1113,6 @@
   "h1": "The tax deduction for donating real estate, explained for 2026.",
   "tag": "",
   "faqs": 5,
-  "words": 941
+  "words": 960
  }
 ]

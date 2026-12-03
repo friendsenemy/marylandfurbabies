@@ -129,7 +129,7 @@
   "h1": "Donate real estate and turn it into care for rescued animals.",
   "tag": "",
   "faqs": 8,
-  "words": 2090
+  "words": 2130
  },
  {
   "slug": "donate-real-estate/alabama",
@@ -1056,6 +1056,18 @@
   "words": 752
  },
  {
+  "slug": "real-estate-donation-statistics",
+  "url": "https://marylandfurbabies.org/real-estate-donation-statistics/",
+  "title": "Real Estate Donation Statistics (2026): Sourced Figures",
+  "desc": "Current U.S. statistics on donating real estate, land and other non-cash property to charity, each with its source: IRS, Giving USA and ASPCA data.",
+  "updated": "2026-12-03",
+  "published": "",
+  "h1": "Real estate and property donation statistics, with sources.",
+  "tag": "",
+  "faqs": 4,
+  "words": 1160
+ },
+ {
   "slug": "real-estate-donation-tax-deduction",
   "url": "https://marylandfurbabies.org/real-estate-donation-tax-deduction/",
   "title": "Real Estate Donation Tax Deduction: 2026 Rules",
@@ -1065,6 +1077,6 @@
   "h1": "The tax deduction for donating real estate, explained for 2026.",
   "tag": "",
   "faqs": 5,
-  "words": 887
+  "words": 917
  }
 ]

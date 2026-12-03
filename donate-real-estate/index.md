@@ -105,6 +105,10 @@ Maryland Fur Babies is a small, family run, grass roots animal rescue based in M
 - 2026 Platinum Seal of Transparency from [Candid (GuideStar)](https://app.candid.org/profile/9790874/maryland-fur-babies-83-4101673), Candid's highest level.
 - Formal letter of support from a Baltimore City Council member, and approved by the State of Maryland for the Federal Surplus Property Donation Program. See our [press kit](https://marylandfurbabies.org/press.html).
 
+## The numbers behind property giving
+
+Individuals deducted $93.7 billion in non-cash gifts for tax year 2023, and real estate, land and easements were 14.9 percent of it. The sourced figures are on our [real estate donation statistics page](https://marylandfurbabies.org/real-estate-donation-statistics/).
+
 ## Real estate donation rules by state
 
 Deed form, recording office and transfer tax are set by the state where the property sits, not the state where you live. Each guide below covers what that state requires.

@@ -11,6 +11,7 @@ Maryland Fur Babies Inc is a 501(c)(3) animal rescue (EIN 83-4101673). Every pag
 - [Donate Real Estate to Charity | Help Rescue Animals](https://marylandfurbabies.org/donate-real-estate/index.md): Donate a house, land or commercial property to Maryland Fur Babies, a 501(c)(3) animal rescue. Any U.S. state, title problems considered. Here is how it works.
 - [6 Ways to Donate Real Estate to Charity, Compared](https://marylandfurbabies.org/donate-real-estate/options/index.md): Compare six ways to give real estate to charity: direct gift, processors, specialist charities, donor-advised funds, bargain sale and bequest.
 - [Donate a Rental Property to Charity | Tax Guide](https://marylandfurbabies.org/donate-rental-property/index.md): Tired of being a landlord? Donating a rental property to a 501(c)(3) can avoid capital gains and depreciation recapture. See how it works, tenants included.
+- [Real Estate Donation Statistics (2026): Sourced Figures](https://marylandfurbabies.org/real-estate-donation-statistics/index.md): Current U.S. statistics on donating real estate, land and other non-cash property to charity, each with its source: IRS, Giving USA and ASPCA data.
 - [Real Estate Donation Tax Deduction: 2026 Rules](https://marylandfurbabies.org/real-estate-donation-tax-deduction/index.md): How the tax deduction for donating a house or land works in 2026: fair market value, the 30% limit, the new 0.5% floor and appraisals. Free estimator.
 
 ## Real estate donation rules by state

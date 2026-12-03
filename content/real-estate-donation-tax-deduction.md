@@ -58,6 +58,10 @@ IRS sources: [Publication 526](https://www.irs.gov/publications/p526), [Publicat
 
 Ready to see whether your property qualifies? [Start with our real estate donation page](/donate-real-estate/#start).
 
+## How much property is donated
+
+For national figures on property gifts, with every number tied to its IRS or Giving USA source, see our [real estate donation statistics](/real-estate-donation-statistics/).
+
 ## Common questions
 
 ### How much can I deduct for donating a house?

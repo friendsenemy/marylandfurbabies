@@ -72,3 +72,19 @@ The 50 state pages (Maryland is hand-written) come from `tools/states_a.txt` and
 - One commit per post. Every push triggers `.github/workflows/indexnow.yml`, which sends every sitemap URL to IndexNow. Google reads the sitemap already submitted in Search Console.
 - Public-content rules apply: no people's names, no family story, no street address, no suggested donation amounts, never name Goodstack, nothing we do not accept presented as accepted.
 - The queue refills from Search Console queries and Google autocomplete when fewer than 5 `todo` rows remain.
+
+## Blog review gate (required before every blog commit)
+
+After a post passes the build and duplicate checks, review it as a separate, skeptical editor who did not write it (use a fresh subagent if one is available; otherwise re-read the built page top to bottom). Score it out of 100 and publish only at 85 or higher with zero blocking issues. If it fails, fix it and review again; after two failed reviews, drop the post and leave the row `todo`.
+
+| Category | Max | What earns the points |
+|---|---|---|
+| Content quality | 30 | Answers the one question fully, says something the top search results leave out, has a worked example, tells the reader when not to donate |
+| Search fit | 25 | Title and H1 match the query, short answer stands alone, clear headings, two or more internal links, no topic overlap with another page |
+| Trust | 15 | Every number, form, deadline and case traced to an official source opened during this run; honest limits stated |
+| Technical | 15 | Front matter valid, 4 questions, table renders, form present, links resolve, word count met |
+| AI answer readiness | 15 | Short answer quotable on its own, questions phrased the way people ask, facts stated as plain sentences, Markdown twin built |
+
+Blocking issues (any one fails the post regardless of score): a number or citation that could not be re-found in its source; anything presented as accepted that we do not accept; a person's name, street address, phone number or suggested donation amount; a sentence that reads as tax or legal advice to the individual reader; overlap score of 0.30 or more.
+
+Fact check: for each figure and citation in the post, reopen the source page and confirm the figure is there. Put the score and the number of facts checked in the run report.

@@ -10,7 +10,7 @@
 
 To donate a house to charity, you choose a 501(c)(3) organization that accepts real estate, it reviews the title and the debts on the property, and you sign a deed transferring the house to it. Most charities then sell the house and use the money for their mission. If you have owned the house more than a year, your deduction is generally its appraised fair market value. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts houses in any U.S. state and uses the proceeds to feed and treat stray and abandoned animals.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-house-to-charity/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-house-to-charity/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Houses that make good gifts

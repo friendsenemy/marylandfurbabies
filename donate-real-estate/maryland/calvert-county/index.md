@@ -10,7 +10,7 @@
 
 Calvert County deeds are recorded with the Clerk of the Circuit Court in Prince Frederick. The county is a narrow peninsula with the Chesapeake Bay on the east and the Patuxent River on the west. Maryland Fur Babies Inc, a Maryland 501(c)(3) animal rescue (EIN 83-4101673), accepts houses, land and commercial property in Calvert County after a free review of the title, taxes and liens.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/maryland/calvert-county/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/maryland/calvert-county/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Lusby, the cliffs and the beach towns

@@ -10,7 +10,7 @@
 
 In Arkansas the Circuit Clerk of each county serves as the recorder of deeds. There are 75 counties, and ten of them have two county seats with separate record rooms. A Real Property Transfer Tax Affidavit of Compliance goes with a deed, and transfers for little or no consideration are exempt from the tax. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Arkansas houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/arkansas/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/arkansas/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Two county seats, two sets of books

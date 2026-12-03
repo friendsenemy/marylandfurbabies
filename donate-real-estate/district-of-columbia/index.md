@@ -10,7 +10,7 @@
 
 In Washington, DC a deed is recorded with the Recorder of Deeds, part of the Office of Tax and Revenue. Every deed is filed with a Real Property Recordation and Tax Form, known as FP-7/C, and any exemption from the recordation and transfer taxes has to be claimed on it. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Washington, DC houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/district-of-columbia/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/district-of-columbia/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Exemptions are claimed, not assumed

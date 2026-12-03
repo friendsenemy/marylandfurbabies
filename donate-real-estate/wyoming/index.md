@@ -10,7 +10,7 @@
 
 Wyoming deeds are recorded with the County Clerk in each of 23 counties. Wyoming has no real estate transfer tax and no state income tax. A Statement of Consideration is filed with most deeds and kept confidential. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Wyoming houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/wyoming/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/wyoming/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Straightforward recording

@@ -10,7 +10,7 @@
 
 A rental house, duplex, small apartment building or commercial rental can be donated to a 501(c)(3) charity by deed, with tenants in place or vacant. Maryland Fur Babies Inc (EIN 83-4101673) accepts rental property in any U.S. state after a title review. For a long-held rental, donating generally avoids the capital gains tax a sale would trigger, and the owner may deduct the appraised value, reduced in some cases by depreciation taken. A rental with a mortgage is treated partly as a sale.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-rental-property/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-rental-property/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Why rentals are costly to sell

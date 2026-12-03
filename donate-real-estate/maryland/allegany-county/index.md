@@ -10,7 +10,7 @@
 
 Allegany County deeds are recorded with the Clerk of the Circuit Court in Cumberland, the county seat. The county lies in the mountains of western Maryland between Pennsylvania and West Virginia. Maryland Fur Babies Inc, a Maryland 501(c)(3) animal rescue (EIN 83-4101673), accepts houses, land and commercial property in Allegany County after a free review of the title, taxes and liens.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/maryland/allegany-county/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/maryland/allegany-county/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## What we see in Allegany County

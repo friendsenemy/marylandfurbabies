@@ -10,7 +10,7 @@
 
 Kansas deeds are recorded with the Register of Deeds in each of 105 counties. Kansas has no real estate transfer tax, and its mortgage registration tax has been fully phased out. A sales validation questionnaire goes with most deeds, but a gift is exempt from it. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Kansas houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/kansas/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/kansas/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## A short list at the courthouse

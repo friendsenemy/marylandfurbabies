@@ -10,7 +10,7 @@
 
 New York deeds are recorded with the County Clerk in most of the state's 62 counties. In New York City they are filed with the City Register through the ACRIS system, except Staten Island, which uses the Richmond County Clerk. Every deed is filed with a TP-584 transfer tax return and an RP-5217 equalization form. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts New York houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/new-york/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/new-york/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Returns are filed even when no tax is due

@@ -10,7 +10,7 @@
 
 Anne Arundel County deeds are recorded with the Clerk of the Circuit Court in Annapolis. The county runs from Brooklyn Park and Glen Burnie in the north down the Chesapeake Bay shore to Deale and Rose Haven. Maryland Fur Babies Inc, a Maryland 501(c)(3) animal rescue (EIN 83-4101673), accepts houses, land and commercial property in Anne Arundel County after a free review of the title, taxes and liens.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/maryland/anne-arundel-county/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/maryland/anne-arundel-county/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Waterfront communities and small platted lots

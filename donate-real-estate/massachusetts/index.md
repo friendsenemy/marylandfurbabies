@@ -10,7 +10,7 @@
 
 Massachusetts has 21 registry of deeds districts, and each registry holds two kinds of title. Recorded land works the way it does in most states. Registered land has a certificate of title issued through the Land Court, and documents must be approved by that system before they are accepted. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Massachusetts houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/massachusetts/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/massachusetts/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Finding out which kind you have

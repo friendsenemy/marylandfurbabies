@@ -10,7 +10,7 @@
 
 Connecticut has no county land records. A deed is recorded with the Town Clerk of the town or city where the property lies, and there are 169 of them. Connecticut deeds must be signed in front of two witnesses as well as acknowledged. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Connecticut houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/connecticut/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/connecticut/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Town by town

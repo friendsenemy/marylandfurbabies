@@ -10,7 +10,7 @@
 
 Florida deeds are recorded in the Official Records kept by the Clerk of the Circuit Court in each of 67 counties. A Florida deed must be signed in front of two witnesses, and since 2024 each witness's address has to appear on it. Florida has no state income tax. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Florida houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/florida/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/florida/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Documentary stamps and homestead

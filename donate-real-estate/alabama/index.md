@@ -10,7 +10,7 @@
 
 In Alabama a deed is recorded in the office of the Judge of Probate for the county where the property sits, not with a recorder or clerk. Alabama has 67 counties, and each probate office keeps its own deed books. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Alabama houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/alabama/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/alabama/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## The RT-1 form and the deed tax

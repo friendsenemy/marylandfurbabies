@@ -10,7 +10,7 @@
 
 Oregon deeds are recorded with the County Clerk in each of 36 counties. Oregon has no state transfer tax, and only Washington County charges a local one. Every Oregon deed must state the true consideration and include a land use disclaimer set out word for word in the statutes. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Oregon houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/oregon/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/oregon/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Statutory language

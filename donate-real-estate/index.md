@@ -10,7 +10,7 @@
 
 You can donate real estate to Maryland Fur Babies by telling us about the property, letting us review the title and the costs, and then signing a deed that transfers it to the charity. Maryland Fur Babies Inc is an IRS-recognized 501(c)(3) public charity (EIN 83-4101673), so a gift of real estate is tax-deductible as allowed by law. We accept houses, vacant land, rentals and commercial buildings in all 50 states. Property that is paid off and ready to transfer is the simplest gift, and we also review property with title complications that other programs decline. We sell what we accept, and the money goes to animal care.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## What you can donate
@@ -21,7 +21,7 @@ You can donate real estate to Maryland Fur Babies by telling us about the proper
 - **Commercial property**: storefronts, small office buildings, lots and warehouses.
 - **A share of a property**: if you own part of a valuable property with family or a former partner, ask us. A partial interest can sometimes be donated on its own.
 
-Our non-cash giving program is real estate only right now. If you have a vehicle, boat or other item you want to give, [email us first](mailto:dustin@marylandfurbabies.org) so we can tell you honestly whether we can use it.
+Our non-cash giving program is real estate only right now. If you have a vehicle, boat or other item you want to give, [email us first](mailto:marylandfurbabies@gmail.com) so we can tell you honestly whether we can use it.
 
 ## The gifts that do the most good
 

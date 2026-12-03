@@ -10,7 +10,7 @@
 
 West Virginia deeds are recorded with the Clerk of the County Commission in each of 55 counties. A deed must include a declaration of the consideration or value, and a sales listing form goes to the assessor. A gift is exempt from the excise tax on transfers when the deed says so. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts West Virginia houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/west-virginia/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/west-virginia/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Surface, coal, oil and gas

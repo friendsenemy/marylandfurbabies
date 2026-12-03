@@ -10,7 +10,7 @@
 
 Montana deeds are recorded with the County Clerk and Recorder in each of 56 counties. Montana has no real estate transfer tax. A Realty Transfer Certificate is filed with the deed, and the information on it is kept confidential. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Montana houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/montana/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/montana/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## The Realty Transfer Certificate and water rights

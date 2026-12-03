@@ -10,7 +10,7 @@
 
 Virginia deeds are recorded with the Clerk of the Circuit Court. Virginia has 95 counties and 38 independent cities, and each city is separate from any county for recording. A clerk will not accept a deed unless it states that it was prepared by the owner or by an attorney licensed in Virginia. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Virginia houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/virginia/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/virginia/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Recordation tax and the gift exemption

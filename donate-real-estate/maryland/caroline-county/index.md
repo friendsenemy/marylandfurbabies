@@ -10,7 +10,7 @@
 
 Caroline County deeds are recorded with the Clerk of the Circuit Court in Denton. It is the only county on Maryland's Eastern Shore that touches neither the Chesapeake Bay nor the Atlantic. Maryland Fur Babies Inc, a Maryland 501(c)(3) animal rescue (EIN 83-4101673), accepts houses, land and commercial property in Caroline County after a free review of the title, taxes and liens.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/maryland/caroline-county/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/maryland/caroline-county/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Farm ground and small towns

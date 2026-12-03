@@ -10,7 +10,7 @@
 
 North Carolina deeds are recorded with the Register of Deeds in each of 100 counties. The state excise tax on deeds does not apply to a gift. In many counties the tax collector must certify that no delinquent taxes are owed before the register will accept a deed. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts North Carolina houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/north-carolina/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/north-carolina/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Preparing a North Carolina deed

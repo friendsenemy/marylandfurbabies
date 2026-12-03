@@ -10,7 +10,7 @@
 
 Hawaii is the only state with a single statewide recording office, the Bureau of Conveyances in Honolulu. It runs two systems: the Regular System and Land Court, which is a Torrens system where the state certifies title. A Conveyance Tax Certificate is filed with every deed. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Hawaii houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/hawaii/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/hawaii/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Regular System, Land Court, or both

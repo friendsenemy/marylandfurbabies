@@ -10,7 +10,7 @@
 
 Michigan deeds are recorded with the Register of Deeds in each of 83 counties. A warranty deed cannot be recorded without the County Treasurer's certification that taxes for the previous five years are paid. The new owner then files a Property Transfer Affidavit with the local assessor within 45 days. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Michigan houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/michigan/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/michigan/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Transfer tax and the exemption statement

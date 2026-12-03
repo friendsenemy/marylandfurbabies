@@ -10,7 +10,7 @@
 
 St. Mary's County deeds are recorded with the Clerk of the Circuit Court in Leonardtown. The county is a peninsula at the southern tip of Maryland's western shore, with the Patuxent River, the Chesapeake Bay and the Potomac around it. Maryland Fur Babies Inc, a Maryland 501(c)(3) animal rescue (EIN 83-4101673), accepts houses, land and commercial property in St. Mary's County after a free review of the title, taxes and liens.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/maryland/st-marys-county/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/maryland/st-marys-county/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## The March tax sale

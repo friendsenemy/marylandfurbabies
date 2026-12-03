@@ -23,7 +23,7 @@ You can donate real estate to Maryland Fur Babies by telling us about the proper
 - **Commercial property**: storefronts, small office buildings, lots and warehouses.
 - **A share of a property**: if you own part of a valuable property with family or a former partner, ask us. A partial interest can sometimes be donated on its own.
 
-Our non-cash giving program is real estate only right now. If you have a vehicle, boat or other item you want to give, [email us first](mailto:dustin@marylandfurbabies.org) so we can tell you honestly whether we can use it.
+Our non-cash giving program is real estate only right now. If you have a vehicle, boat or other item you want to give, [email us first](mailto:marylandfurbabies@gmail.com) so we can tell you honestly whether we can use it.
 
 ## The gifts that do the most good
 

@@ -10,7 +10,7 @@
 
 Illinois deeds are recorded with the county Recorder, or the County Clerk where the offices are merged, in each of 102 counties. A deed is filed with a PTAX-203 transfer declaration unless it carries a written exemption, and a gift is exempt under paragraph (e) of the Real Estate Transfer Tax Law. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Illinois houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/illinois/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/illinois/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## State, county and city each have a say

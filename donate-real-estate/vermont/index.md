@@ -10,7 +10,7 @@
 
 Vermont land records are kept by the Town Clerk in each of roughly 250 towns and cities, not by counties. A Property Transfer Tax Return is filed electronically with the Department of Taxes for every deed, and the town clerk will not record until it is filed. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Vermont houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/vermont/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/vermont/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## The return asks about more than tax

@@ -10,7 +10,7 @@
 
 Georgia deeds are recorded with the Clerk of Superior Court in each of 159 counties, more counties than any state except Texas. A PT-61 transfer tax form is completed online before the deed is filed, even when no tax is due, and Georgia deeds need a notary and one additional witness. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Georgia houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/georgia/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/georgia/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## The PT-61 and the gift exemption

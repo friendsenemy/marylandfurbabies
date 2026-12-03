@@ -10,7 +10,7 @@
 
 Vacant land can be donated to a 501(c)(3) charity the same way a house can: the owner signs a deed to the charity and the deed is recorded in the county where the land sits. Maryland Fur Babies (EIN 83-4101673) accepts building lots, wooded parcels, farmland and leftover acreage anywhere in the United States after reviewing the title and what the land can sell for. Land is often the easiest real estate to give, because there is no building to inspect, insure or clean out.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-land/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-land/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Land we are glad to look at

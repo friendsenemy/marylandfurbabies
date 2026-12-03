@@ -10,7 +10,7 @@
 
 Arizona deeds are recorded with the County Recorder in one of the state's 15 counties. Arizona has no real estate transfer tax. A deed must carry either an Affidavit of Property Value or a statement of the exemption that applies, and a gift is one of the listed exemptions. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Arizona houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/arizona/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/arizona/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Community property means two signatures

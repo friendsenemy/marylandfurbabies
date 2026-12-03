@@ -10,7 +10,7 @@
 
 Oklahoma deeds are recorded with the County Clerk in each of 77 counties. Oklahoma's documentary stamp tax is measured by the consideration paid, so a true gift generally owes none. A conveyance of a homestead must be signed by both spouses. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Oklahoma houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/oklahoma/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/oklahoma/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Homestead and title standards

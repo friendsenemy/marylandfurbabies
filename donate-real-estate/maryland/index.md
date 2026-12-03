@@ -10,7 +10,7 @@
 
 To donate Maryland real estate to a charity, the owner signs a deed to the charity before a notary, and the deed is recorded in the land records of the circuit court for the county where the property sits (or Baltimore City). Maryland will not transfer a property until the taxes and charges due on it are paid, and every deed must be filed with a State of Maryland Land Instrument Intake Sheet. Maryland Fur Babies Inc, a 501(c)(3) animal rescue based in Maryland (EIN 83-4101673), accepts gifts of houses, land and commercial property in every Maryland county.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/maryland/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/maryland/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Five Maryland rules that shape a property donation

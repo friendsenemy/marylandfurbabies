@@ -10,7 +10,7 @@
 
 Washington deeds are recorded with the County Auditor in each of 39 counties. A real estate excise tax affidavit is filed with the County Treasurer for every transfer, including exempt ones, before the auditor will record. Washington is a community property state with no tax on wages. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Washington houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/washington/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/washington/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## How the gift exemption works

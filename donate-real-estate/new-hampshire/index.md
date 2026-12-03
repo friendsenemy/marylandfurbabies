@@ -10,7 +10,7 @@
 
 New Hampshire deeds are recorded at the Registry of Deeds in each of 10 counties. The state's real estate transfer tax is paid by both buyer and seller on sales. Certain transfers made without a contract or consideration are treated differently, and declaration forms are still filed with the Department of Revenue Administration. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts New Hampshire houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/new-hampshire/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/new-hampshire/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Declarations and the inventory form

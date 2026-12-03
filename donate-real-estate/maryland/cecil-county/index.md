@@ -10,7 +10,7 @@
 
 Cecil County deeds are recorded with the Clerk of the Circuit Court in Elkton. The county is Maryland's northeast corner, bordered by Pennsylvania and Delaware and split by the Chesapeake and Delaware Canal. Maryland Fur Babies Inc, a Maryland 501(c)(3) animal rescue (EIN 83-4101673), accepts houses, land and commercial property in Cecil County after a free review of the title, taxes and liens.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/maryland/cecil-county/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/maryland/cecil-county/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Rivers, cottages and campground lots

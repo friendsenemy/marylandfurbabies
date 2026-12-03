@@ -10,7 +10,7 @@
 
 Mississippi deeds are recorded with the Chancery Clerk in each of 82 counties. Ten counties have two judicial districts, each with its own courthouse and land records. Mississippi has no real estate transfer tax. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Mississippi houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/mississippi/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/mississippi/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## What the Chancery Clerk requires

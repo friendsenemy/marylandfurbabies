@@ -10,7 +10,7 @@
 
 North Dakota deeds are recorded with the County Recorder in each of 53 counties. Before recording, the County Auditor certifies that taxes and special assessments are paid and the transfer is entered. North Dakota has no real estate transfer tax. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts North Dakota houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/north-dakota/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/north-dakota/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## The statement on the deed

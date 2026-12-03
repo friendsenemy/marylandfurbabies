@@ -10,7 +10,7 @@
 
 New Jersey deeds are recorded with the County Clerk in most of the state's 21 counties and with a Register of Deeds in a few, including Essex, Hudson, Camden and Union. A deed claiming exemption from the realty transfer fee needs an Affidavit of Consideration, and nearly every deed needs a GIT/REP form. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts New Jersey houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/new-jersey/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/new-jersey/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## The forms that travel with a New Jersey deed

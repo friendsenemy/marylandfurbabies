@@ -10,7 +10,7 @@
 
 Nebraska deeds are recorded with the Register of Deeds in each of 93 counties. In smaller counties the County Clerk fills that role. Every deed must be filed with a Real Estate Transfer Statement, known as Form 521, and the register will not record without it. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Nebraska houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/nebraska/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/nebraska/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Form 521 and the documentary stamp tax

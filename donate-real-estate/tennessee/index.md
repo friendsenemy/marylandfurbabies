@@ -10,7 +10,7 @@
 
 Tennessee deeds are recorded with the Register of Deeds in each of 95 counties. Every deed carries a sworn statement of the consideration or the value of the property, whichever is greater, and the recordation tax is figured from that statement. Tennessee has no state income tax. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Tennessee houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/tennessee/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/tennessee/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## The oath of value

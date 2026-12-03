@@ -10,7 +10,7 @@
 
 Louisiana law comes from the civil law tradition, and a gift of real estate is called a donation inter vivos. It is valid only if made by authentic act, signed before a notary and two witnesses. Deeds are filed in the conveyance records kept by the Clerk of Court in each of 64 parishes. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Louisiana houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/louisiana/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/louisiana/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Form matters more here than anywhere else

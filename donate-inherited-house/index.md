@@ -10,7 +10,7 @@
 
 An inherited house can be donated to charity by whoever has legal authority over it: the executor or personal representative while the estate is open, or the heirs once the house has been transferred to them. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts inherited houses in any U.S. state after reviewing the title. Because inherited property generally gets a new tax basis equal to its value at the date of death, the tax picture for heirs is different from an ordinary gift, and it is worth understanding before you decide.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-inherited-house/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-inherited-house/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Who can sign

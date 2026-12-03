@@ -10,7 +10,7 @@
 
 Alaska has no counties. Deeds are recorded by the State Recorder's Office, part of the Department of Natural Resources, in one of 34 recording districts. Alaska charges no real estate transfer tax and has no state income tax. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Alaska houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/alaska/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/alaska/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Recording districts, not counties

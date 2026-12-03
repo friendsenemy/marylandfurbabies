@@ -10,7 +10,7 @@
 
 Pennsylvania deeds are recorded with the Recorder of Deeds in each of 67 counties. Pennsylvania's realty transfer tax can be charged on a property's computed value even when no money changes hands, so the exclusion that applies to a gift is confirmed before recording. A Statement of Value is filed whenever a deed claims an exclusion. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Pennsylvania houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/pennsylvania/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/pennsylvania/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Statement of Value and local shares

@@ -10,7 +10,7 @@
 
 Colorado deeds are recorded with the County Clerk and Recorder in one of 64 counties. The state charges only a small documentary fee based on consideration, so a true gift generally owes none. A handful of mountain towns have their own real estate transfer taxes, each with a list of exemptions. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Colorado houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/colorado/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/colorado/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## What gets filed

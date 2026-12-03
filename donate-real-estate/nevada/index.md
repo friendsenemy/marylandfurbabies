@@ -10,7 +10,7 @@
 
 Nevada deeds are recorded with the County Recorder in 16 counties and Carson City. A Declaration of Value form is filed with every deed, and any exemption from the real property transfer tax is claimed on it by number. Nevada is a community property state with no state income tax. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Nevada houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/nevada/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/nevada/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Transfer tax exemptions are specific

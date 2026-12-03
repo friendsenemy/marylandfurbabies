@@ -39,7 +39,7 @@ The 50 state pages (Maryland is hand-written) come from `tools/states_a.txt` and
 
 ## Forms and tracking
 
-- The property form posts to FormSubmit and lands in dustin@marylandfurbabies.org. Each page has a unique `source_page`.
+- The property form posts to FormSubmit and lands in marylandfurbabies@gmail.com. Each page has a unique `source_page`.
 - `assets/give.js` adds where the visitor came from (ad, AI assistant, referring site) to the email subject and hidden fields, and fires a `generate_lead` event. Never send form contents to any tracking tool.
 
 ## AI discovery files

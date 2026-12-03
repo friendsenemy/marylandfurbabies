@@ -10,7 +10,7 @@
 
 Ohio deeds pass through two offices in each of 88 counties. The County Auditor transfers the parcel on the tax list and collects any conveyance fee, then the County Recorder records the deed. Ohio is one of the few states that still recognizes dower. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Ohio houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/ohio/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/ohio/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Conveyance forms and description approval

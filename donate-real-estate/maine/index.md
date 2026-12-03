@@ -10,7 +10,7 @@
 
 Maine deeds are recorded at the county Registry of Deeds. There are 16 counties, and Aroostook and Oxford each have two registry districts. A Real Estate Transfer Tax Declaration is filed with every deed, and whether tax is due on a gift to a charity is confirmed with the registry before recording. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Maine houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/maine/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/maine/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Tree Growth, Farmland and Open Space

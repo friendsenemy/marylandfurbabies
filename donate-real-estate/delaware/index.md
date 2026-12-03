@@ -10,7 +10,7 @@
 
 Delaware has three counties, New Castle, Kent and Sussex, each with a Recorder of Deeds. A Realty Transfer Tax Return is filed with every deed, and a transfer made without consideration is claimed as exempt on that return. In Delaware, real estate transfers are handled by a Delaware attorney. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Delaware houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/delaware/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/delaware/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Why an attorney is involved

@@ -10,7 +10,7 @@
 
 South Carolina deeds are recorded with the Register of Deeds in each of 46 counties. In some counties the office is called the Clerk of Court or the Register of Mesne Conveyances. A deed must be signed before two witnesses, and an affidavit stating the consideration or the exemption is filed with it. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts South Carolina houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/south-carolina/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/south-carolina/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Attorney supervision and the deed fee

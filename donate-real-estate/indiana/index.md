@@ -10,7 +10,7 @@
 
 Indiana has 92 counties. A deed goes to the County Auditor first, who endorses it as duly entered for taxation, and then to the County Recorder. Indiana has no real estate transfer tax, and the sales disclosure form applies only to transfers for valuable consideration, not to gifts. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Indiana houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/indiana/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/indiana/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Small requirements that stop a recording

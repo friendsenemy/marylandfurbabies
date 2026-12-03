@@ -10,7 +10,7 @@
 
 Land can be donated to any 501(c)(3) charity or government body willing to accept it, but most are selective. Conservation groups want land with natural value. Habitat for Humanity affiliates want buildable lots in places they build. Governments want land they have a public use for. Land that fits none of those can still be given to a charity that sells donated property to fund its work. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), is one of those: we accept ordinary lots and acreage in any state, sell them, and use the proceeds for animal care.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-land-to-charity/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-land-to-charity/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Who takes what

@@ -10,7 +10,7 @@
 
 Iowa deeds are recorded with the County Recorder in each of 99 counties. A Groundwater Hazard Statement is filed with every deed, and a Declaration of Value is filed unless the transfer is exempt, as a gift is. Iowa also handles title differently from every other state. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Iowa houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/iowa/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/iowa/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Abstracts and Iowa Title Guaranty

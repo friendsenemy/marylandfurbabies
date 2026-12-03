@@ -10,7 +10,7 @@
 
 Idaho deeds are recorded with the County Recorder, an office held by the County Clerk, in each of 44 counties. Idaho has no real estate transfer tax and does not require sale prices to be disclosed. It is a community property state. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Idaho houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/idaho/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/idaho/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## Simple recording, careful valuation

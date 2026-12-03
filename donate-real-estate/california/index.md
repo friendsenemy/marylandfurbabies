@@ -10,7 +10,7 @@
 
 California real estate is transferred by grant deed and recorded with the County Recorder in one of 58 counties. A Preliminary Change of Ownership Report is filed with the deed, and the documentary transfer tax exemption for a gift has to be written on the deed itself. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts California houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/california/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/california/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## The paperwork that travels with a California deed

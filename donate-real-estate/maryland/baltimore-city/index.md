@@ -10,7 +10,7 @@
 
 Baltimore City is its own jurisdiction, separate from Baltimore County. Deeds are recorded with the Clerk of the Circuit Court for Baltimore City, and the city requires a lien certificate showing that taxes, water and other city charges are paid before a deed can be recorded. Maryland Fur Babies Inc, a Maryland 501(c)(3) animal rescue (EIN 83-4101673), accepts houses, land and commercial property in Baltimore City after a free review of the title, taxes and liens.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/maryland/baltimore-city/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/maryland/baltimore-city/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## What stands against a Baltimore rowhouse

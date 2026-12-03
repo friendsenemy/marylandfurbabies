@@ -10,7 +10,7 @@
 
 Rhode Island has no county recording offices. A deed is recorded in the land evidence records at the city or town hall where the property is located, and there are 39 municipalities. The state conveyance tax is based on consideration, so a true gift generally owes none. Maryland Fur Babies Inc, a 501(c)(3) animal rescue (EIN 83-4101673), accepts Rhode Island houses, land and commercial property after a free title review.
 
-**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/rhode-island/#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.
+**Start a donation:** use the short form at https://marylandfurbabies.org/donate-real-estate/rhode-island/#start or email marylandfurbabies@gmail.com with the property's state, type and a few lines about the situation. No commitment.
 
 
 ## What comes up at a Rhode Island transfer

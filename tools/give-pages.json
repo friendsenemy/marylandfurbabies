@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 324
+  "words": 367
  },
  {
   "slug": "blog/can-you-donate-a-timeshare-to-charity",
@@ -70,6 +70,18 @@
   "tag": "Deadlines",
   "faqs": 4,
   "words": 970
+ },
+ {
+  "slug": "blog/donate-real-estate-to-a-donor-advised-fund",
+  "url": "https://marylandfurbabies.org/blog/donate-real-estate-to-a-donor-advised-fund/",
+  "title": "Can You Donate Real Estate to a Donor-Advised Fund?",
+  "desc": "Yes, if the fund sponsor agrees to take the property. See what sponsors require, how the deduction and its limits work, and the timing mistake courts punish.",
+  "updated": "2026-12-03",
+  "published": "2026-12-03",
+  "h1": "Can you donate real estate to a donor-advised fund?",
+  "tag": "Other ways to give",
+  "faqs": 4,
+  "words": 1476
  },
  {
   "slug": "blog/what-happens-after-you-donate-a-house",
@@ -1089,6 +1101,6 @@
   "h1": "The tax deduction for donating real estate, explained for 2026.",
   "tag": "",
   "faqs": 5,
-  "words": 917
+  "words": 941
  }
 ]

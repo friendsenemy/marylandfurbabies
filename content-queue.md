@@ -12,7 +12,7 @@ The daily blog engine publishes the next 5 `todo` rows every weekday (P1 first, 
 | 4 | P1 | donate-house-to-fire-department-tax-deduction | donate house to fire department tax deduction | donate-house-to-charity | done |
 | 5 | P1 | what-happens-after-you-donate-a-house | can donated property be sold | donate-real-estate | done |
 | 6 | P1 | donate-property-to-a-church | can you donate property to a church | donate-real-estate | done |
-| 7 | P1 | donate-real-estate-to-a-donor-advised-fund | can you donate real estate to a donor advised fund | real-estate-donation-tax-deduction | todo |
+| 7 | P1 | donate-real-estate-to-a-donor-advised-fund | can you donate real estate to a donor advised fund | real-estate-donation-tax-deduction | done |
 | 8 | P1 | donated-property-over-5000-appraisal-rules | donated property over $5,000 | real-estate-donation-tax-deduction | todo |
 | 9 | P1 | can-you-donate-land-to-the-government | can you donate land to the government / city / state | donate-land-to-charity | todo |
 | 10 | P1 | donating-appreciated-property-vs-selling-it | donating appreciated property to charity | real-estate-donation-tax-deduction | todo |

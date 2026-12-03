@@ -11,13 +11,17 @@ updated: 2026-12-03
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 6 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 7 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
 
 ### [What happens to a house after you donate it to charity?](/blog/what-happens-after-you-donate-a-house/)
 
 How it works · 2026-12-03. After a house is donated, the charity almost always sells it. Learn why, how soon, what the IRS is told about the sale price, and what you can ask for.
+
+### [Can you donate real estate to a donor-advised fund?](/blog/donate-real-estate-to-a-donor-advised-fund/)
+
+Other ways to give · 2026-12-03. Yes, if the fund sponsor agrees to take the property. See what sponsors require, how the deduction and its limits work, and the timing mistake courts punish.
 
 ### [Donating real estate before December 31: what actually has to be done.](/blog/donate-real-estate-before-december-31/)
 

@@ -144,7 +144,7 @@ def build(path):
 <section class="page-hero"><div class="wrap"><div class="crumbs">{crumb_html}</div><div class="eyebrow">{e(meta['eyebrow'])}</div><h1 class="give-h1">{e(meta['h1'])}</h1><p class="section-intro">{e(meta['intro'])}</p>{cta}<p class="privacy" style="margin-top:14px"><strong>501(c)(3) nonprofit · EIN 83-4101673</strong> · Candid Platinum Seal of Transparency 2026 · Last reviewed {meta['updated']}</p></div></section>
 <section class="white"><div class="wrap prose give">
 {body_html}
-<p class="note" style="margin-top:34px">Maryland Fur Babies is a charity, not a tax or legal adviser. This page is general information. Please confirm your own situation with a qualified professional. <a href="{url}index.md">Read this page as plain text (Markdown)</a>.</p>
+<p class="note" style="margin-top:34px">Maryland Fur Babies is a charity, not a tax or legal adviser. This page is general information. Please confirm your own situation with a qualified professional.</p>
 </div></section>
 </main>
 {FOOTER}

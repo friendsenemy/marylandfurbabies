@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 452
+  "words": 494
  },
  {
   "slug": "blog/can-you-donate-a-timeshare-to-charity",
@@ -106,6 +106,18 @@
   "tag": "Paperwork",
   "faqs": 4,
   "words": 1508
+ },
+ {
+  "slug": "blog/donating-appreciated-property-vs-selling-it",
+  "url": "https://marylandfurbabies.org/blog/donating-appreciated-property-vs-selling-it/",
+  "title": "Donating Appreciated Property vs. Selling It First",
+  "desc": "Giving appreciated property to charity usually beats selling it and donating the cash, because the gain is never taxed. See the math and the exceptions.",
+  "updated": "2026-12-03",
+  "published": "2026-12-03",
+  "h1": "Donating appreciated property to charity, or selling it first: which leaves more?",
+  "tag": "Tax deductions",
+  "faqs": 4,
+  "words": 1556
  },
  {
   "slug": "blog/what-happens-after-you-donate-a-house",
@@ -1125,6 +1137,6 @@
   "h1": "The tax deduction for donating real estate, explained for 2026.",
   "tag": "",
   "faqs": 5,
-  "words": 960
+  "words": 976
  }
 ]

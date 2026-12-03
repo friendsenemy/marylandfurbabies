@@ -8,13 +8,17 @@
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 9 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 10 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
 
 ### [What happens to a house after you donate it to charity?](https://marylandfurbabies.org/blog/what-happens-after-you-donate-a-house/)
 
 How it works · 2026-12-03. After a house is donated, the charity almost always sells it. Learn why, how soon, what the IRS is told about the sale price, and what you can ask for.
+
+### [Donating appreciated property to charity, or selling it first: which leaves more?](https://marylandfurbabies.org/blog/donating-appreciated-property-vs-selling-it/)
+
+Tax deductions · 2026-12-03. Giving appreciated property to charity usually beats selling it and donating the cash, because the gain is never taxed. See the math and the exceptions.
 
 ### [Donated property over $5,000: what the IRS requires before you can deduct it.](https://marylandfurbabies.org/blog/donated-property-over-5000-appraisal-rules/)
 

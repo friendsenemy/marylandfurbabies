@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 409
+  "words": 452
  },
  {
   "slug": "blog/can-you-donate-a-timeshare-to-charity",
@@ -22,6 +22,18 @@
   "tag": "What charities accept",
   "faqs": 4,
   "words": 920
+ },
+ {
+  "slug": "blog/can-you-donate-land-to-the-government",
+  "url": "https://marylandfurbabies.org/blog/can-you-donate-land-to-the-government/",
+  "title": "Can You Donate Land to the Government? How It Works",
+  "desc": "Federal, state, county and city governments can accept donated land, and the gift is deductible if it serves a public purpose. Most offers are declined.",
+  "updated": "2026-12-03",
+  "published": "2026-12-03",
+  "h1": "Can you donate land to the government, the state, the county or the city?",
+  "tag": "Land",
+  "faqs": 4,
+  "words": 1494
  },
  {
   "slug": "blog/donate-house-to-fire-department-tax-deduction",
@@ -141,7 +153,7 @@
   "h1": "Who accepts donated land, and what to do when they say no.",
   "tag": "",
   "faqs": 5,
-  "words": 1008
+  "words": 1030
  },
  {
   "slug": "donate-land",

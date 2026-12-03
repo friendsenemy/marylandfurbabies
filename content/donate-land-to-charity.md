@@ -40,7 +40,7 @@ Habitat is not one organization that takes land everywhere. Each local affiliate
 
 ## Giving land to the government
 
-A gift to a city, county, state or the federal government for a public purpose is deductible the same way a gift to a charity is. The hard part is acceptance. A local government usually has to vote to take title, and it will ask what the land would be used for and what it will cost to maintain. Parcels next to existing parks, in floodplains a town wants to clear, or along a planned trail or road have the best odds. Start with the parks department or the county administrator.
+A gift to a city, county, state or the federal government for a public purpose is deductible the same way a gift to a charity is. The hard part is acceptance. A local government usually has to vote to take title, and it will ask what the land would be used for and what it will cost to maintain. Parcels next to existing parks, in floodplains a town wants to clear, or along a planned trail or road have the best odds. Start with the parks department or the county administrator. For the offices to call at each level and what they require, see [how donating land to the government works](/blog/can-you-donate-land-to-the-government/).
 
 ## Land that nobody on that list wants
 

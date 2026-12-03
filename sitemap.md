@@ -104,6 +104,7 @@ Maryland Fur Babies Inc is a 501(c)(3) animal rescue (EIN 83-4101673). Every pag
 - [Can You Donate Property to a Church? Yes, Here's How](https://marylandfurbabies.org/blog/donate-property-to-a-church/index.md): A house or land given to a church is deductible like any gift to a public charity, even if the church has no IRS letter. See who must approve it and the forms.
 - [Can You Donate a House With a Mortgage? Yes, But](https://marylandfurbabies.org/blog/donate-house-with-a-mortgage/index.md): A house that still has a loan can be given to charity, but the IRS treats part of it as a sale. See how the math works and when the gift stops making sense.
 - [Donating a House to the Fire Department: Tax Truth](https://marylandfurbabies.org/blog/donate-house-to-fire-department-tax-deduction/index.md): Letting firefighters burn an old house for training rarely earns a tax deduction. See what the courts decided, what it costs, and what works better.
+- [Can You Donate Land to the Government? How It Works](https://marylandfurbabies.org/blog/can-you-donate-land-to-the-government/index.md): Federal, state, county and city governments can accept donated land, and the gift is deductible if it serves a public purpose. Most offers are declined.
 - [Can You Donate a Timeshare to Charity? Honest Answer](https://marylandfurbabies.org/blog/can-you-donate-a-timeshare-to-charity/index.md): Most charities refuse timeshares, and the tax deduction is usually far smaller than owners expect. Here is why, how to spot a scam, and real ways out.
 
 ## Other pages (HTML)

@@ -8,7 +8,7 @@
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 8 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 9 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
 
@@ -39,6 +39,10 @@ Mortgages · 2026-12-03. A house that still has a loan can be given to charity, 
 ### [Donating a house to the fire department for training: is there a tax deduction?](https://marylandfurbabies.org/blog/donate-house-to-fire-department-tax-deduction/)
 
 Tax deductions · 2026-12-03. Letting firefighters burn an old house for training rarely earns a tax deduction. See what the courts decided, what it costs, and what works better.
+
+### [Can you donate land to the government, the state, the county or the city?](https://marylandfurbabies.org/blog/can-you-donate-land-to-the-government/)
+
+Land · 2026-12-03. Federal, state, county and city governments can accept donated land, and the gift is deductible if it serves a public purpose. Most offers are declined.
 
 ### [Can you donate a timeshare to charity?](https://marylandfurbabies.org/blog/can-you-donate-a-timeshare-to-charity/)
 

@@ -64,7 +64,7 @@ General information only. Please confirm with a tax professional.
 
 Land is usually a capital asset. If you have owned it longer than a year, a gift to a public charity is generally deductible at fair market value, limited to 30% of your adjusted gross income, with five years to use any excess. Starting in 2026, only the part of your total giving above 0.5% of adjusted gross income is deductible, and you must itemize to deduct a non-cash gift at all. If you bought land as a dealer or developer and held it as inventory, different and less generous rules apply. For the full rundown, see the tax section of our [real estate donation page](/donate-real-estate/).
 
-A different kind of land gift, a **conservation easement**, keeps the land in your name while permanently limiting development. Those go to land trusts, not to us. If protecting the land itself is your goal, contact a land trust in your state.
+A different kind of land gift, a **conservation easement**, keeps the land in your name while permanently limiting development. Those go to land trusts, not to us. If protecting the land itself is your goal, contact a land trust in your state. Our guide to [who accepts donated land](/donate-land-to-charity/) compares conservation groups, Habitat for Humanity, governments and charities like ours.
 
 ## Common questions
 

@@ -1,0 +1,80 @@
+# The tax deduction for donating real estate, explained for 2026.
+
+> A gift of real estate can produce one of the largest deductions an individual ever takes, and the rules changed in 2026. This page walks through how the number is figured and lets you run a rough estimate.
+
+- Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
+- Web page: https://marylandfurbabies.org/real-estate-donation-tax-deduction/
+- Last reviewed: 2026-12-03
+
+## The short answer
+
+When you donate real estate you have owned for more than one year to a 501(c)(3) public charity, the federal deduction is generally the property's fair market value, set by a qualified appraisal. You can use it against up to 30 percent of your adjusted gross income each year and carry the rest forward for five more years. Starting in 2026, only the part of your total charitable giving above 0.5 percent of adjusted gross income is deductible, and you must itemize. You also avoid the capital gains tax a sale would have triggered. Maryland Fur Babies Inc (EIN 83-4101673) is a qualified 501(c)(3) public charity.
+
+## Estimate your deduction
+
+An interactive estimator is on the web page: https://marylandfurbabies.org/real-estate-donation-tax-deduction/
+
+This is a rough illustration, not tax advice. It assumes the property was held more than one year, has no mortgage, and that you itemize. It leaves out state taxes, other gifts, the 3.8 percent net investment income tax and the limit on itemized deductions for top-bracket taxpayers.
+
+## How the amount is figured
+
+**Held more than one year.** The deduction generally equals fair market value on the date of the gift.
+
+**Held one year or less.** The deduction is generally limited to your cost basis, what you paid plus improvements.
+
+**Inherited property.** Your basis is generally the value at the date of death, and inherited property is treated as held long term, so the deduction is generally fair market value.
+
+**Property you depreciated.** For a rental or business property, part of the deduction can be reduced. See [donating a rental property](https://marylandfurbabies.org/donate-rental-property/).
+
+**Property with a mortgage.** The loan balance is treated as sale proceeds. Part of the transfer is a sale with taxable gain, and only the equity is a gift.
+
+## The annual limits
+
+- **30 percent of adjusted gross income** for appreciated property given to a public charity.
+- **Five-year carryforward** for anything over the limit.
+- **A 50 percent option.** You may elect to deduct your cost basis in place of fair market value, which raises the limit to 50 percent of adjusted gross income. That helps only when basis is close to value.
+- **The 0.5 percent floor, new for 2026.** The first slice of your charitable giving each year, equal to 0.5 percent of adjusted gross income, is not deductible.
+- **The top-bracket cap, new for 2026.** For taxpayers in the 37 percent bracket, the tax benefit of itemized deductions is limited to 35 cents on the dollar.
+
+## The paperwork
+
+1. **Qualified appraisal.** Required when you claim more than $5,000 for real estate. The appraiser must be independent, the appraisal can be dated no earlier than 60 days before the gift, and you must receive it before your return is due.
+2. **Form 8283.** Filed with your return for non-cash gifts over $500. For real estate over $5,000 you complete Section B, the appraiser signs it, and the charity signs to acknowledge receipt.
+3. **Over $500,000.** A copy of the appraisal itself is attached to the return.
+4. **Written acknowledgment.** The charity gives you a letter describing the property and stating whether you received anything in return.
+5. **Form 8282.** If the charity sells the property within three years, it reports the sale price to the IRS and sends you a copy. A sale well below the appraised value can prompt questions, which is one reason an honest appraisal matters.
+
+## Three mistakes that cost donors the deduction
+
+- **Selling first.** If you sell the property and donate the cash, you pay capital gains tax first. Worse, if a sale is already under contract when you give the property, the IRS can treat you as the seller.
+- **A late or unqualified appraisal.** Courts regularly deny six- and seven-figure deductions because the appraisal was dated wrong, missing required statements or done by someone without the right credentials.
+- **Taking the standard deduction.** A non-cash gift gives no federal benefit unless you itemize in the year of the gift or a carryforward year.
+
+IRS sources: [Publication 526](https://www.irs.gov/publications/p526), [Publication 561](https://www.irs.gov/publications/p561), [Form 8283 and instructions](https://www.irs.gov/forms-pubs/about-form-8283).
+
+Ready to see whether your property qualifies? [Start with our real estate donation page](https://marylandfurbabies.org/donate-real-estate/#start).
+
+## Common questions
+
+### How much can I deduct for donating a house?
+
+Generally its appraised fair market value if you owned it more than a year, used against up to 30 percent of your adjusted gross income per year for up to six tax years in total.
+
+### Do I need an appraisal to donate real estate?
+
+Yes, if you are claiming a deduction of more than $5,000, which covers nearly all real estate. You hire and pay the appraiser. The charity cannot do it for you.
+
+### Can I deduct donated land the same way as a house?
+
+Yes. Land held more than a year as an investment or for personal use follows the same fair market value rule. Land held as inventory by a dealer or developer does not.
+
+### What if I do not itemize?
+
+Then a real estate gift generally gives you no federal deduction. The deduction for non-itemizers that began in 2026 covers cash gifts only.
+
+### Does my state give a deduction too?
+
+Many states start from federal itemized deductions, some have their own rules, and several have no income tax. Our [state guides](https://marylandfurbabies.org/donate-real-estate/#real-estate-donation-rules-by-state) note where that matters.
+
+---
+Maryland Fur Babies is a charity, not a tax or legal adviser. General information only.

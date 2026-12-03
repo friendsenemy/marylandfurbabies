@@ -15,7 +15,7 @@ You can donate real estate to Maryland Fur Babies by telling us about the proper
 
 ## What you can donate
 
-- **Houses and condos**: lived in, vacant, inherited, or needing work. See [donating an inherited house](https://marylandfurbabies.org/donate-inherited-house/).
+- **Houses and condos**: lived in, vacant, inherited, or needing work. See [how to donate a house](https://marylandfurbabies.org/donate-house-to-charity/) and [donating an inherited house](https://marylandfurbabies.org/donate-inherited-house/).
 - **Vacant land**: building lots, wooded acreage, farmland and leftover parcels. See [donating land](https://marylandfurbabies.org/donate-land/).
 - **Rental property**: with or without tenants in place. See [donating a rental property](https://marylandfurbabies.org/donate-rental-property/).
 - **Commercial property**: storefronts, small office buildings, lots and warehouses.
@@ -83,6 +83,8 @@ These are general rules, not tax advice. Confirm your own situation with a tax p
 - **New in 2026.** Itemizers can now deduct only the part of their total charitable giving that exceeds 0.5% of adjusted gross income, and for taxpayers in the top 37% bracket the tax benefit of itemized deductions is capped at 35%.
 - **Paperwork.** A non-cash gift over $500 is reported on IRS Form 8283. Over $5,000 you need a qualified appraisal, and over $500,000 the appraisal is attached to your return. If the charity sells the property within three years, it reports the sale price to the IRS on Form 8282.
 - **Mortgaged property.** A gift of property that still has a loan on it is treated partly as a sale, which can create taxable gain for the donor. Tell us the balance up front.
+
+For the full walk-through and a simple estimator, see our [real estate donation tax deduction page](https://marylandfurbabies.org/real-estate-donation-tax-deduction/).
 
 IRS sources: [Publication 526, Charitable Contributions](https://www.irs.gov/publications/p526), [Publication 561, Determining the Value of Donated Property](https://www.irs.gov/publications/p561) and [Form 8283](https://www.irs.gov/forms-pubs/about-form-8283).
 

@@ -29,7 +29,7 @@ gtag('js',new Date());gtag('config','AW-17659713729');
 HEADER = """<div class="stripe"></div>
 <header><div class="wrap head"><a href="/"><img class="logo" alt="Maryland Fur Babies home" src="assets/maryland-fur-babies-logo.webp" width="720" height="562"></a><nav class="nav" aria-label="Main"><a href="animals.html">The animals</a><a href="about.html">About</a><a href="help.html">How to Help</a><a href="donate-real-estate/" aria-current=page>Donate property</a><a href="contact.html">Contact</a><a class="donate-top" href="donate.html">Donate</a></nav></div></header>"""
 
-FOOTER = """<footer><div class="wrap"><div class="foot"><div><h3>Maryland Fur Babies</h3><p>A small, family run, grass roots 501(c)(3) animal rescue based in Maryland with nationwide reach. We feed, treat and protect stray, abandoned and neglected animals.</p><p>Baltimore, Maryland · <a href="mailto:dustin@marylandfurbabies.org">dustin@marylandfurbabies.org</a></p></div><div><h3 style="font-size:20px">Explore</h3><div class="foot-links"><a href="/">Home</a><a href="animals.html">The animals</a><a href="about.html">About us</a><a href="help.html">How to help</a><a href="resources.html">Pet resources</a><a href="contact.html">Contact</a><a href="press.html">Press kit</a></div></div><div><h3 style="font-size:20px">Support</h3><div class="foot-links"><a href="donate.html">Donate</a><a href="donate-real-estate/">Donate real estate</a><a href="donate-land/">Donate land</a><a href="donate-inherited-house/">Donate an inherited house</a><a href="donate-rental-property/">Donate a rental property</a><a href="donate-real-estate/#real-estate-donation-rules-by-state">Property gifts by state</a><a href="donate-real-estate/options/">Compare ways to give property</a><a href="https://app.candid.org/profile/9790874/maryland-fur-babies-83-4101673" target="_blank" rel="noopener">Candid Platinum 2026 · Verify our 501(c)(3)</a><span>EIN 83-4101673</span></div></div></div><div class="small">© 2026 Maryland Fur Babies Inc. All rights reserved. IRS-recognized 501(c)(3) public charity, EIN 83-4101673. Contributions are tax-deductible as allowed by law. Nothing on this site is tax or legal advice.</div></div></footer>"""
+FOOTER = """<footer><div class="wrap"><div class="foot"><div><h3>Maryland Fur Babies</h3><p>A small, family run, grass roots 501(c)(3) animal rescue based in Maryland with nationwide reach. We feed, treat and protect stray, abandoned and neglected animals.</p><p>Baltimore, Maryland · <a href="mailto:dustin@marylandfurbabies.org">dustin@marylandfurbabies.org</a></p></div><div><h3 style="font-size:20px">Explore</h3><div class="foot-links"><a href="/">Home</a><a href="animals.html">The animals</a><a href="about.html">About us</a><a href="help.html">How to help</a><a href="resources.html">Pet resources</a><a href="contact.html">Contact</a><a href="press.html">Press kit</a></div></div><div><h3 style="font-size:20px">Support</h3><div class="foot-links"><a href="donate.html">Donate</a><a href="donate-real-estate/">Donate real estate</a><a href="donate-land/">Donate land</a><a href="donate-house-to-charity/">Donate a house</a><a href="donate-land-to-charity/">Who accepts donated land</a><a href="real-estate-donation-tax-deduction/">Tax deduction and estimator</a><a href="donate-inherited-house/">Donate an inherited house</a><a href="donate-rental-property/">Donate a rental property</a><a href="donate-real-estate/#real-estate-donation-rules-by-state">Property gifts by state</a><a href="donate-real-estate/options/">Compare ways to give property</a><a href="https://app.candid.org/profile/9790874/maryland-fur-babies-83-4101673" target="_blank" rel="noopener">Candid Platinum 2026 · Verify our 501(c)(3)</a><span>EIN 83-4101673</span></div></div></div><div class="small">© 2026 Maryland Fur Babies Inc. All rights reserved. IRS-recognized 501(c)(3) public charity, EIN 83-4101673. Contributions are tax-deductible as allowed by law. Nothing on this site is tax or legal advice.</div></div></footer>"""
 
 def form(src):
     return f"""<form id="start" class="give-form" action="https://formsubmit.co/a6b559856c876a500b2043c726342337" method="POST">
@@ -52,6 +52,13 @@ def form(src):
 </form>"""
 
 MD_FORM = "**Start a donation:** use the short form at {url}#start or email dustin@marylandfurbabies.org with the property's state, type and a few lines about the situation. No commitment.\n"
+
+EST = '''<form id="est" class="give-form" novalidate>
+<div class="give-row"><label>Property value today<input id="est-value" inputmode="numeric" placeholder="e.g. 250000"></label><label>What you paid, plus improvements<input id="est-basis" inputmode="numeric" placeholder="e.g. 90000"></label></div>
+<div class="give-row"><label>Your adjusted gross income<input id="est-agi" inputmode="numeric" placeholder="e.g. 150000"></label><label>Your federal tax bracket<select id="est-rate"><option value="0.10">10%</option><option value="0.12">12%</option><option value="0.22">22%</option><option value="0.24" selected>24%</option><option value="0.32">32%</option><option value="0.35">35%</option><option value="0.37">37%</option></select></label></div>
+<label>Your long-term capital gains rate<select id="est-cg"><option value="0">0%</option><option value="0.15" selected>15%</option><option value="0.20">20%</option></select></label>
+<div id="est-out" class="answer" role="status" aria-live="polite"></div>
+</form><script src="assets/estimator.js?v=1" defer></script>'''
 
 def parse(path):
     raw = open(path, encoding='utf-8').read()
@@ -82,7 +89,7 @@ def build(path):
     assert body.count('## The short answer') == 1, slug
     md = markdown.Markdown(extensions=['tables', 'sane_lists', 'toc'])
     body_html = md.convert(body.replace('[[FORM]]', '\n\nFORMTOKEN\n\n'))
-    body_html = body_html.replace('<p>FORMTOKEN</p>', form(meta['source_page']))
+    body_html = body_html.replace('<p>FORMTOKEN</p>', form(meta['source_page'])).replace('<p>[[ESTIMATOR]]</p>', EST)
     body_html = body_html.replace('<table>', '<div class="tablewrap"><table>').replace('</table>', '</table></div>')
     body_html = body_html.replace('<h2 id="the-short-answer">The short answer</h2>\n<p>', '<h2 id="the-short-answer">The short answer</h2>\n<p class="answer">')
     assert 'class="answer"' in body_html, slug
@@ -146,7 +153,7 @@ def build(path):
     out_dir = slug
     os.makedirs(out_dir, exist_ok=True)
     open(os.path.join(out_dir, 'index.html'), 'w', encoding='utf-8').write(page)
-    md_body = body.replace('[[FORM]]', MD_FORM.format(url=url))
+    md_body = body.replace('[[FORM]]', MD_FORM.format(url=url)).replace('[[ESTIMATOR]]', f'An interactive estimator is on the web page: {url}')
     md_body = re.sub(r'\]\((/[^)]*)\)', lambda m: f']({SITE}{m.group(1)})', md_body)
     mirror = (f"# {meta['h1']}\n\n> {meta['intro']}\n\n"
               f"- Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673\n"

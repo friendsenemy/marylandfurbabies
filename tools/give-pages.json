@@ -1,5 +1,14 @@
 [
  {
+  "slug": "donate-house-to-charity",
+  "url": "https://marylandfurbabies.org/donate-house-to-charity/",
+  "title": "Donate a House to Charity: How It Works in 2026",
+  "desc": "How to donate a house to charity: who accepts houses, what Habitat, churches and fire departments actually do with them, the steps, and the tax deduction.",
+  "updated": "2026-12-03",
+  "faqs": 5,
+  "words": 880
+ },
+ {
   "slug": "donate-inherited-house",
   "url": "https://marylandfurbabies.org/donate-inherited-house/",
   "title": "Donate an Inherited House to Charity | How It Works",
@@ -9,13 +18,22 @@
   "words": 823
  },
  {
+  "slug": "donate-land-to-charity",
+  "url": "https://marylandfurbabies.org/donate-land-to-charity/",
+  "title": "Donate Land to Charity: Who Accepts It and Who Won't",
+  "desc": "Nature Conservancy, Habitat, land trusts and governments all turn down most donated land. See what each one takes, and where land they decline can still go.",
+  "updated": "2026-12-03",
+  "faqs": 5,
+  "words": 1008
+ },
+ {
   "slug": "donate-land",
   "url": "https://marylandfurbabies.org/donate-land/",
   "title": "Donate Land to Charity: Vacant Lots & Acreage",
   "desc": "Stop paying taxes on land you do not use. Donate a vacant lot, wooded acreage or farmland to Maryland Fur Babies, a 501(c)(3) animal rescue, in any state.",
   "updated": "2026-12-02",
   "faqs": 7,
-  "words": 1093
+  "words": 1112
  },
  {
   "slug": "donate-real-estate",
@@ -24,7 +42,7 @@
   "desc": "Donate a house, land or commercial property to Maryland Fur Babies, a 501(c)(3) animal rescue. Any U.S. state, title problems considered. Here is how it works.",
   "updated": "2026-12-03",
   "faqs": 8,
-  "words": 2065
+  "words": 2090
  },
  {
   "slug": "donate-real-estate/alabama",
@@ -502,5 +520,14 @@
   "updated": "2026-12-03",
   "faqs": 5,
   "words": 752
+ },
+ {
+  "slug": "real-estate-donation-tax-deduction",
+  "url": "https://marylandfurbabies.org/real-estate-donation-tax-deduction/",
+  "title": "Real Estate Donation Tax Deduction: 2026 Rules",
+  "desc": "How the tax deduction for donating a house or land works in 2026: fair market value, the 30% limit, the new 0.5% floor and appraisals. Free estimator.",
+  "updated": "2026-12-03",
+  "faqs": 5,
+  "words": 887
  }
 ]

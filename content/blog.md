@@ -11,7 +11,7 @@ updated: 2026-12-04
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 13 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 14 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
 
@@ -26,6 +26,10 @@ What charities accept · 2026-12-04. A store, office or warehouse can be donated
 ### [Donating real estate to a private foundation or a public charity: why does the deduction differ?](/blog/donate-property-private-foundation-vs-public-charity/)
 
 Tax deductions · 2026-12-04. Give appreciated real estate to a private foundation and the deduction usually drops to what you paid. See the rule, the exceptions and how to check a charity.
+
+### [Can an LLC, a partnership or an S corporation donate real estate to charity?](/blog/can-an-llc-or-s-corp-donate-real-estate/)
+
+How it works · 2026-12-04. Yes. An LLC, partnership or S corporation can deed real estate to charity, and the deduction usually lands on the owners' returns. Here is who signs and files.
 
 ### [What happens to a house after you donate it to charity?](/blog/what-happens-after-you-donate-a-house/)
 

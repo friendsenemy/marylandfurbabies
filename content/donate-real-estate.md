@@ -32,7 +32,7 @@ The most valuable gifts are ordinary ones: property with real equity that an own
 - **A paid-off home** you are moving out of, downsizing from, or have inherited.
 - **A rental you are tired of managing**, where selling would mean a large capital gains bill.
 - **Investment land or a second home** that has gone up in value over the years.
-- **A commercial building or lot** from a business that has closed or moved.
+- **A commercial building or lot** from a business that has closed or moved. When a company holds the title, see [how an LLC, partnership or S corporation donates real estate](/blog/can-an-llc-or-s-corp-donate-real-estate/).
 - **Property in an estate or trust** that the family would rather give than divide.
 
 For owners like these, giving the property can end the upkeep, avoid tax on the gain and fund a great deal of animal care in one step.

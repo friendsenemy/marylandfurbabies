@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 688
+  "words": 738
  },
  {
   "slug": "blog/can-an-llc-or-s-corp-donate-real-estate",
@@ -156,6 +156,18 @@
   "words": 1782
  },
  {
+  "slug": "blog/give-house-to-your-child-or-to-charity",
+  "url": "https://marylandfurbabies.org/blog/give-house-to-your-child-or-to-charity/",
+  "title": "Give Your House to Your Child or to Charity? Compared",
+  "desc": "Deeding a house to a son or daughter is a gift, not a tax-deductible donation, and it can hand them a large tax bill. Compare it with giving to charity.",
+  "updated": "2026-12-04",
+  "published": "2026-12-04",
+  "h1": "Can I donate my house to my son or daughter, or should it go to charity?",
+  "tag": "Houses",
+  "faqs": 4,
+  "words": 1611
+ },
+ {
   "slug": "blog/real-estate-and-charitable-remainder-trusts",
   "url": "https://marylandfurbabies.org/blog/real-estate-and-charitable-remainder-trusts/",
   "title": "Real Estate and Charitable Remainder Trusts: How It Works",
@@ -184,12 +196,12 @@
   "url": "https://marylandfurbabies.org/donate-house-to-charity/",
   "title": "Donate a House to Charity: How It Works in 2026",
   "desc": "How to donate a house to charity: who accepts houses, what Habitat, churches and fire departments actually do with them, the steps, and the tax deduction.",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "published": "",
   "h1": "How to donate a house to charity.",
   "tag": "",
   "faqs": 5,
-  "words": 880
+  "words": 900
  },
  {
   "slug": "donate-inherited-house",

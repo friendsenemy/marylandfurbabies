@@ -17,7 +17,7 @@ The daily blog engine publishes the next 5 `todo` rows every weekday (P1 first, 
 | 9 | P1 | can-you-donate-land-to-the-government | can you donate land to the government / city / state | donate-land-to-charity | done |
 | 10 | P1 | donating-appreciated-property-vs-selling-it | donating appreciated property to charity | real-estate-donation-tax-deduction | done |
 | 11 | P1 | donating-commercial-real-estate-to-charity | donating commercial real estate to charity | donate-real-estate | done |
-| 12 | P1 | real-estate-and-charitable-remainder-trusts | donating real estate to a charitable remainder trust | donate-real-estate | todo |
+| 12 | P1 | real-estate-and-charitable-remainder-trusts | donating real estate to a charitable remainder trust | donate-real-estate | done |
 | 13 | P1 | donate-property-private-foundation-vs-public-charity | donating real estate to private foundation | real-estate-donation-tax-deduction | todo |
 | 14 | P1 | can-an-llc-or-s-corp-donate-real-estate | can an s corp donate real estate | donate-real-estate | todo |
 | 15 | P1 | give-house-to-your-child-or-to-charity | can i donate my house to my son / daughter | donate-house-to-charity | todo |

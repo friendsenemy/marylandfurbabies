@@ -11,9 +11,13 @@ updated: 2026-12-04
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 11 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 12 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
+
+### [Putting real estate into a charitable remainder trust: how does it work, and is it worth it?](/blog/real-estate-and-charitable-remainder-trusts/)
+
+Other ways to give · 2026-12-04. A charitable remainder trust can sell your real estate without an immediate tax bill and pay you income. See the rules, the traps, and when a plain gift wins.
 
 ### [Donating commercial real estate to charity: what is different from giving a house?](/blog/donating-commercial-real-estate-to-charity/)
 

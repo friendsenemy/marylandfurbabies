@@ -97,6 +97,7 @@ Maryland Fur Babies Inc is a 501(c)(3) animal rescue (EIN 83-4101673). Every pag
 
 ## Property giving blog
 
+- [Real Estate and Charitable Remainder Trusts: How It Works](https://marylandfurbabies.org/blog/real-estate-and-charitable-remainder-trusts/index.md): A charitable remainder trust can sell your real estate without an immediate tax bill and pay you income. See the rules, the traps, and when a plain gift wins.
 - [Donating Commercial Real Estate to Charity: What Changes](https://marylandfurbabies.org/blog/donating-commercial-real-estate-to-charity/index.md): A store, office or warehouse can be donated to charity, but depreciation, leases and environmental review change the math. Here is what to check first.
 - [What Happens to a House After You Donate It?](https://marylandfurbabies.org/blog/what-happens-after-you-donate-a-house/index.md): After a house is donated, the charity almost always sells it. Learn why, how soon, what the IRS is told about the sale price, and what you can ask for.
 - [Donating Appreciated Property vs. Selling It First](https://marylandfurbabies.org/blog/donating-appreciated-property-vs-selling-it/index.md): Giving appreciated property to charity usually beats selling it and donating the cash, because the gain is never taxed. See the math and the exceptions.

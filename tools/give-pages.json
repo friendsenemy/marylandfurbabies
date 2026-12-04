@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 591
+  "words": 640
  },
  {
   "slug": "blog/can-you-donate-a-timeshare-to-charity",
@@ -58,6 +58,18 @@
   "tag": "Mortgages",
   "faqs": 4,
   "words": 970
+ },
+ {
+  "slug": "blog/donate-property-private-foundation-vs-public-charity",
+  "url": "https://marylandfurbabies.org/blog/donate-property-private-foundation-vs-public-charity/",
+  "title": "Donating Real Estate: Private Foundation vs Public Charity",
+  "desc": "Give appreciated real estate to a private foundation and the deduction usually drops to what you paid. See the rule, the exceptions and how to check a charity.",
+  "updated": "2026-12-04",
+  "published": "2026-12-04",
+  "h1": "Donating real estate to a private foundation or a public charity: why does the deduction differ?",
+  "tag": "Tax deductions",
+  "faqs": 4,
+  "words": 1742
  },
  {
   "slug": "blog/donate-property-to-a-church",
@@ -1156,11 +1168,11 @@
   "url": "https://marylandfurbabies.org/real-estate-donation-tax-deduction/",
   "title": "Real Estate Donation Tax Deduction: 2026 Rules",
   "desc": "How the tax deduction for donating a house or land works in 2026: fair market value, the 30% limit, the new 0.5% floor and appraisals. Free estimator.",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "published": "",
   "h1": "The tax deduction for donating real estate, explained for 2026.",
   "tag": "",
   "faqs": 5,
-  "words": 976
+  "words": 1000
  }
 ]

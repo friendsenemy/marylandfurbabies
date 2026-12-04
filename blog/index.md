@@ -8,7 +8,7 @@
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 12 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 13 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
 
@@ -19,6 +19,10 @@ Other ways to give · 2026-12-04. A charitable remainder trust can sell your rea
 ### [Donating commercial real estate to charity: what is different from giving a house?](https://marylandfurbabies.org/blog/donating-commercial-real-estate-to-charity/)
 
 What charities accept · 2026-12-04. A store, office or warehouse can be donated to charity, but depreciation, leases and environmental review change the math. Here is what to check first.
+
+### [Donating real estate to a private foundation or a public charity: why does the deduction differ?](https://marylandfurbabies.org/blog/donate-property-private-foundation-vs-public-charity/)
+
+Tax deductions · 2026-12-04. Give appreciated real estate to a private foundation and the deduction usually drops to what you paid. See the rule, the exceptions and how to check a charity.
 
 ### [What happens to a house after you donate it to charity?](https://marylandfurbabies.org/blog/what-happens-after-you-donate-a-house/)
 

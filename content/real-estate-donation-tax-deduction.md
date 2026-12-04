@@ -7,7 +7,7 @@ intro: A gift of real estate can produce one of the largest deductions an indivi
 crumb: Tax deduction
 parent: Donate real estate|/donate-real-estate/
 source_page: tax
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 ## The short answer
@@ -34,7 +34,7 @@ This is a rough illustration, not tax advice. It assumes the property was held m
 
 ## The annual limits
 
-- **30 percent of adjusted gross income** for appreciated property given to a public charity.
+- **30 percent of adjusted gross income** for appreciated property given to a public charity. A gift to a private foundation is treated less generously, as shown in [private foundation versus public charity for donated real estate](/blog/donate-property-private-foundation-vs-public-charity/).
 - **Five-year carryforward** for anything over the limit.
 - **A 50 percent option.** You may elect to deduct your cost basis in place of fair market value, which raises the limit to 50 percent of adjusted gross income. That helps only when basis is close to value. The same limits apply when the property goes into a giving account, as explained in [donating real estate to a donor-advised fund](/blog/donate-real-estate-to-a-donor-advised-fund/).
 - **The 0.5 percent floor, new for 2026.** The first slice of your charitable giving each year, equal to 0.5 percent of adjusted gross income, is not deductible.

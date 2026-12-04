@@ -97,6 +97,7 @@ Maryland Fur Babies Inc is a 501(c)(3) animal rescue (EIN 83-4101673). Every pag
 
 ## Property giving blog
 
+- [Donating Commercial Real Estate to Charity: What Changes](https://marylandfurbabies.org/blog/donating-commercial-real-estate-to-charity/index.md): A store, office or warehouse can be donated to charity, but depreciation, leases and environmental review change the math. Here is what to check first.
 - [What Happens to a House After You Donate It?](https://marylandfurbabies.org/blog/what-happens-after-you-donate-a-house/index.md): After a house is donated, the charity almost always sells it. Learn why, how soon, what the IRS is told about the sale price, and what you can ask for.
 - [Donating Appreciated Property vs. Selling It First](https://marylandfurbabies.org/blog/donating-appreciated-property-vs-selling-it/index.md): Giving appreciated property to charity usually beats selling it and donating the cash, because the gain is never taxed. See the math and the exceptions.
 - [Donated Property Over $5,000: The Appraisal Rules](https://marylandfurbabies.org/blog/donated-property-over-5000-appraisal-rules/index.md): Claiming over $5,000 for donated property triggers a qualified appraisal and Form 8283 Section B. See the 60-day window, who may appraise and the penalties.

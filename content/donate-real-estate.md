@@ -6,7 +6,7 @@ eyebrow: Donate real estate
 intro: Maryland Fur Babies accepts gifts of houses, land and commercial property in any U.S. state. We sell the property and the net proceeds pay for food, vet care and spay/neuter surgeries for stray and abandoned animals.
 crumb: Donate real estate
 source_page: re-pillar
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 ## The short answer
@@ -20,7 +20,7 @@ You can donate real estate to Maryland Fur Babies by telling us about the proper
 - **Houses and condos**: lived in, vacant, inherited, or needing work. See [how to donate a house](/donate-house-to-charity/) and [donating an inherited house](/donate-inherited-house/).
 - **Vacant land**: building lots, wooded acreage, farmland and leftover parcels. See [donating land](/donate-land/).
 - **Rental property**: with or without tenants in place. See [donating a rental property](/donate-rental-property/).
-- **Commercial property**: storefronts, small office buildings, lots and warehouses.
+- **Commercial property**: storefronts, small office buildings, lots and warehouses. Depreciation, leases and environmental review make these gifts different, as explained in [what changes when you donate commercial real estate](/blog/donating-commercial-real-estate-to-charity/).
 - **A share of a property**: if you own part of a valuable property with family or a former partner, ask us. A partial interest can sometimes be donated on its own.
 
 Our non-cash giving program is real estate only right now. If you have a vehicle, boat or other item you want to give, [email us first](mailto:marylandfurbabies@gmail.com) so we can tell you honestly whether we can use it.

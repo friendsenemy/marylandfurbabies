@@ -4,12 +4,12 @@
   "url": "https://marylandfurbabies.org/blog/",
   "title": "Property Giving Blog | Maryland Fur Babies",
   "desc": "Plain answers about donating a house, land or other real estate to charity: deadlines, mortgages, appraisals, taxes and what charities really accept.",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "published": "",
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 494
+  "words": 538
  },
  {
   "slug": "blog/can-you-donate-a-timeshare-to-charity",
@@ -120,6 +120,18 @@
   "words": 1556
  },
  {
+  "slug": "blog/donating-commercial-real-estate-to-charity",
+  "url": "https://marylandfurbabies.org/blog/donating-commercial-real-estate-to-charity/",
+  "title": "Donating Commercial Real Estate to Charity: What Changes",
+  "desc": "A store, office or warehouse can be donated to charity, but depreciation, leases and environmental review change the math. Here is what to check first.",
+  "updated": "2026-12-04",
+  "published": "2026-12-04",
+  "h1": "Donating commercial real estate to charity: what is different from giving a house?",
+  "tag": "What charities accept",
+  "faqs": 4,
+  "words": 1782
+ },
+ {
   "slug": "blog/what-happens-after-you-donate-a-house",
   "url": "https://marylandfurbabies.org/blog/what-happens-after-you-donate-a-house/",
   "title": "What Happens to a House After You Donate It?",
@@ -184,12 +196,12 @@
   "url": "https://marylandfurbabies.org/donate-real-estate/",
   "title": "Donate Real Estate to Charity | Help Rescue Animals",
   "desc": "Donate a house, land or commercial property to Maryland Fur Babies, a 501(c)(3) animal rescue. Any U.S. state, title problems considered. Here is how it works.",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "published": "",
   "h1": "Donate real estate and turn it into care for rescued animals.",
   "tag": "",
   "faqs": 8,
-  "words": 2153
+  "words": 2175
  },
  {
   "slug": "donate-real-estate/alabama",

@@ -4,13 +4,17 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/blog/
-- Last reviewed: 2026-12-03
+- Last reviewed: 2026-12-04
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 10 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 11 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
+
+### [Donating commercial real estate to charity: what is different from giving a house?](https://marylandfurbabies.org/blog/donating-commercial-real-estate-to-charity/)
+
+What charities accept · 2026-12-04. A store, office or warehouse can be donated to charity, but depreciation, leases and environmental review change the math. Here is what to check first.
 
 ### [What happens to a house after you donate it to charity?](https://marylandfurbabies.org/blog/what-happens-after-you-donate-a-house/)
 

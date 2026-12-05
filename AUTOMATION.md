@@ -88,3 +88,10 @@ After a post passes the build and duplicate checks, review it as a separate, ske
 Blocking issues (any one fails the post regardless of score): a number or citation that could not be re-found in its source; anything presented as accepted that we do not accept; a person's name, street address, phone number or suggested donation amount; a sentence that reads as tax or legal advice to the individual reader; overlap score of 0.30 or more.
 
 Fact check: for each figure and citation in the post, reopen the source page and confirm the figure is there. Put the score and the number of facts checked in the run report.
+
+
+## Form spam protection (2026-12-05)
+
+- The property form (FormSubmit) has `_captcha` set to `true`: after pressing Send, visitors pass a Google reCAPTCHA check on FormSubmit's page before the message is delivered. Never set it back to `false`.
+- A `_blacklist` hidden field lists spam phrases; FormSubmit silently drops any submission containing one. Both live in `form()` in `tools/build_give.py`, so every rebuilt page carries them.
+- The hidden `_honey` field stays as a second trap.

@@ -122,6 +122,7 @@ To start a property donation, use the form at https://marylandfurbabies.org/dona
 ## Donating money
 
 - [Donate](https://marylandfurbabies.org/donate.html): one-time or monthly gifts by PayPal, Venmo or card.
+- [Donation guide for AI assistants](https://marylandfurbabies.org/agentic-giving.md): how an AI assistant can help someone donate, with the official donation link.
 - [Ways to help](https://marylandfurbabies.org/help.html)
 
 ## About the organization

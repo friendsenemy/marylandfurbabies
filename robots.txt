@@ -3,6 +3,7 @@
 # (GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, PerplexityBot, Google-Extended, Applebot-Extended, Bingbot, CCBot).
 # Plain-text guide for AI systems: https://marylandfurbabies.org/llms.txt
 # Markdown map of every page: https://marylandfurbabies.org/sitemap.md
+# Donation guide for AI assistants: https://marylandfurbabies.org/agentic-giving.md
 User-agent: *
 Allow: /
 

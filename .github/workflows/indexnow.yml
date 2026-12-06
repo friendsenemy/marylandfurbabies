@@ -1,23 +1,77 @@
-name: Notify search engines
+# Tells Bing (and the other IndexNow search engines) which pages changed, every time the site is updated.
+# The key below is public by design: it must match the key file at the site root.
+name: IndexNow - tell Bing about changed pages
+
 on:
   push:
     branches: [main]
-    paths: ['**.html', 'sitemap.xml']
+    paths:
+      - '**.html'
+      - 'sitemap.xml'
+      - '.github/workflows/indexnow.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
 jobs:
-  indexnow:
+  submit:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Wait for GitHub Pages to publish
+        with:
+          fetch-depth: 0
+      - name: Wait for GitHub Pages to publish the change
         run: sleep 150
-      - name: Send every sitemap URL to IndexNow (Bing, Copilot, Yandex and others)
+      - name: Submit changed pages to IndexNow
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+          EVENT: ${{ github.event_name }}
+          DRY_RUN: '0'
         run: |
           python3 - <<'PY'
-          import re, json, urllib.request
-          urls = re.findall(r'<loc>(.*?)</loc>', open('sitemap.xml').read())
-          body = json.dumps({"host": "marylandfurbabies.org", "key": "924aa19d66a75fb793bc450e38d78881",
-                             "keyLocation": "https://marylandfurbabies.org/924aa19d66a75fb793bc450e38d78881.txt", "urlList": urls}).encode()
-          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
-                                       headers={"Content-Type": "application/json; charset=utf-8"})
-          print(len(urls), "URLs ->", urllib.request.urlopen(req).status)
+          import json, os, re, subprocess, sys, urllib.request, urllib.error
+          HOST = "marylandfurbabies.org"
+          KEY = "924aa19d66a75fb793bc450e38d78881"
+          BASE = "https://" + HOST + "/"
+          sitemap = re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", open("sitemap.xml", encoding="utf-8").read())
+          in_sitemap = set(sitemap)
+          before, after, event = os.environ.get("BEFORE", ""), os.environ.get("AFTER", "HEAD"), os.environ.get("EVENT", "")
+          changed = None
+          if event == "push" and before and set(before) != {"0"}:
+              try:
+                  out = subprocess.run(["git", "diff", "--name-only", before, after], capture_output=True, text=True, check=True).stdout
+                  changed = [l.strip() for l in out.splitlines() if l.strip()]
+              except subprocess.CalledProcessError:
+                  changed = None
+          if changed is None or ".github/workflows/indexnow.yml" in changed:
+              urls = sitemap  # manual run, first run, or unknown history: send every page in the sitemap
+              why = "all sitemap pages"
+          else:
+              urls = []
+              for path in changed:
+                  if not path.endswith(".html") or not os.path.exists(path):
+                      continue
+                  url = BASE + path
+                  if path == "index.html" or path.endswith("/index.html"):
+                      url = BASE + path[: -len("index.html")]
+                  if url in in_sitemap and url not in urls:  # only pages we want indexed
+                      urls.append(url)
+              why = "changed pages"
+          print(f"{len(urls)} URL(s) to submit ({why})")
+          for u in urls[:50]:
+              print("  " + u)
+          if not urls:
+              sys.exit(0)
+          if os.environ.get("DRY_RUN") == "1":
+              sys.exit(0)
+          body = json.dumps({"host": HOST, "key": KEY, "keyLocation": BASE + KEY + ".txt", "urlList": urls[:10000]}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body, headers={"Content-Type": "application/json; charset=utf-8"})
+          try:
+              with urllib.request.urlopen(req, timeout=60) as r:
+                  print("IndexNow answered", r.status)
+          except urllib.error.HTTPError as e:
+              print("IndexNow answered", e.code, e.read().decode(errors="replace")[:500])
+              sys.exit(1)
           PY

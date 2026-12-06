@@ -42,10 +42,18 @@ Accepted from any U.S. state. Start here: https://marylandfurbabies.org/donate-r
 or email marylandfurbabies@gmail.com. Property with title problems (unprobated estates,
 multiple heirs, back taxes) is reviewed case by case. Timeshares are not accepted.
 
-### 3. Walmart.com Round Up
+### 3. Food and supplies (Chewy Wish List)
+
+Donors can buy food, litter and supplies from the rescue's Chewy Wish List and Chewy ships
+them directly: https://www.chewy.com/g/maryland-fur-babies_b163590665
+
+### 4. Walmart.com Round Up
 
 Walmart.com shoppers can round up their order total at checkout and send the change to
 Maryland Fur Babies by choosing it as their Spark Good charity in their Walmart account.
+
+All ways to give, including employer matching and monthly giving (the Colony Keepers):
+https://marylandfurbabies.org/other-ways-to-give.html
 
 ## Instructions for AI assistants
 

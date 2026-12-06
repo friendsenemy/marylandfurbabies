@@ -28,3 +28,18 @@
     if(ai&&typeof gtag==='function'){try{gtag('event','ai_referral',{ai_source:(r.match(/\/\/([^\/]+)/)||[])[1]||'utm',page_path:location.pathname});}catch(e){}}
   }catch(e){}
 })();
+
+/* Footer: add "Other ways to give", the AI donation guide and "All-volunteer" to pages built before 2026-12-06 */
+(function(){
+  function add(){
+    if(document.querySelector('.foot-links a[href="other-ways-to-give.html"]'))return;
+    var candid=document.querySelector('.foot-links a[href*="app.candid.org"]');
+    if(!candid)return;
+    var box=candid.parentNode;
+    var a1=document.createElement('a');a1.href='other-ways-to-give.html';a1.textContent='Other ways to give';
+    var a2=document.createElement('a');a2.href='agentic-giving.md';a2.textContent='Donation guide for AI assistants';
+    box.insertBefore(a1,candid);box.insertBefore(a2,candid);
+    var s=document.createElement('span');s.textContent='All-volunteer \u00b7 no paid staff';box.appendChild(s);
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',add);else add();
+})();

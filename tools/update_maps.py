@@ -3,7 +3,7 @@
 import json,re
 SITE='https://marylandfurbabies.org'
 pages=json.load(open('tools/give-pages.json'))
-core=[('/', '2026-12-02'),('/donate.html','2026-12-02'),('/help.html','2026-12-02'),('/animals.html','2026-11-24'),('/about.html','2026-11-24'),('/resources.html','2026-11-24'),('/contact.html','2026-11-24'),('/press.html','2026-11-24')]
+core=[('/', '2026-12-02'),('/donate.html','2026-12-06'),('/help.html','2026-12-06'),('/other-ways-to-give.html','2026-12-06'),('/animals.html','2026-11-24'),('/about.html','2026-11-24'),('/resources.html','2026-11-24'),('/contact.html','2026-11-24'),('/press.html','2026-11-24')]
 x=['<?xml version="1.0" encoding="UTF-8"?>','<!-- Markdown map of this site for AI systems: %s/sitemap.md (guide: %s/llms.txt) -->'%(SITE,SITE),'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 for u,d in core: x.append(f'  <url><loc>{SITE}{u}</loc><lastmod>{d}</lastmod></url>')
 for p in pages: x.append(f"  <url><loc>{p['url']}</loc><lastmod>{p['updated']}</lastmod></url>")
@@ -20,7 +20,7 @@ m+=['','## Real estate donation rules by state','']
 for p in st: m.append(f"- [{p['title']}]({p['url']}index.md)")
 m+=['','## Maryland by county','']+[f"- [{p['title']}]({p['url']}index.md)" for p in cty]
 m+=['','## Property giving blog','']+[f"- [{p['title']}]({p['url']}index.md): {p['desc']}" for p in blog]
-m+=['','## Other pages (HTML)','']+[f'- [{n}]({SITE}{u})' for n,u in [('Home','/'),('Donate money','/donate.html'),('Ways to help','/help.html'),('The animals','/animals.html'),('About','/about.html'),('Pet resources','/resources.html'),('Contact','/contact.html'),('Press kit','/press.html')]]
+m+=['','## Other pages (HTML)','']+[f'- [{n}]({SITE}{u})' for n,u in [('Home','/'),('Donate money','/donate.html'),('Ways to help','/help.html'),('Other ways to give','/other-ways-to-give.html'),('The animals','/animals.html'),('About','/about.html'),('Pet resources','/resources.html'),('Contact','/contact.html'),('Press kit','/press.html')]]
 m+=['',f'Guide for AI systems: [llms.txt]({SITE}/llms.txt). XML sitemap: [sitemap.xml]({SITE}/sitemap.xml).','']
 open('sitemap.md','w').write('\n'.join(m))
 l=open('llms.txt').read(); a=l.index('## Donating real estate'); b=l.index('## Donating money')

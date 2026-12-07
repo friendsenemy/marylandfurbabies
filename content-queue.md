@@ -21,7 +21,7 @@ The daily blog engine publishes the next 5 `todo` rows every weekday (P1 first, 
 | 13 | P1 | donate-property-private-foundation-vs-public-charity | donating real estate to private foundation | real-estate-donation-tax-deduction | done |
 | 14 | P1 | can-an-llc-or-s-corp-donate-real-estate | can an s corp donate real estate | donate-real-estate | done |
 | 15 | P1 | give-house-to-your-child-or-to-charity | can i donate my house to my son / daughter | donate-house-to-charity | done |
-| 16 | P1 | donating-depreciated-property-to-charity | donating depreciated property to charity | real-estate-donation-tax-deduction | todo |
+| 16 | P1 | donating-depreciated-property-to-charity | donating depreciated property to charity | real-estate-donation-tax-deduction | done |
 | 17 | P1 | are-gifts-to-charity-subject-to-gift-tax | are gifts to charities subject to gift tax | real-estate-donation-tax-deduction | todo |
 | 18 | P1 | donate-a-house-full-of-stuff | how to donate a house full of stuff | donate-house-to-charity | todo |
 | 19 | P1 | donate-house-to-veterans-charity | donate house to veterans | donate-house-to-charity | todo |

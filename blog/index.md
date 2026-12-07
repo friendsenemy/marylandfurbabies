@@ -4,13 +4,17 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/blog/
-- Last reviewed: 2026-12-04
+- Last reviewed: 2026-12-07
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 15 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 16 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
+
+### [Donating depreciated property to charity: what can you deduct when it has lost value?](https://marylandfurbabies.org/blog/donating-depreciated-property-to-charity/)
+
+Tax deductions · 2026-12-07. When real estate is worth less than you paid, the deduction stops at today's value and the loss vanishes. See when selling first beats donating it directly.
 
 ### [Putting real estate into a charitable remainder trust: how does it work, and is it worth it?](https://marylandfurbabies.org/blog/real-estate-and-charitable-remainder-trusts/)
 

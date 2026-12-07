@@ -7,7 +7,7 @@ intro: A gift of real estate can produce one of the largest deductions an indivi
 crumb: Tax deduction
 parent: Donate real estate|/donate-real-estate/
 source_page: tax
-updated: 2026-12-04
+updated: 2026-12-07
 ---
 
 ## The short answer
@@ -24,7 +24,7 @@ This is a rough illustration, not tax advice. It assumes the property was held m
 
 **Held more than one year.** The deduction generally equals fair market value on the date of the gift.
 
-**Held one year or less.** The deduction is generally limited to your cost basis, what you paid plus improvements.
+**Held one year or less.** The deduction is generally limited to your cost basis, what you paid plus improvements. When the value has fallen below what you paid, the rule changes again, as explained in [donating property that has lost value](/blog/donating-depreciated-property-to-charity/).
 
 **Inherited property.** Your basis is generally the value at the date of death, and inherited property is treated as held long term, so the deduction is generally fair market value.
 

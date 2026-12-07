@@ -4,7 +4,7 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/real-estate-donation-tax-deduction/
-- Last reviewed: 2026-12-04
+- Last reviewed: 2026-12-07
 
 ## The short answer
 
@@ -20,7 +20,7 @@ This is a rough illustration, not tax advice. It assumes the property was held m
 
 **Held more than one year.** The deduction generally equals fair market value on the date of the gift.
 
-**Held one year or less.** The deduction is generally limited to your cost basis, what you paid plus improvements.
+**Held one year or less.** The deduction is generally limited to your cost basis, what you paid plus improvements. When the value has fallen below what you paid, the rule changes again, as explained in [donating property that has lost value](https://marylandfurbabies.org/blog/donating-depreciated-property-to-charity/).
 
 **Inherited property.** Your basis is generally the value at the date of death, and inherited property is treated as held long term, so the deduction is generally fair market value.
 

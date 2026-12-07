@@ -4,12 +4,12 @@
   "url": "https://marylandfurbabies.org/blog/",
   "title": "Property Giving Blog | Maryland Fur Babies",
   "desc": "Plain answers about donating a house, land or other real estate to charity: deadlines, mortgages, appraisals, taxes and what charities really accept.",
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "published": "",
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 738
+  "words": 784
  },
  {
   "slug": "blog/can-an-llc-or-s-corp-donate-real-estate",
@@ -154,6 +154,18 @@
   "tag": "What charities accept",
   "faqs": 4,
   "words": 1782
+ },
+ {
+  "slug": "blog/donating-depreciated-property-to-charity",
+  "url": "https://marylandfurbabies.org/blog/donating-depreciated-property-to-charity/",
+  "title": "Donating Property That Has Lost Value: What You Deduct",
+  "desc": "When real estate is worth less than you paid, the deduction stops at today's value and the loss vanishes. See when selling first beats donating it directly.",
+  "updated": "2026-12-07",
+  "published": "2026-12-07",
+  "h1": "Donating depreciated property to charity: what can you deduct when it has lost value?",
+  "tag": "Tax deductions",
+  "faqs": 4,
+  "words": 1594
  },
  {
   "slug": "blog/give-house-to-your-child-or-to-charity",
@@ -1192,11 +1204,11 @@
   "url": "https://marylandfurbabies.org/real-estate-donation-tax-deduction/",
   "title": "Real Estate Donation Tax Deduction: 2026 Rules",
   "desc": "How the tax deduction for donating a house or land works in 2026: fair market value, the 30% limit, the new 0.5% floor and appraisals. Free estimator.",
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "published": "",
   "h1": "The tax deduction for donating real estate, explained for 2026.",
   "tag": "",
   "faqs": 5,
-  "words": 1000
+  "words": 1024
  }
 ]

@@ -97,6 +97,7 @@ Maryland Fur Babies Inc is a 501(c)(3) animal rescue (EIN 83-4101673). Every pag
 
 ## Property giving blog
 
+- [Donating Property That Has Lost Value: What You Deduct](https://marylandfurbabies.org/blog/donating-depreciated-property-to-charity/index.md): When real estate is worth less than you paid, the deduction stops at today's value and the loss vanishes. See when selling first beats donating it directly.
 - [Real Estate and Charitable Remainder Trusts: How It Works](https://marylandfurbabies.org/blog/real-estate-and-charitable-remainder-trusts/index.md): A charitable remainder trust can sell your real estate without an immediate tax bill and pay you income. See the rules, the traps, and when a plain gift wins.
 - [Give Your House to Your Child or to Charity? Compared](https://marylandfurbabies.org/blog/give-house-to-your-child-or-to-charity/index.md): Deeding a house to a son or daughter is a gift, not a tax-deductible donation, and it can hand them a large tax bill. Compare it with giving to charity.
 - [Donating Commercial Real Estate to Charity: What Changes](https://marylandfurbabies.org/blog/donating-commercial-real-estate-to-charity/index.md): A store, office or warehouse can be donated to charity, but depreciation, leases and environmental review change the math. Here is what to check first.
@@ -118,6 +119,7 @@ Maryland Fur Babies Inc is a 501(c)(3) animal rescue (EIN 83-4101673). Every pag
 - [Home](https://marylandfurbabies.org/)
 - [Donate money](https://marylandfurbabies.org/donate.html)
 - [Ways to help](https://marylandfurbabies.org/help.html)
+- [Other ways to give](https://marylandfurbabies.org/other-ways-to-give.html)
 - [The animals](https://marylandfurbabies.org/animals.html)
 - [About](https://marylandfurbabies.org/about.html)
 - [Pet resources](https://marylandfurbabies.org/resources.html)

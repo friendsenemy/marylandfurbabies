@@ -11,9 +11,13 @@ updated: 2026-12-07
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 19 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 20 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
+
+### [What does a property donation letter have to say?](/blog/what-a-property-donation-letter-must-say/)
+
+Paperwork · 2026-12-07. The charity's letter for donated land or a house needs four things and one deadline. A missing sentence has cost donors millions. See a sample and a checklist.
 
 ### [Donating depreciated property to charity: what can you deduct when it has lost value?](/blog/donating-depreciated-property-to-charity/)
 

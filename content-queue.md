@@ -25,7 +25,7 @@ The daily blog engine publishes the next 5 `todo` rows every weekday (P1 first, 
 | 17 | P1 | are-gifts-to-charity-subject-to-gift-tax | are gifts to charities subject to gift tax | real-estate-donation-tax-deduction | done |
 | 18 | P1 | donate-a-house-full-of-stuff | how to donate a house full of stuff | donate-house-to-charity | done |
 | 19 | P1 | donate-house-to-veterans-charity | donate house to veterans | donate-house-to-charity | done |
-| 20 | P1 | what-a-property-donation-letter-must-say | property donation letter / land donation letter | real-estate-donation-tax-deduction | todo |
+| 20 | P1 | what-a-property-donation-letter-must-say | property donation letter / land donation letter | real-estate-donation-tax-deduction | done |
 | 21 | P1 | what-is-in-a-real-estate-donation-agreement | real estate donation agreement | donate-real-estate | todo |
 | 22 | P1 | donate-a-condo-to-charity | donate condo | donate-house-to-charity | todo |
 | 23 | P1 | can-you-donate-property-held-in-a-trust | can you donate property to / from a trust | donate-inherited-house | todo |

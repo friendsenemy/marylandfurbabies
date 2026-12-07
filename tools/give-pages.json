@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 924
+  "words": 965
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -226,6 +226,18 @@
   "tag": "Other ways to give",
   "faqs": 4,
   "words": 1663
+ },
+ {
+  "slug": "blog/what-a-property-donation-letter-must-say",
+  "url": "https://marylandfurbabies.org/blog/what-a-property-donation-letter-must-say/",
+  "title": "Property Donation Letter: What the IRS Requires It to Say",
+  "desc": "The charity's letter for donated land or a house needs four things and one deadline. A missing sentence has cost donors millions. See a sample and a checklist.",
+  "updated": "2026-12-07",
+  "published": "2026-12-07",
+  "h1": "What does a property donation letter have to say?",
+  "tag": "Paperwork",
+  "faqs": 4,
+  "words": 1751
  },
  {
   "slug": "blog/what-happens-after-you-donate-a-house",
@@ -1245,6 +1257,6 @@
   "h1": "The tax deduction for donating real estate, explained for 2026.",
   "tag": "",
   "faqs": 5,
-  "words": 1052
+  "words": 1072
  }
 ]

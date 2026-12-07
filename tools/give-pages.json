@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 829
+  "words": 876
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -58,6 +58,18 @@
   "tag": "Land",
   "faqs": 4,
   "words": 1494
+ },
+ {
+  "slug": "blog/donate-a-house-full-of-stuff",
+  "url": "https://marylandfurbabies.org/blog/donate-a-house-full-of-stuff/",
+  "title": "How to Donate a House Full of Stuff (Contents and All)",
+  "desc": "A house does not have to be emptied before it is given to charity. See what to take out first, how the IRS treats the furniture, and what a cleanout changes.",
+  "updated": "2026-12-07",
+  "published": "2026-12-07",
+  "h1": "How do you donate a house that is still full of stuff?",
+  "tag": "Houses",
+  "faqs": 4,
+  "words": 1629
  },
  {
   "slug": "blog/donate-house-to-fire-department-tax-deduction",
@@ -220,12 +232,12 @@
   "url": "https://marylandfurbabies.org/donate-house-to-charity/",
   "title": "Donate a House to Charity: How It Works in 2026",
   "desc": "How to donate a house to charity: who accepts houses, what Habitat, churches and fire departments actually do with them, the steps, and the tax deduction.",
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "published": "",
   "h1": "How to donate a house to charity.",
   "tag": "",
   "faqs": 5,
-  "words": 900
+  "words": 927
  },
  {
   "slug": "donate-inherited-house",

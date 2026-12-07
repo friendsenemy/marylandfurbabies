@@ -4,7 +4,7 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/donate-house-to-charity/
-- Last reviewed: 2026-12-04
+- Last reviewed: 2026-12-07
 
 ## The short answer
 
@@ -20,7 +20,7 @@ To donate a house to charity, you choose a 501(c)(3) organization that accepts r
 - A rental you are ready to stop managing.
 - A paid-off house you are leaving to downsize, when you do not need the sale proceeds. If you are weighing family against a cause, see [giving a house to your child or to charity](https://marylandfurbabies.org/blog/give-house-to-your-child-or-to-charity/).
 
-The house does not have to be updated or empty. It does have to be worth clearly more than anything owed against it.
+The house does not have to be updated or empty. Our post on [how to donate a house that is still full of belongings](https://marylandfurbabies.org/blog/donate-a-house-full-of-stuff/) covers what to take out first and how the contents are treated. It does have to be worth clearly more than anything owed against it.
 
 ## The steps
 

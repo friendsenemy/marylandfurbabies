@@ -8,13 +8,17 @@
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 18 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 19 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
 
 ### [Donating depreciated property to charity: what can you deduct when it has lost value?](https://marylandfurbabies.org/blog/donating-depreciated-property-to-charity/)
 
 Tax deductions · 2026-12-07. When real estate is worth less than you paid, the deduction stops at today's value and the loss vanishes. See when selling first beats donating it directly.
+
+### [Can you donate a house to veterans, and is it tax deductible?](https://marylandfurbabies.org/blog/donate-house-to-veterans-charity/)
+
+What charities accept · 2026-12-07. A house can be given to a veterans organization, but not every veterans group can offer a tax deduction, and most sell the house. Here is what to verify first.
 
 ### [How do you donate a house that is still full of stuff?](https://marylandfurbabies.org/blog/donate-a-house-full-of-stuff/)
 

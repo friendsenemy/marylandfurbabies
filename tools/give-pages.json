@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 876
+  "words": 924
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -82,6 +82,18 @@
   "tag": "Tax deductions",
   "faqs": 4,
   "words": 915
+ },
+ {
+  "slug": "blog/donate-house-to-veterans-charity",
+  "url": "https://marylandfurbabies.org/blog/donate-house-to-veterans-charity/",
+  "title": "Donating a House to a Veterans Charity: What to Check",
+  "desc": "A house can be given to a veterans organization, but not every veterans group can offer a tax deduction, and most sell the house. Here is what to verify first.",
+  "updated": "2026-12-07",
+  "published": "2026-12-07",
+  "h1": "Can you donate a house to veterans, and is it tax deductible?",
+  "tag": "What charities accept",
+  "faqs": 4,
+  "words": 1647
  },
  {
   "slug": "blog/donate-house-with-a-mortgage",
@@ -237,7 +249,7 @@
   "h1": "How to donate a house to charity.",
   "tag": "",
   "faqs": 5,
-  "words": 927
+  "words": 950
  },
  {
   "slug": "donate-inherited-house",

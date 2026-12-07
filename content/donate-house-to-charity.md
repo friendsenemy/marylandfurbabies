@@ -40,7 +40,7 @@ The house does not have to be updated or empty. Our post on [how to donate a hou
 
 **Your church.** A church can accept a house, and some do. Many decline because nobody on staff can manage insurance, upkeep and a sale. Ask before you assume.
 
-**Veterans' charities and large national nonprofits.** Most do not handle real estate themselves. They refer you to an outside processor that takes title, sells the house and passes along the net proceeds. Those programs generally want clear title and positive equity.
+**Veterans' charities and large national nonprofits.** Most do not handle real estate themselves. They refer you to an outside processor that takes title, sells the house and passes along the net proceeds. Those programs generally want clear title and positive equity. Not every veterans group can offer a deduction, so see [what to check before donating a house to a veterans charity](/blog/donate-house-to-veterans-charity/).
 
 **The fire department.** Letting a fire department burn a house for training is not the same as donating real estate, because you keep the land. Courts have denied deductions for it: in a 2012 case the court found that the demolition the owners received was worth more than the house they gave. If your goal is a deduction, do not count on this route.
 

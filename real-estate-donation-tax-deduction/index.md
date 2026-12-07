@@ -42,7 +42,7 @@ This is a rough illustration, not tax advice. It assumes the property was held m
 2. **Form 8283.** Filed with your return for non-cash gifts over $500. For real estate over $5,000 you complete Section B, the appraiser signs it, and the charity signs to acknowledge receipt.
 3. **Over $500,000.** A copy of the appraisal itself is attached to the return.
 4. **Written acknowledgment.** The charity gives you a letter describing the property and stating whether you received anything in return.
-5. **Form 8282.** If the charity sells the property within three years, it reports the sale price to the IRS and sends you a copy. A sale well below the appraised value can prompt questions, which is one reason an honest appraisal matters.
+5. **Form 8282.** If the charity sells the property within three years, it reports the sale price to the IRS and sends you a copy. A sale well below the appraised value can prompt questions, which is one reason an honest appraisal matters. One form most donors never need is a gift tax return, and our post on [whether gifts to charity are subject to gift tax](https://marylandfurbabies.org/blog/are-gifts-to-charity-subject-to-gift-tax/) explains the exceptions.
 
 ## Three mistakes that cost donors the deduction
 

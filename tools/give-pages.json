@@ -9,7 +9,19 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 784
+  "words": 829
+ },
+ {
+  "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
+  "url": "https://marylandfurbabies.org/blog/are-gifts-to-charity-subject-to-gift-tax/",
+  "title": "Are Gifts to Charity Subject to Gift Tax? Usually No",
+  "desc": "A house or land given outright to a qualified charity is not hit by federal gift tax, and often needs no gift tax return. See the cases where Form 709 is due.",
+  "updated": "2026-12-07",
+  "published": "2026-12-07",
+  "h1": "Are gifts to charities subject to gift tax?",
+  "tag": "Tax deductions",
+  "faqs": 4,
+  "words": 1542
  },
  {
   "slug": "blog/can-an-llc-or-s-corp-donate-real-estate",
@@ -1209,6 +1221,6 @@
   "h1": "The tax deduction for donating real estate, explained for 2026.",
   "tag": "",
   "faqs": 5,
-  "words": 1024
+  "words": 1052
  }
 ]

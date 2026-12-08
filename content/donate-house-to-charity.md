@@ -7,7 +7,7 @@ intro: Giving away a house is simpler than selling one, but only if you pick a c
 crumb: Donate a house
 parent: Donate real estate|/donate-real-estate/
 source_page: house
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ## The short answer
@@ -19,7 +19,7 @@ To donate a house to charity, you choose a 501(c)(3) organization that accepts r
 ## Houses that make good gifts
 
 - A parent's home after they have passed away or moved into care.
-- A second home or vacation house you no longer use.
+- A second home or vacation house you no longer use. A unit in a condominium counts too, and [donating a condo](/blog/donate-a-condo-to-charity/) adds the association's dues and assessments to the review.
 - A rental you are ready to stop managing.
 - A paid-off house you are leaving to downsize, when you do not need the sale proceeds. If you are weighing family against a cause, see [giving a house to your child or to charity](/blog/give-house-to-your-child-or-to-charity/).
 

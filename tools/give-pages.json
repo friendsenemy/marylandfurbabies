@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 1010
+  "words": 1048
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -58,6 +58,18 @@
   "tag": "Land",
   "faqs": 4,
   "words": 1494
+ },
+ {
+  "slug": "blog/donate-a-condo-to-charity",
+  "url": "https://marylandfurbabies.org/blog/donate-a-condo-to-charity/",
+  "title": "Can You Donate a Condo to Charity? Yes, With Extra Steps",
+  "desc": "A condo can be donated to charity like a house, but the association's dues, special assessments and transfer rules decide whether the gift works. Here is how.",
+  "updated": "2026-12-08",
+  "published": "2026-12-08",
+  "h1": "Can you donate a condo to charity?",
+  "tag": "Houses",
+  "faqs": 4,
+  "words": 1822
  },
  {
   "slug": "blog/donate-a-house-full-of-stuff",
@@ -268,12 +280,12 @@
   "url": "https://marylandfurbabies.org/donate-house-to-charity/",
   "title": "Donate a House to Charity: How It Works in 2026",
   "desc": "How to donate a house to charity: who accepts houses, what Habitat, churches and fire departments actually do with them, the steps, and the tax deduction.",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "published": "",
   "h1": "How to donate a house to charity.",
   "tag": "",
   "faqs": 5,
-  "words": 950
+  "words": 971
  },
  {
   "slug": "donate-inherited-house",

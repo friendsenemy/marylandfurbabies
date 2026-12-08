@@ -27,7 +27,7 @@ The daily blog engine publishes the next 5 `todo` rows every weekday (P1 first, 
 | 19 | P1 | donate-house-to-veterans-charity | donate house to veterans | donate-house-to-charity | done |
 | 20 | P1 | what-a-property-donation-letter-must-say | property donation letter / land donation letter | real-estate-donation-tax-deduction | done |
 | 21 | P1 | what-is-in-a-real-estate-donation-agreement | real estate donation agreement | donate-real-estate | done |
-| 22 | P1 | donate-a-condo-to-charity | donate condo | donate-house-to-charity | todo |
+| 22 | P1 | donate-a-condo-to-charity | donate condo | donate-house-to-charity | done |
 | 23 | P1 | can-you-donate-property-held-in-a-trust | can you donate property to / from a trust | donate-inherited-house | todo |
 | 24 | P2 | how-to-fill-out-form-8283-for-real-estate | form 8283 real estate | real-estate-donation-tax-deduction | todo |
 | 25 | P2 | how-to-find-a-qualified-appraiser-for-donated-property | qualified appraisal donated real estate | real-estate-donation-tax-deduction | todo |

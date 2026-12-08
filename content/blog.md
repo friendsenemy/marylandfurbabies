@@ -11,13 +11,17 @@ updated: 2026-12-08
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 21 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 22 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
 
 ### [What is in a real estate donation agreement, and do you need one?](/blog/what-is-in-a-real-estate-donation-agreement/)
 
 Paperwork · 2026-12-08. A real estate donation agreement sets the review period, the costs and the closing terms before the deed. See each clause, and three that can cost a deduction.
+
+### [Can you donate a condo to charity?](/blog/donate-a-condo-to-charity/)
+
+Houses · 2026-12-08. A condo can be donated to charity like a house, but the association's dues, special assessments and transfer rules decide whether the gift works. Here is how.
 
 ### [What does a property donation letter have to say?](/blog/what-a-property-donation-letter-must-say/)
 

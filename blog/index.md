@@ -8,13 +8,17 @@
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 23 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 24 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
 
 ### [What is in a real estate donation agreement, and do you need one?](https://marylandfurbabies.org/blog/what-is-in-a-real-estate-donation-agreement/)
 
 Paperwork · 2026-12-08. A real estate donation agreement sets the review period, the costs and the closing terms before the deed. See each clause, and three that can cost a deduction.
+
+### [How do you fill out Form 8283 for donated real estate?](https://marylandfurbabies.org/blog/how-to-fill-out-form-8283-for-real-estate/)
+
+Paperwork · 2026-12-08. A line-by-line guide to IRS Form 8283 for a gift of real estate: which section to use, what goes in each column, who signs, and entries that get it rejected.
 
 ### [Can you donate a condo to charity?](https://marylandfurbabies.org/blog/donate-a-condo-to-charity/)
 

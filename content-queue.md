@@ -29,7 +29,7 @@ The daily blog engine publishes the next 5 `todo` rows every weekday (P1 first, 
 | 21 | P1 | what-is-in-a-real-estate-donation-agreement | real estate donation agreement | donate-real-estate | done |
 | 22 | P1 | donate-a-condo-to-charity | donate condo | donate-house-to-charity | done |
 | 23 | P1 | can-you-donate-property-held-in-a-trust | can you donate property to / from a trust | donate-inherited-house | done |
-| 24 | P2 | how-to-fill-out-form-8283-for-real-estate | form 8283 real estate | real-estate-donation-tax-deduction | todo |
+| 24 | P2 | how-to-fill-out-form-8283-for-real-estate | form 8283 real estate | real-estate-donation-tax-deduction | done |
 | 25 | P2 | how-to-find-a-qualified-appraiser-for-donated-property | qualified appraisal donated real estate | real-estate-donation-tax-deduction | todo |
 | 26 | P2 | fair-market-value-of-donated-real-estate | fair market value donated property | real-estate-donation-tax-deduction | todo |
 | 27 | P2 | the-30-percent-limit-and-five-year-carryforward | charitable deduction 30 percent limit carryforward | real-estate-donation-tax-deduction | todo |

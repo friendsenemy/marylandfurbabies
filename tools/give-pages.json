@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 1093
+  "words": 1138
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -238,6 +238,18 @@
   "tag": "Houses",
   "faqs": 4,
   "words": 1611
+ },
+ {
+  "slug": "blog/how-to-fill-out-form-8283-for-real-estate",
+  "url": "https://marylandfurbabies.org/blog/how-to-fill-out-form-8283-for-real-estate/",
+  "title": "How to Fill Out Form 8283 for Donated Real Estate",
+  "desc": "A line-by-line guide to IRS Form 8283 for a gift of real estate: which section to use, what goes in each column, who signs, and entries that get it rejected.",
+  "updated": "2026-12-08",
+  "published": "2026-12-08",
+  "h1": "How do you fill out Form 8283 for donated real estate?",
+  "tag": "Paperwork",
+  "faqs": 4,
+  "words": 1842
  },
  {
   "slug": "blog/real-estate-and-charitable-remainder-trusts",
@@ -1288,11 +1300,11 @@
   "url": "https://marylandfurbabies.org/real-estate-donation-tax-deduction/",
   "title": "Real Estate Donation Tax Deduction: 2026 Rules",
   "desc": "How the tax deduction for donating a house or land works in 2026: fair market value, the 30% limit, the new 0.5% floor and appraisals. Free estimator.",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "published": "",
   "h1": "The tax deduction for donating real estate, explained for 2026.",
   "tag": "",
   "faqs": 5,
-  "words": 1072
+  "words": 1091
  }
 ]

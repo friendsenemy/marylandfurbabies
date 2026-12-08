@@ -4,7 +4,7 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/real-estate-donation-tax-deduction/
-- Last reviewed: 2026-12-07
+- Last reviewed: 2026-12-08
 
 ## The short answer
 
@@ -39,7 +39,7 @@ This is a rough illustration, not tax advice. It assumes the property was held m
 ## The paperwork
 
 1. **Qualified appraisal.** Required when you claim more than $5,000 for real estate. The appraiser must be independent, the appraisal can be dated no earlier than 60 days before the gift, and you must receive it before your return is due. Our post on [the appraisal rules for donated property over $5,000](https://marylandfurbabies.org/blog/donated-property-over-5000-appraisal-rules/) walks through the dates and the penalties.
-2. **Form 8283.** Filed with your return for non-cash gifts over $500. For real estate over $5,000 you complete Section B, the appraiser signs it, and the charity signs to acknowledge receipt.
+2. **Form 8283.** Filed with your return for non-cash gifts over $500. For real estate over $5,000 you complete Section B, the appraiser signs it, and the charity signs to acknowledge receipt. Each column and signature is covered in [how to fill out Form 8283 for donated real estate](https://marylandfurbabies.org/blog/how-to-fill-out-form-8283-for-real-estate/).
 3. **Over $500,000.** A copy of the appraisal itself is attached to the return.
 4. **Written acknowledgment.** The charity gives you a letter describing the property and stating whether you received anything in return. The required wording and the deadline are in our post on [what a property donation letter must say](https://marylandfurbabies.org/blog/what-a-property-donation-letter-must-say/).
 5. **Form 8282.** If the charity sells the property within three years, it reports the sale price to the IRS and sends you a copy. A sale well below the appraised value can prompt questions, which is one reason an honest appraisal matters. One form most donors never need is a gift tax return, and our post on [whether gifts to charity are subject to gift tax](https://marylandfurbabies.org/blog/are-gifts-to-charity-subject-to-gift-tax/) explains the exceptions.

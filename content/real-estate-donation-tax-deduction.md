@@ -7,7 +7,7 @@ intro: A gift of real estate can produce one of the largest deductions an indivi
 crumb: Tax deduction
 parent: Donate real estate|/donate-real-estate/
 source_page: tax
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ## The short answer
@@ -43,7 +43,7 @@ This is a rough illustration, not tax advice. It assumes the property was held m
 ## The paperwork
 
 1. **Qualified appraisal.** Required when you claim more than $5,000 for real estate. The appraiser must be independent, the appraisal can be dated no earlier than 60 days before the gift, and you must receive it before your return is due. Our post on [the appraisal rules for donated property over $5,000](/blog/donated-property-over-5000-appraisal-rules/) walks through the dates and the penalties.
-2. **Form 8283.** Filed with your return for non-cash gifts over $500. For real estate over $5,000 you complete Section B, the appraiser signs it, and the charity signs to acknowledge receipt.
+2. **Form 8283.** Filed with your return for non-cash gifts over $500. For real estate over $5,000 you complete Section B, the appraiser signs it, and the charity signs to acknowledge receipt. Each column and signature is covered in [how to fill out Form 8283 for donated real estate](/blog/how-to-fill-out-form-8283-for-real-estate/).
 3. **Over $500,000.** A copy of the appraisal itself is attached to the return.
 4. **Written acknowledgment.** The charity gives you a letter describing the property and stating whether you received anything in return. The required wording and the deadline are in our post on [what a property donation letter must say](/blog/what-a-property-donation-letter-must-say/).
 5. **Form 8282.** If the charity sells the property within three years, it reports the sale price to the IRS and sends you a copy. A sale well below the appraised value can prompt questions, which is one reason an honest appraisal matters. One form most donors never need is a gift tax return, and our post on [whether gifts to charity are subject to gift tax](/blog/are-gifts-to-charity-subject-to-gift-tax/) explains the exceptions.

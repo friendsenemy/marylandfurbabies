@@ -4,13 +4,17 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/blog/
-- Last reviewed: 2026-12-07
+- Last reviewed: 2026-12-08
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 20 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 21 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
+
+### [What is in a real estate donation agreement, and do you need one?](https://marylandfurbabies.org/blog/what-is-in-a-real-estate-donation-agreement/)
+
+Paperwork · 2026-12-08. A real estate donation agreement sets the review period, the costs and the closing terms before the deed. See each clause, and three that can cost a deduction.
 
 ### [What does a property donation letter have to say?](https://marylandfurbabies.org/blog/what-a-property-donation-letter-must-say/)
 

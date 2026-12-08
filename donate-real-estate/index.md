@@ -4,7 +4,7 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/donate-real-estate/
-- Last reviewed: 2026-12-04
+- Last reviewed: 2026-12-08
 
 ## The short answer
 
@@ -59,7 +59,7 @@ We tell you quickly and plainly either way, so you can try another route.
 
 1. **Tell us about it.** Use the form on this page. An address or parcel number helps, but you can start without one.
 2. **We research the property.** We check ownership, liens, taxes owed and what the property is likely to sell for. This costs you nothing.
-3. **You get a straight answer.** We tell you whether we can accept the gift, what has to be cleared up first, and every cost involved, in writing, before you sign anything.
+3. **You get a straight answer.** We tell you whether we can accept the gift, what has to be cleared up first, and every cost involved, in writing, before you sign anything. When those terms go into a contract, our guide to [what a real estate donation agreement contains](https://marylandfurbabies.org/blog/what-is-in-a-real-estate-donation-agreement/) explains each clause.
 4. **You get your appraisal, if you want the deduction.** For real estate worth more than $5,000, the IRS requires a qualified appraisal that you arrange and pay for. The charity is not allowed to do this for you.
 5. **The deed is signed and recorded.** The transfer is handled through a title company or attorney in the state where the property sits. Once the deed records, the property and its carrying costs are no longer yours.
 6. **We send your paperwork.** You receive a written acknowledgment of the gift, and we sign the donee section of IRS Form 8283.

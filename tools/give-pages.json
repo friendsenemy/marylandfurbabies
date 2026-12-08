@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 1138
+  "words": 1181
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -250,6 +250,18 @@
   "tag": "Paperwork",
   "faqs": 4,
   "words": 1842
+ },
+ {
+  "slug": "blog/how-to-find-a-qualified-appraiser-for-donated-property",
+  "url": "https://marylandfurbabies.org/blog/how-to-find-a-qualified-appraiser-for-donated-property/",
+  "title": "How to Find a Qualified Appraiser for Donated Real Estate",
+  "desc": "Where to look for a qualified appraiser for donated real estate, what the IRS means by qualified, the questions to ask first, and who you cannot hire.",
+  "updated": "2026-12-08",
+  "published": "2026-12-08",
+  "h1": "How do you find a qualified appraiser for donated real estate?",
+  "tag": "Tax deductions",
+  "faqs": 4,
+  "words": 1946
  },
  {
   "slug": "blog/real-estate-and-charitable-remainder-trusts",
@@ -1305,6 +1317,6 @@
   "h1": "The tax deduction for donating real estate, explained for 2026.",
   "tag": "",
   "faqs": 5,
-  "words": 1091
+  "words": 1112
  }
 ]

@@ -11,13 +11,17 @@ updated: 2026-12-08
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 24 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 25 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
 
 ### [What is in a real estate donation agreement, and do you need one?](/blog/what-is-in-a-real-estate-donation-agreement/)
 
 Paperwork · 2026-12-08. A real estate donation agreement sets the review period, the costs and the closing terms before the deed. See each clause, and three that can cost a deduction.
+
+### [How do you find a qualified appraiser for donated real estate?](/blog/how-to-find-a-qualified-appraiser-for-donated-property/)
+
+Tax deductions · 2026-12-08. Where to look for a qualified appraiser for donated real estate, what the IRS means by qualified, the questions to ask first, and who you cannot hire.
 
 ### [How do you fill out Form 8283 for donated real estate?](/blog/how-to-fill-out-form-8283-for-real-estate/)
 

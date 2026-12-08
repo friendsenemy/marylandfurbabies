@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 1048
+  "words": 1093
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -58,6 +58,18 @@
   "tag": "Land",
   "faqs": 4,
   "words": 1494
+ },
+ {
+  "slug": "blog/can-you-donate-property-held-in-a-trust",
+  "url": "https://marylandfurbabies.org/blog/can-you-donate-property-held-in-a-trust/",
+  "title": "Can You Donate Property Held in a Trust? Who Signs",
+  "desc": "Property titled in a trust can go to charity, but the kind of trust decides who signs the deed and who, if anyone, gets the deduction. See the three cases.",
+  "updated": "2026-12-08",
+  "published": "2026-12-08",
+  "h1": "Can you donate property that is held in a trust?",
+  "tag": "Inherited property",
+  "faqs": 4,
+  "words": 1957
  },
  {
   "slug": "blog/donate-a-condo-to-charity",
@@ -292,12 +304,12 @@
   "url": "https://marylandfurbabies.org/donate-inherited-house/",
   "title": "Donate an Inherited House to Charity | How It Works",
   "desc": "Inherited a house you do not want to keep or sell? How heirs and executors can donate it to a 501(c)(3) animal rescue, and what probate must do first.",
-  "updated": "2026-12-03",
+  "updated": "2026-12-08",
   "published": "",
   "h1": "Donate an inherited house instead of carrying it.",
   "tag": "",
   "faqs": 5,
-  "words": 823
+  "words": 847
  },
  {
   "slug": "donate-land-to-charity",

@@ -8,7 +8,7 @@
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 22 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 23 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
 
@@ -19,6 +19,10 @@ Paperwork · 2026-12-08. A real estate donation agreement sets the review period
 ### [Can you donate a condo to charity?](https://marylandfurbabies.org/blog/donate-a-condo-to-charity/)
 
 Houses · 2026-12-08. A condo can be donated to charity like a house, but the association's dues, special assessments and transfer rules decide whether the gift works. Here is how.
+
+### [Can you donate property that is held in a trust?](https://marylandfurbabies.org/blog/can-you-donate-property-held-in-a-trust/)
+
+Inherited property · 2026-12-08. Property titled in a trust can go to charity, but the kind of trust decides who signs the deed and who, if anyone, gets the deduction. See the three cases.
 
 ### [What does a property donation letter have to say?](https://marylandfurbabies.org/blog/what-a-property-donation-letter-must-say/)
 

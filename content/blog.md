@@ -11,13 +11,17 @@ updated: 2026-12-09
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 27 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 28 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
 
 ### [How do the 30 percent limit and the five-year carryforward work for a gift of real estate?](/blog/the-30-percent-limit-and-five-year-carryforward/)
 
 Tax deductions · 2026-12-09. The charitable deduction for donated property is capped at 30 percent of income a year, with a five-year carryforward. See the math and how a carryover is lost.
+
+### [Can you deduct a real estate donation if you take the standard deduction?](/blog/real-estate-donation-if-you-take-the-standard-deduction/)
+
+Tax deductions · 2026-12-09. Most people take the standard deduction, and a property gift earns no extra write-off unless it pushes you past it. See 2026 figures and a worked example.
 
 ### [What is the fair market value of donated real estate, and how is it worked out?](/blog/fair-market-value-of-donated-real-estate/)
 

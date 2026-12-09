@@ -48,7 +48,7 @@ This is a rough illustration, not tax advice. It assumes the property was held m
 
 - **Selling first.** If you sell the property and donate the cash, you pay capital gains tax first. Our comparison of [donating appreciated property versus selling it first](https://marylandfurbabies.org/blog/donating-appreciated-property-vs-selling-it/) puts numbers on the difference. Worse, if a sale is already under contract when you give the property, the IRS can treat you as the seller.
 - **A late or unqualified appraisal.** Courts regularly deny six- and seven-figure deductions because the appraisal was dated wrong, missing required statements or done by someone without the right credentials.
-- **Taking the standard deduction.** A non-cash gift gives no federal benefit unless you itemize in the year of the gift or a carryforward year.
+- **Taking the standard deduction.** A non-cash gift gives no federal benefit unless you itemize in the year of the gift or a carryforward year. Our post on [donating property when you take the standard deduction](https://marylandfurbabies.org/blog/real-estate-donation-if-you-take-the-standard-deduction/) shows when a gift is large enough to change that.
 
 IRS sources: [Publication 526](https://www.irs.gov/publications/p526), [Publication 561](https://www.irs.gov/publications/p561), [Form 8283 and instructions](https://www.irs.gov/forms-pubs/about-form-8283).
 

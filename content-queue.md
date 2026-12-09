@@ -33,7 +33,7 @@ The daily blog engine publishes the next 5 `todo` rows every weekday (P1 first, 
 | 25 | P2 | how-to-find-a-qualified-appraiser-for-donated-property | qualified appraisal donated real estate | real-estate-donation-tax-deduction | done |
 | 26 | P2 | fair-market-value-of-donated-real-estate | fair market value donated property | real-estate-donation-tax-deduction | done |
 | 27 | P2 | the-30-percent-limit-and-five-year-carryforward | charitable deduction 30 percent limit carryforward | real-estate-donation-tax-deduction | done |
-| 28 | P2 | real-estate-donation-if-you-take-the-standard-deduction | donate property standard deduction | real-estate-donation-tax-deduction | todo |
+| 28 | P2 | real-estate-donation-if-you-take-the-standard-deduction | donate property standard deduction | real-estate-donation-tax-deduction | done |
 | 29 | P2 | capital-gains-tax-you-avoid-by-donating-property | donate property avoid capital gains | real-estate-donation-tax-deduction | todo |
 | 30 | P2 | donate-a-vacation-home-to-charity | donating vacation home to charity | donate-house-to-charity | todo |
 | 31 | P2 | donate-farmland-to-charity | donate farmland to charity | donate-land-to-charity | todo |

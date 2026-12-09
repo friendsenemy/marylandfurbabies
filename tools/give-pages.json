@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 1281
+  "words": 1326
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -286,6 +286,18 @@
   "tag": "Other ways to give",
   "faqs": 4,
   "words": 1663
+ },
+ {
+  "slug": "blog/real-estate-donation-if-you-take-the-standard-deduction",
+  "url": "https://marylandfurbabies.org/blog/real-estate-donation-if-you-take-the-standard-deduction/",
+  "title": "Donating Property If You Take the Standard Deduction",
+  "desc": "Most people take the standard deduction, and a property gift earns no extra write-off unless it pushes you past it. See 2026 figures and a worked example.",
+  "updated": "2026-12-09",
+  "published": "2026-12-09",
+  "h1": "Can you deduct a real estate donation if you take the standard deduction?",
+  "tag": "Tax deductions",
+  "faqs": 4,
+  "words": 1498
  },
  {
   "slug": "blog/the-30-percent-limit-and-five-year-carryforward",
@@ -1341,6 +1353,6 @@
   "h1": "The tax deduction for donating real estate, explained for 2026.",
   "tag": "",
   "faqs": 5,
-  "words": 1165
+  "words": 1187
  }
 ]

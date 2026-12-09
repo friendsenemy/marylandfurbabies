@@ -31,7 +31,7 @@ This is a rough illustration, not tax advice. It assumes the property was held m
 ## The annual limits
 
 - **30 percent of adjusted gross income** for appreciated property given to a public charity. A gift to a private foundation is treated less generously, as shown in [private foundation versus public charity for donated real estate](https://marylandfurbabies.org/blog/donate-property-private-foundation-vs-public-charity/).
-- **Five-year carryforward** for anything over the limit.
+- **Five-year carryforward** for anything over the limit. Our post on [how the 30 percent limit and the five-year carryforward work](https://marylandfurbabies.org/blog/the-30-percent-limit-and-five-year-carryforward/) follows one gift across six returns and shows how a carryover can be lost.
 - **A 50 percent option.** You may elect to deduct your cost basis in place of fair market value, which raises the limit to 50 percent of adjusted gross income. That helps only when basis is close to value. The same limits apply when the property goes into a giving account, as explained in [donating real estate to a donor-advised fund](https://marylandfurbabies.org/blog/donate-real-estate-to-a-donor-advised-fund/).
 - **The 0.5 percent floor, new for 2026.** The first slice of your charitable giving each year, equal to 0.5 percent of adjusted gross income, is not deductible.
 - **The top-bracket cap, new for 2026.** For taxpayers in the 37 percent bracket, the tax benefit of itemized deductions is limited to 35 cents on the dollar.

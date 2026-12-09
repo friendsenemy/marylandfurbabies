@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 1373
+  "words": 1418
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -106,6 +106,18 @@
   "tag": "Houses",
   "faqs": 4,
   "words": 1617
+ },
+ {
+  "slug": "blog/donate-farmland-to-charity",
+  "url": "https://marylandfurbabies.org/blog/donate-farmland-to-charity/",
+  "title": "Donate Farmland to Charity: What Owners Need to Know",
+  "desc": "Farmland can be given to charity by deed, but leases, crops, USDA contracts and farm-use tax breaks come along. See what to check and a worked example.",
+  "updated": "2026-12-09",
+  "published": "2026-12-09",
+  "h1": "Can you donate farmland to charity, and what is different about giving a farm?",
+  "tag": "Land",
+  "faqs": 4,
+  "words": 1709
  },
  {
   "slug": "blog/donate-house-to-fire-department-tax-deduction",
@@ -388,12 +400,12 @@
   "url": "https://marylandfurbabies.org/donate-land-to-charity/",
   "title": "Donate Land to Charity: Who Accepts It and Who Won't",
   "desc": "Nature Conservancy, Habitat, land trusts and governments all turn down most donated land. See what each one takes, and where land they decline can still go.",
-  "updated": "2026-12-03",
+  "updated": "2026-12-09",
   "published": "",
   "h1": "Who accepts donated land, and what to do when they say no.",
   "tag": "",
   "faqs": 5,
-  "words": 1030
+  "words": 1053
  },
  {
   "slug": "donate-land",

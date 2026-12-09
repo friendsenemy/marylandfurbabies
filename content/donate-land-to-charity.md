@@ -7,7 +7,7 @@ intro: Most people who want to give land away start with a well-known name and a
 crumb: Who accepts donated land
 parent: Donate land|/donate-land/
 source_page: land-who
-updated: 2026-12-03
+updated: 2026-12-09
 ---
 
 ## The short answer
@@ -30,7 +30,7 @@ Land can be donated to any 501(c)(3) charity or government body willing to accep
 
 ## Conservation groups
 
-If your land is wild, wet, wooded or farmed, start with a land trust. The Land Trust Alliance keeps a national directory, and a local trust will know quickly whether your parcel fits. Be ready for two things. First, many trusts ask the donor for a cash gift along with the land, to fund the cost of looking after it forever. Second, there is a difference between giving the land itself and giving a conservation easement, where you keep the land but give up the right to develop it. Easements have their own tax rules and need specialized advice.
+If your land is wild, wet, wooded or farmed, start with a land trust. For working fields, our post on [donating farmland to charity](/blog/donate-farmland-to-charity/) covers the leases, crops and federal contracts that come with a farm. The Land Trust Alliance keeps a national directory, and a local trust will know quickly whether your parcel fits. Be ready for two things. First, many trusts ask the donor for a cash gift along with the land, to fund the cost of looking after it forever. Second, there is a difference between giving the land itself and giving a conservation easement, where you keep the land but give up the right to develop it. Easements have their own tax rules and need specialized advice.
 
 Large organizations such as The Nature Conservancy concentrate on priority landscapes. A lot in a subdivision or a few acres of ordinary woods will usually not qualify as conservation land.
 

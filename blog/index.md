@@ -8,7 +8,7 @@
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 29 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 30 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
 
@@ -23,6 +23,10 @@ Tax deductions · 2026-12-09. Most people take the standard deduction, and a pro
 ### [What is the fair market value of donated real estate, and how is it worked out?](https://marylandfurbabies.org/blog/fair-market-value-of-donated-real-estate/)
 
 Tax deductions · 2026-12-09. Fair market value is the figure a real estate donation deduction starts from. See how appraisers reach it, what it is not, and what can pull the number down.
+
+### [Can you donate farmland to charity, and what is different about giving a farm?](https://marylandfurbabies.org/blog/donate-farmland-to-charity/)
+
+Land · 2026-12-09. Farmland can be given to charity by deed, but leases, crops, USDA contracts and farm-use tax breaks come along. See what to check and a worked example.
 
 ### [Can you donate a vacation home to charity, and how does it work?](https://marylandfurbabies.org/blog/donate-a-vacation-home-to-charity/)
 

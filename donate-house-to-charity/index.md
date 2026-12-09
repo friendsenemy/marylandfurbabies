@@ -4,7 +4,7 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/donate-house-to-charity/
-- Last reviewed: 2026-12-08
+- Last reviewed: 2026-12-09
 
 ## The short answer
 
@@ -16,7 +16,7 @@ To donate a house to charity, you choose a 501(c)(3) organization that accepts r
 ## Houses that make good gifts
 
 - A parent's home after they have passed away or moved into care.
-- A second home or vacation house you no longer use. A unit in a condominium counts too, and [donating a condo](https://marylandfurbabies.org/blog/donate-a-condo-to-charity/) adds the association's dues and assessments to the review.
+- A second home or vacation house you no longer use. Our post on [donating a vacation home to charity](https://marylandfurbabies.org/blog/donate-a-vacation-home-to-charity/) explains why a second home is taxed differently from the house you live in. A unit in a condominium counts too, and [donating a condo](https://marylandfurbabies.org/blog/donate-a-condo-to-charity/) adds the association's dues and assessments to the review.
 - A rental you are ready to stop managing.
 - A paid-off house you are leaving to downsize, when you do not need the sale proceeds. If you are weighing family against a cause, see [giving a house to your child or to charity](https://marylandfurbabies.org/blog/give-house-to-your-child-or-to-charity/).
 

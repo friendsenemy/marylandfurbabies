@@ -34,8 +34,8 @@ The daily blog engine publishes the next 5 `todo` rows every weekday (P1 first, 
 | 26 | P2 | fair-market-value-of-donated-real-estate | fair market value donated property | real-estate-donation-tax-deduction | done |
 | 27 | P2 | the-30-percent-limit-and-five-year-carryforward | charitable deduction 30 percent limit carryforward | real-estate-donation-tax-deduction | done |
 | 28 | P2 | real-estate-donation-if-you-take-the-standard-deduction | donate property standard deduction | real-estate-donation-tax-deduction | done |
-| 29 | P2 | capital-gains-tax-you-avoid-by-donating-property | donate property avoid capital gains | real-estate-donation-tax-deduction | todo |
-| 30 | P2 | donate-a-vacation-home-to-charity | donating vacation home to charity | donate-house-to-charity | todo |
+| 29 | P2 | capital-gains-tax-you-avoid-by-donating-property | donate property avoid capital gains | real-estate-donation-tax-deduction | skipped (covered by blog__donating-appreciated-property-vs-selling-it.md) |
+| 30 | P2 | donate-a-vacation-home-to-charity | donating vacation home to charity | donate-house-to-charity | done |
 | 31 | P2 | donate-farmland-to-charity | donate farmland to charity | donate-land-to-charity | todo |
 | 32 | P2 | donate-timberland-to-charity | donate timber land to charity | donate-land | todo |
 | 33 | P2 | donating-property-with-back-taxes | donate property with back taxes | donate-real-estate | todo |

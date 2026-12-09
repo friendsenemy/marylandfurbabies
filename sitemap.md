@@ -97,6 +97,7 @@ Maryland Fur Babies Inc is a 501(c)(3) animal rescue (EIN 83-4101673). Every pag
 
 ## Property giving blog
 
+- [Fair Market Value of Donated Real Estate: How It's Set](https://marylandfurbabies.org/blog/fair-market-value-of-donated-real-estate/index.md): Fair market value is the figure a real estate donation deduction starts from. See how appraisers reach it, what it is not, and what can pull the number down.
 - [What Is in a Real Estate Donation Agreement?](https://marylandfurbabies.org/blog/what-is-in-a-real-estate-donation-agreement/index.md): A real estate donation agreement sets the review period, the costs and the closing terms before the deed. See each clause, and three that can cost a deduction.
 - [How to Find a Qualified Appraiser for Donated Real Estate](https://marylandfurbabies.org/blog/how-to-find-a-qualified-appraiser-for-donated-property/index.md): Where to look for a qualified appraiser for donated real estate, what the IRS means by qualified, the questions to ask first, and who you cannot hire.
 - [How to Fill Out Form 8283 for Donated Real Estate](https://marylandfurbabies.org/blog/how-to-fill-out-form-8283-for-real-estate/index.md): A line-by-line guide to IRS Form 8283 for a gift of real estate: which section to use, what goes in each column, who signs, and entries that get it rejected.

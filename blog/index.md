@@ -4,13 +4,17 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/blog/
-- Last reviewed: 2026-12-08
+- Last reviewed: 2026-12-09
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 25 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 26 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
+
+### [What is the fair market value of donated real estate, and how is it worked out?](https://marylandfurbabies.org/blog/fair-market-value-of-donated-real-estate/)
+
+Tax deductions · 2026-12-09. Fair market value is the figure a real estate donation deduction starts from. See how appraisers reach it, what it is not, and what can pull the number down.
 
 ### [What is in a real estate donation agreement, and do you need one?](https://marylandfurbabies.org/blog/what-is-in-a-real-estate-donation-agreement/)
 

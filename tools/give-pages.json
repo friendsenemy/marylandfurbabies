@@ -4,12 +4,12 @@
   "url": "https://marylandfurbabies.org/blog/",
   "title": "Property Giving Blog | Maryland Fur Babies",
   "desc": "Plain answers about donating a house, land or other real estate to charity: deadlines, mortgages, appraisals, taxes and what charities really accept.",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "published": "",
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 1418
+  "words": 1466
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -202,6 +202,18 @@
   "tag": "Other ways to give",
   "faqs": 4,
   "words": 1476
+ },
+ {
+  "slug": "blog/donate-timberland-to-charity",
+  "url": "https://marylandfurbabies.org/blog/donate-timberland-to-charity/",
+  "title": "Donate Timberland to Charity: Land, Trees and Taxes",
+  "desc": "Wooded land can go to charity with the timber standing. See how the trees are valued, why keeping the timber rights can cost you the deduction, and an example.",
+  "updated": "2026-12-10",
+  "published": "2026-12-10",
+  "h1": "Can you donate timberland to charity, and what happens to the value of the trees?",
+  "tag": "Land",
+  "faqs": 4,
+  "words": 1807
  },
  {
   "slug": "blog/donated-property-over-5000-appraisal-rules",
@@ -412,12 +424,12 @@
   "url": "https://marylandfurbabies.org/donate-land/",
   "title": "Donate Land to Charity: Vacant Lots & Acreage",
   "desc": "Stop paying taxes on land you do not use. Donate a vacant lot, wooded acreage or farmland to Maryland Fur Babies, a 501(c)(3) animal rescue, in any state.",
-  "updated": "2026-12-02",
+  "updated": "2026-12-10",
   "published": "",
   "h1": "Donate land you no longer use. It can feed animals instead of a tax bill.",
   "tag": "",
   "faqs": 7,
-  "words": 1112
+  "words": 1129
  },
  {
   "slug": "donate-real-estate",

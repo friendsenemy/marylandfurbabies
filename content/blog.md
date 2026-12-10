@@ -6,14 +6,18 @@ eyebrow: Blog
 intro: Short, plain answers to the questions people ask before they give a house or land to charity. Written by a small animal rescue that accepts real estate in all 50 states.
 crumb: Blog
 source_page: blog
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 30 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 31 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
+
+### [Can you donate timberland to charity, and what happens to the value of the trees?](/blog/donate-timberland-to-charity/)
+
+Land · 2026-12-10. Wooded land can go to charity with the timber standing. See how the trees are valued, why keeping the timber rights can cost you the deduction, and an example.
 
 ### [How do the 30 percent limit and the five-year carryforward work for a gift of real estate?](/blog/the-30-percent-limit-and-five-year-carryforward/)
 

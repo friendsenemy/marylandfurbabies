@@ -4,13 +4,17 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/blog/
-- Last reviewed: 2026-12-09
+- Last reviewed: 2026-12-10
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 30 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 31 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
+
+### [Can you donate timberland to charity, and what happens to the value of the trees?](https://marylandfurbabies.org/blog/donate-timberland-to-charity/)
+
+Land · 2026-12-10. Wooded land can go to charity with the timber standing. See how the trees are valued, why keeping the timber rights can cost you the deduction, and an example.
 
 ### [How do the 30 percent limit and the five-year carryforward work for a gift of real estate?](https://marylandfurbabies.org/blog/the-30-percent-limit-and-five-year-carryforward/)
 

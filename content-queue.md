@@ -39,7 +39,7 @@ The daily blog engine publishes the next 5 `todo` rows every weekday (P1 first, 
 | 31 | P2 | donate-farmland-to-charity | donate farmland to charity | donate-land-to-charity | done |
 | 32 | P2 | donate-timberland-to-charity | donate timber land to charity | donate-land | done |
 | 33 | P2 | donating-property-with-back-taxes | donate property with back taxes | donate-real-estate | done |
-| 34 | P2 | donating-property-with-liens-or-judgments | donate property with liens | donate-real-estate | todo |
+| 34 | P2 | donating-property-with-liens-or-judgments | donate property with liens | donate-real-estate | done |
 | 35 | P2 | donate-your-share-of-a-co-owned-property | donate partial interest in property | donate-inherited-house | todo |
 | 36 | P2 | donate-a-house-and-keep-living-in-it | retained life estate charity | donate-house-to-charity | todo |
 | 37 | P2 | bargain-sale-to-charity-explained | bargain sale to charity | real-estate-donation-tax-deduction | todo |

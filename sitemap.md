@@ -97,6 +97,7 @@ Maryland Fur Babies Inc is a 501(c)(3) animal rescue (EIN 83-4101673). Every pag
 
 ## Property giving blog
 
+- [Donating Property With Liens or Judgments on It](https://marylandfurbabies.org/blog/donating-property-with-liens-or-judgments/index.md): A lien does not block a gift of real estate, but it rides along with the deed. Learn which liens can be cleared, who releases each one, and the tax effect.
 - [Can You Donate Property With Back Taxes Owed?](https://marylandfurbabies.org/blog/donating-property-with-back-taxes/index.md): Property with unpaid taxes can be donated, but the tax lien stays on the land. See who pays it, how the IRS treats that payment, and what a tax sale changes.
 - [Donate Timberland to Charity: Land, Trees and Taxes](https://marylandfurbabies.org/blog/donate-timberland-to-charity/index.md): Wooded land can go to charity with the timber standing. See how the trees are valued, why keeping the timber rights can cost you the deduction, and an example.
 - [The 30 Percent Limit and Five-Year Carryforward](https://marylandfurbabies.org/blog/the-30-percent-limit-and-five-year-carryforward/index.md): The charitable deduction for donated property is capped at 30 percent of income a year, with a five-year carryforward. See the math and how a carryover is lost.

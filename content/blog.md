@@ -11,9 +11,13 @@ updated: 2026-12-10
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 32 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 33 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
+
+### [Can you donate a property that has liens or judgments against it?](/blog/donating-property-with-liens-or-judgments/)
+
+What charities accept · 2026-12-10. A lien does not block a gift of real estate, but it rides along with the deed. Learn which liens can be cleared, who releases each one, and the tax effect.
 
 ### [Can you donate a property that has back taxes owed on it?](/blog/donating-property-with-back-taxes/)
 

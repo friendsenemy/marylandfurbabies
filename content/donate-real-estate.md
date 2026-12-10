@@ -42,7 +42,7 @@ For owners like these, giving the property can end the upkeep, avoid tax on the 
 Many charities route property gifts through a processor that only takes real estate with clear title, positive equity and no environmental issues. We do our own title research, so we can also consider property that needs some work before it can be sold:
 
 - **Inherited property where probate was never opened**, or where several heirs each own a piece.
-- **Old liens, judgments or a break in the chain of title** that has kept the property from selling.
+- **Old liens, judgments or a break in the chain of title** that has kept the property from selling. See [which liens and judgments can be cleared during a gift](/blog/donating-property-with-liens-or-judgments/) and who releases each one.
 - **Back property taxes**, when the property is worth clearly more than what is owed. Our post on [donating property with back taxes owed](/blog/donating-property-with-back-taxes/) explains who pays them and how a tax sale changes the timing.
 - **Houses that are vacant or need repairs.**
 

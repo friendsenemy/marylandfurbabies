@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 1466
+  "words": 1515
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -264,6 +264,18 @@
   "words": 1594
  },
  {
+  "slug": "blog/donating-property-with-back-taxes",
+  "url": "https://marylandfurbabies.org/blog/donating-property-with-back-taxes/",
+  "title": "Can You Donate Property With Back Taxes Owed?",
+  "desc": "Property with unpaid taxes can be donated, but the tax lien stays on the land. See who pays it, how the IRS treats that payment, and what a tax sale changes.",
+  "updated": "2026-12-10",
+  "published": "2026-12-10",
+  "h1": "Can you donate a property that has back taxes owed on it?",
+  "tag": "What charities accept",
+  "faqs": 4,
+  "words": 1766
+ },
+ {
   "slug": "blog/fair-market-value-of-donated-real-estate",
   "url": "https://marylandfurbabies.org/blog/fair-market-value-of-donated-real-estate/",
   "title": "Fair Market Value of Donated Real Estate: How It's Set",
@@ -436,12 +448,12 @@
   "url": "https://marylandfurbabies.org/donate-real-estate/",
   "title": "Donate Real Estate to Charity | Help Rescue Animals",
   "desc": "Donate a house, land or commercial property to Maryland Fur Babies, a 501(c)(3) animal rescue. Any U.S. state, title problems considered. Here is how it works.",
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "published": "",
   "h1": "Donate real estate and turn it into care for rescued animals.",
   "tag": "",
   "faqs": 8,
-  "words": 2235
+  "words": 2257
  },
  {
   "slug": "donate-real-estate/alabama",

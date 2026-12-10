@@ -11,9 +11,13 @@ updated: 2026-12-10
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 31 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 32 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
+
+### [Can you donate a property that has back taxes owed on it?](/blog/donating-property-with-back-taxes/)
+
+What charities accept · 2026-12-10. Property with unpaid taxes can be donated, but the tax lien stays on the land. See who pays it, how the IRS treats that payment, and what a tax sale changes.
 
 ### [Can you donate timberland to charity, and what happens to the value of the trees?](/blog/donate-timberland-to-charity/)
 

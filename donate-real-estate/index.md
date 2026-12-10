@@ -4,7 +4,7 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/donate-real-estate/
-- Last reviewed: 2026-12-08
+- Last reviewed: 2026-12-10
 
 ## The short answer
 
@@ -41,7 +41,7 @@ Many charities route property gifts through a processor that only takes real est
 
 - **Inherited property where probate was never opened**, or where several heirs each own a piece.
 - **Old liens, judgments or a break in the chain of title** that has kept the property from selling.
-- **Back property taxes**, when the property is worth clearly more than what is owed.
+- **Back property taxes**, when the property is worth clearly more than what is owed. Our post on [donating property with back taxes owed](https://marylandfurbabies.org/blog/donating-property-with-back-taxes/) explains who pays them and how a tax sale changes the timing.
 - **Houses that are vacant or need repairs.**
 
 Our rule is simple: the property has to be worth clearly more than the debts against it plus the cost of clearing them up. If it is not, accepting it would spend the animals' money instead of raising it, and we will decline.

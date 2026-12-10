@@ -6,7 +6,7 @@ eyebrow: Donate real estate
 intro: Maryland Fur Babies accepts gifts of houses, land and commercial property in any U.S. state. We sell the property and the net proceeds pay for food, vet care and spay/neuter surgeries for stray and abandoned animals.
 crumb: Donate real estate
 source_page: re-pillar
-updated: 2026-12-08
+updated: 2026-12-10
 ---
 
 ## The short answer
@@ -43,7 +43,7 @@ Many charities route property gifts through a processor that only takes real est
 
 - **Inherited property where probate was never opened**, or where several heirs each own a piece.
 - **Old liens, judgments or a break in the chain of title** that has kept the property from selling.
-- **Back property taxes**, when the property is worth clearly more than what is owed.
+- **Back property taxes**, when the property is worth clearly more than what is owed. Our post on [donating property with back taxes owed](/blog/donating-property-with-back-taxes/) explains who pays them and how a tax sale changes the timing.
 - **Houses that are vacant or need repairs.**
 
 Our rule is simple: the property has to be worth clearly more than the debts against it plus the cost of clearing them up. If it is not, accepting it would spend the animals' money instead of raising it, and we will decline.

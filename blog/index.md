@@ -8,7 +8,7 @@
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 33 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 34 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
 
@@ -19,6 +19,10 @@ What charities accept · 2026-12-10. A lien does not block a gift of real estate
 ### [Can you donate a property that has back taxes owed on it?](https://marylandfurbabies.org/blog/donating-property-with-back-taxes/)
 
 What charities accept · 2026-12-10. Property with unpaid taxes can be donated, but the tax lien stays on the land. See who pays it, how the IRS treats that payment, and what a tax sale changes.
+
+### [Can you donate your share of a property you own with other people?](https://marylandfurbabies.org/blog/donate-your-share-of-a-co-owned-property/)
+
+Inherited property · 2026-12-10. You can often give your share of a house or land to charity without the other owners. See how title type, share value and co-owner rights decide if it works.
 
 ### [Can you donate timberland to charity, and what happens to the value of the trees?](https://marylandfurbabies.org/blog/donate-timberland-to-charity/)
 

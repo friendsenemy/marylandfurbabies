@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 1564
+  "words": 1612
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -214,6 +214,18 @@
   "tag": "Land",
   "faqs": 4,
   "words": 1807
+ },
+ {
+  "slug": "blog/donate-your-share-of-a-co-owned-property",
+  "url": "https://marylandfurbabies.org/blog/donate-your-share-of-a-co-owned-property/",
+  "title": "Can You Donate Your Share of a Co-Owned Property?",
+  "desc": "You can often give your share of a house or land to charity without the other owners. See how title type, share value and co-owner rights decide if it works.",
+  "updated": "2026-12-10",
+  "published": "2026-12-10",
+  "h1": "Can you donate your share of a property you own with other people?",
+  "tag": "Inherited property",
+  "faqs": 4,
+  "words": 1634
  },
  {
   "slug": "blog/donated-property-over-5000-appraisal-rules",
@@ -424,12 +436,12 @@
   "url": "https://marylandfurbabies.org/donate-inherited-house/",
   "title": "Donate an Inherited House to Charity | How It Works",
   "desc": "Inherited a house you do not want to keep or sell? How heirs and executors can donate it to a 501(c)(3) animal rescue, and what probate must do first.",
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "published": "",
   "h1": "Donate an inherited house instead of carrying it.",
   "tag": "",
   "faqs": 5,
-  "words": 847
+  "words": 869
  },
  {
   "slug": "donate-land-to-charity",

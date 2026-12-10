@@ -7,7 +7,7 @@ intro: An inherited house keeps costing money while a family decides what to do 
 crumb: Inherited house
 parent: Donate real estate|/donate-real-estate/
 source_page: inherited
-updated: 2026-12-08
+updated: 2026-12-10
 ---
 
 ## The short answer
@@ -60,7 +60,7 @@ Yes, when the will or the probate court gives the executor that power and the be
 
 ### What if one heir does not want to donate?
 
-Then the house as a whole cannot be given. An heir who does want to give can sometimes donate their own share, and we will look at whether that is practical.
+Then the house as a whole cannot be given. An heir who does want to give can sometimes donate their own share, and we will look at whether that is practical. Our post on [donating your share of a co-owned property](/blog/donate-your-share-of-a-co-owned-property/) explains how the title type and the other owners decide it.
 
 ### The house has a reverse mortgage. Can it be donated?
 

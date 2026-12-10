@@ -4,7 +4,7 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/donate-inherited-house/
-- Last reviewed: 2026-12-08
+- Last reviewed: 2026-12-10
 
 ## The short answer
 
@@ -57,7 +57,7 @@ Yes, when the will or the probate court gives the executor that power and the be
 
 ### What if one heir does not want to donate?
 
-Then the house as a whole cannot be given. An heir who does want to give can sometimes donate their own share, and we will look at whether that is practical.
+Then the house as a whole cannot be given. An heir who does want to give can sometimes donate their own share, and we will look at whether that is practical. Our post on [donating your share of a co-owned property](https://marylandfurbabies.org/blog/donate-your-share-of-a-co-owned-property/) explains how the title type and the other owners decide it.
 
 ### The house has a reverse mortgage. Can it be donated?
 

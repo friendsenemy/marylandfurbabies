@@ -7,7 +7,7 @@ intro: Giving away a house is simpler than selling one, but only if you pick a c
 crumb: Donate a house
 parent: Donate real estate|/donate-real-estate/
 source_page: house
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 ## The short answer
@@ -67,7 +67,7 @@ Our [tax deduction page](/real-estate-donation-tax-deduction/) has a simple esti
 
 ### Can I donate a house and still live in it?
 
-Yes, through a retained life estate: you deed the house to the charity now and keep the legal right to live there for life. It needs an attorney, and not every charity accepts them. Ask us if you are considering one.
+Yes, through a retained life estate: you deed the house to the charity now and keep the legal right to live there for life. It needs an attorney, and not every charity accepts them. Ask us if you are considering one. Our post on [donating a house and continuing to live in it](/blog/donate-a-house-and-keep-living-in-it/) walks through the deduction math and the risks.
 
 ### Can I donate a house with everything still in it?
 

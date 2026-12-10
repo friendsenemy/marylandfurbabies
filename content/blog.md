@@ -11,7 +11,7 @@ updated: 2026-12-10
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 34 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 35 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
 
@@ -30,6 +30,10 @@ Inherited property · 2026-12-10. You can often give your share of a house or la
 ### [Can you donate timberland to charity, and what happens to the value of the trees?](/blog/donate-timberland-to-charity/)
 
 Land · 2026-12-10. Wooded land can go to charity with the timber standing. See how the trees are valued, why keeping the timber rights can cost you the deduction, and an example.
+
+### [Can you donate your house to charity and keep living in it?](/blog/donate-a-house-and-keep-living-in-it/)
+
+Houses · 2026-12-10. A retained life estate lets you deed your home to charity now, live there for life and take a partial deduction today. See the rules, the math and the risks.
 
 ### [How do the 30 percent limit and the five-year carryforward work for a gift of real estate?](/blog/the-30-percent-limit-and-five-year-carryforward/)
 

@@ -4,7 +4,7 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/donate-house-to-charity/
-- Last reviewed: 2026-12-09
+- Last reviewed: 2026-12-10
 
 ## The short answer
 
@@ -64,7 +64,7 @@ Our [tax deduction page](https://marylandfurbabies.org/real-estate-donation-tax-
 
 ### Can I donate a house and still live in it?
 
-Yes, through a retained life estate: you deed the house to the charity now and keep the legal right to live there for life. It needs an attorney, and not every charity accepts them. Ask us if you are considering one.
+Yes, through a retained life estate: you deed the house to the charity now and keep the legal right to live there for life. It needs an attorney, and not every charity accepts them. Ask us if you are considering one. Our post on [donating a house and continuing to live in it](https://marylandfurbabies.org/blog/donate-a-house-and-keep-living-in-it/) walks through the deduction math and the risks.
 
 ### Can I donate a house with everything still in it?
 

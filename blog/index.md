@@ -8,9 +8,13 @@
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 37 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 38 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
+
+### [Who pays the closing costs when you donate property to charity?](https://marylandfurbabies.org/blog/who-pays-closing-costs-on-donated-property/)
+
+How it works · 2026-12-11. Donated real estate still has closing costs. See which bills fall on the donor, which a charity often covers, and how a paid-off debt changes your taxes.
 
 ### [How long does it take to donate a house or land to charity?](https://marylandfurbabies.org/blog/how-long-a-real-estate-donation-takes/)
 

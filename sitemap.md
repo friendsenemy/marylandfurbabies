@@ -97,6 +97,7 @@ Maryland Fur Babies Inc is a 501(c)(3) animal rescue (EIN 83-4101673). Every pag
 
 ## Property giving blog
 
+- [Who Pays Closing Costs When You Donate Property?](https://marylandfurbabies.org/blog/who-pays-closing-costs-on-donated-property/index.md): Donated real estate still has closing costs. See which bills fall on the donor, which a charity often covers, and how a paid-off debt changes your taxes.
 - [How Long Does It Take to Donate a House to Charity?](https://marylandfurbabies.org/blog/how-long-a-real-estate-donation-takes/index.md): A house with one owner and clear title can be donated in a few weeks. Probate, loans and liens add months. See each stage, who controls it and what can wait.
 - [Bargain Sale to Charity: How the Tax Math Works](https://marylandfurbabies.org/blog/bargain-sale-to-charity-explained/index.md): A bargain sale means selling property to a charity for less than it is worth. Part is a sale, part is a gift. See the basis split, the forms and the traps.
 - [Donating Property With Liens or Judgments on It](https://marylandfurbabies.org/blog/donating-property-with-liens-or-judgments/index.md): A lien does not block a gift of real estate, but it rides along with the deed. Learn which liens can be cleared, who releases each one, and the tax effect.

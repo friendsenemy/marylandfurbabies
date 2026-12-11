@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 1757
+  "words": 1801
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -456,6 +456,18 @@
   "words": 1823
  },
  {
+  "slug": "blog/who-pays-closing-costs-on-donated-property",
+  "url": "https://marylandfurbabies.org/blog/who-pays-closing-costs-on-donated-property/",
+  "title": "Who Pays Closing Costs When You Donate Property?",
+  "desc": "Donated real estate still has closing costs. See which bills fall on the donor, which a charity often covers, and how a paid-off debt changes your taxes.",
+  "updated": "2026-12-11",
+  "published": "2026-12-11",
+  "h1": "Who pays the closing costs when you donate property to charity?",
+  "tag": "How it works",
+  "faqs": 4,
+  "words": 1695
+ },
+ {
   "slug": "donate-house-to-charity",
   "url": "https://marylandfurbabies.org/donate-house-to-charity/",
   "title": "Donate a House to Charity: How It Works in 2026",
@@ -513,7 +525,7 @@
   "h1": "Donate real estate and turn it into care for rescued animals.",
   "tag": "",
   "faqs": 8,
-  "words": 2295
+  "words": 2311
  },
  {
   "slug": "donate-real-estate/alabama",

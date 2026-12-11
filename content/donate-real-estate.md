@@ -73,7 +73,7 @@ Maryland Fur Babies charges no fee to accept a gift of real estate. The costs a 
 
 - **The appraisal**, if you plan to claim a deduction over $5,000. IRS rules say the donor pays for it and the appraiser must be independent of the charity.
 - **Your own tax or legal advice**, which we strongly recommend for a gift this size.
-- **Anything needed to make the property transferable** in its state, such as overdue property taxes that the county requires to be paid before a deed can be recorded. Whether the donor or the charity covers those depends on the numbers, and we settle it in writing before you commit.
+- **Anything needed to make the property transferable** in its state, such as overdue property taxes that the county requires to be paid before a deed can be recorded. Whether the donor or the charity covers those depends on the numbers, and we settle it in writing before you commit. Our post on [who pays the closing costs on donated property](/blog/who-pays-closing-costs-on-donated-property/) goes through each bill.
 
 ## Tax basics for 2026
 

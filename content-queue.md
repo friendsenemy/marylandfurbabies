@@ -43,7 +43,7 @@ The daily blog engine publishes the next 5 `todo` rows every weekday (P1 first, 
 | 35 | P2 | donate-your-share-of-a-co-owned-property | donate partial interest in property | donate-inherited-house | done |
 | 36 | P2 | donate-a-house-and-keep-living-in-it | retained life estate charity | donate-house-to-charity | done |
 | 37 | P2 | bargain-sale-to-charity-explained | bargain sale to charity | real-estate-donation-tax-deduction | done |
-| 38 | P2 | how-long-a-real-estate-donation-takes | how long does it take to donate a house | donate-real-estate | todo |
+| 38 | P2 | how-long-a-real-estate-donation-takes | how long does it take to donate a house | donate-real-estate | done |
 | 39 | P2 | who-pays-closing-costs-on-donated-property | who pays closing costs donated property | donate-real-estate | todo |
 | 40 | P2 | donate-a-house-with-tenants | donate rental house with tenants | donate-rental-property | todo |
 | 41 | P2 | donate-a-house-that-needs-major-repairs | donate house needs repairs / condemned | donate-house-to-charity | todo |

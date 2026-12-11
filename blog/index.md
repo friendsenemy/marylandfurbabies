@@ -8,9 +8,13 @@
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 36 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 37 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
+
+### [How long does it take to donate a house or land to charity?](https://marylandfurbabies.org/blog/how-long-a-real-estate-donation-takes/)
+
+How it works · 2026-12-11. A house with one owner and clear title can be donated in a few weeks. Probate, loans and liens add months. See each stage, who controls it and what can wait.
 
 ### [What is a bargain sale to charity, and how is it taxed?](https://marylandfurbabies.org/blog/bargain-sale-to-charity-explained/)
 

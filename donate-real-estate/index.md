@@ -4,7 +4,7 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/donate-real-estate/
-- Last reviewed: 2026-12-10
+- Last reviewed: 2026-12-11
 
 ## The short answer
 
@@ -135,7 +135,7 @@ We cannot tell you a number, and you should be careful of any charity that does.
 
 ### How long does it take?
 
-A property with one owner and clear title can transfer in a few weeks. Probate, several heirs, a mortgage or a title defect takes longer. We tell you which situation you are in after the first review.
+A property with one owner and clear title can transfer in a few weeks. Probate, several heirs, a mortgage or a title defect takes longer. We tell you which situation you are in after the first review. For each stage and what can wait until after the deed, see [how long a real estate donation takes](https://marylandfurbabies.org/blog/how-long-a-real-estate-donation-takes/).
 
 ### Can I donate property I inherited?
 

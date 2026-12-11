@@ -11,7 +11,7 @@ updated: 2026-12-11
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 39 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 40 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
 
@@ -26,6 +26,10 @@ How it works · 2026-12-11. A house with one owner and clear title can be donate
 ### [Can you donate a rental house while tenants are living in it?](/blog/donate-a-house-with-tenants/)
 
 Houses · 2026-12-11. Yes, a rented house can be donated with the tenants in place. See what happens to the lease, the deposit and the rent, and what it does to the appraisal.
+
+### [Can you donate a house that needs major repairs, or one that has been condemned?](/blog/donate-a-house-that-needs-major-repairs/)
+
+Houses · 2026-12-11. A house in poor shape, or even a condemned one, can sometimes be donated. The deduction is its as-is value, not its fixed-up value. See when it works.
 
 ### [What is a bargain sale to charity, and how is it taxed?](/blog/bargain-sale-to-charity-explained/)
 

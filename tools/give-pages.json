@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 1847
+  "words": 1894
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -118,6 +118,18 @@
   "tag": "Houses",
   "faqs": 4,
   "words": 1629
+ },
+ {
+  "slug": "blog/donate-a-house-that-needs-major-repairs",
+  "url": "https://marylandfurbabies.org/blog/donate-a-house-that-needs-major-repairs/",
+  "title": "Can You Donate a House That Needs Major Repairs?",
+  "desc": "A house in poor shape, or even a condemned one, can sometimes be donated. The deduction is its as-is value, not its fixed-up value. See when it works.",
+  "updated": "2026-12-11",
+  "published": "2026-12-11",
+  "h1": "Can you donate a house that needs major repairs, or one that has been condemned?",
+  "tag": "Houses",
+  "faqs": 4,
+  "words": 1650
  },
  {
   "slug": "blog/donate-a-house-with-tenants",
@@ -484,12 +496,12 @@
   "url": "https://marylandfurbabies.org/donate-house-to-charity/",
   "title": "Donate a House to Charity: How It Works in 2026",
   "desc": "How to donate a house to charity: who accepts houses, what Habitat, churches and fire departments actually do with them, the steps, and the tax deduction.",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "published": "",
   "h1": "How to donate a house to charity.",
   "tag": "",
   "faqs": 5,
-  "words": 1016
+  "words": 1044
  },
  {
   "slug": "donate-inherited-house",

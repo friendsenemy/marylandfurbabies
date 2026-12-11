@@ -4,13 +4,17 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/blog/
-- Last reviewed: 2026-12-10
+- Last reviewed: 2026-12-11
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 35 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 36 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
+
+### [What is a bargain sale to charity, and how is it taxed?](https://marylandfurbabies.org/blog/bargain-sale-to-charity-explained/)
+
+Tax deductions · 2026-12-11. A bargain sale means selling property to a charity for less than it is worth. Part is a sale, part is a gift. See the basis split, the forms and the traps.
 
 ### [Can you donate a property that has liens or judgments against it?](https://marylandfurbabies.org/blog/donating-property-with-liens-or-judgments/)
 

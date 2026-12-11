@@ -7,7 +7,7 @@ intro: A gift of real estate can produce one of the largest deductions an indivi
 crumb: Tax deduction
 parent: Donate real estate|/donate-real-estate/
 source_page: tax
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 ## The short answer
@@ -30,7 +30,7 @@ This is a rough illustration, not tax advice. It assumes the property was held m
 
 **Property you depreciated.** For a rental or business property, part of the deduction can be reduced. See [donating a rental property](/donate-rental-property/).
 
-**Property with a mortgage.** The loan balance is treated as sale proceeds. Part of the transfer is a sale with taxable gain, and only the equity is a gift.
+**Property with a mortgage.** The loan balance is treated as sale proceeds. Part of the transfer is a sale with taxable gain, and only the equity is a gift. The same split applies when a charity pays you a reduced price, as shown in [how a bargain sale to charity is taxed](/blog/bargain-sale-to-charity-explained/).
 
 ## The annual limits
 

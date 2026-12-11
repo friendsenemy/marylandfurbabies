@@ -6,14 +6,18 @@ eyebrow: Blog
 intro: Short, plain answers to the questions people ask before they give a house or land to charity. Written by a small animal rescue that accepts real estate in all 50 states.
 crumb: Blog
 source_page: blog
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 35 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 36 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
+
+### [What is a bargain sale to charity, and how is it taxed?](/blog/bargain-sale-to-charity-explained/)
+
+Tax deductions · 2026-12-11. A bargain sale means selling property to a charity for less than it is worth. Part is a sale, part is a gift. See the basis split, the forms and the traps.
 
 ### [Can you donate a property that has liens or judgments against it?](/blog/donating-property-with-liens-or-judgments/)
 

@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 1801
+  "words": 1847
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -118,6 +118,18 @@
   "tag": "Houses",
   "faqs": 4,
   "words": 1629
+ },
+ {
+  "slug": "blog/donate-a-house-with-tenants",
+  "url": "https://marylandfurbabies.org/blog/donate-a-house-with-tenants/",
+  "title": "Can You Donate a Rental House With Tenants in It?",
+  "desc": "Yes, a rented house can be donated with the tenants in place. See what happens to the lease, the deposit and the rent, and what it does to the appraisal.",
+  "updated": "2026-12-11",
+  "published": "2026-12-11",
+  "h1": "Can you donate a rental house while tenants are living in it?",
+  "tag": "Houses",
+  "faqs": 4,
+  "words": 1756
  },
  {
   "slug": "blog/donate-a-vacation-home-to-charity",
@@ -1444,12 +1456,12 @@
   "url": "https://marylandfurbabies.org/donate-rental-property/",
   "title": "Donate a Rental Property to Charity | Tax Guide",
   "desc": "Tired of being a landlord? Donating a rental property to a 501(c)(3) can avoid capital gains and depreciation recapture. See how it works, tenants included.",
-  "updated": "2026-12-03",
+  "updated": "2026-12-11",
   "published": "",
   "h1": "Done being a landlord? Donate the rental.",
   "tag": "",
   "faqs": 5,
-  "words": 752
+  "words": 773
  },
  {
   "slug": "real-estate-donation-statistics",

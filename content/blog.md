@@ -11,7 +11,7 @@ updated: 2026-12-11
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 38 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 39 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
 
@@ -22,6 +22,10 @@ How it works · 2026-12-11. Donated real estate still has closing costs. See whi
 ### [How long does it take to donate a house or land to charity?](/blog/how-long-a-real-estate-donation-takes/)
 
 How it works · 2026-12-11. A house with one owner and clear title can be donated in a few weeks. Probate, loans and liens add months. See each stage, who controls it and what can wait.
+
+### [Can you donate a rental house while tenants are living in it?](/blog/donate-a-house-with-tenants/)
+
+Houses · 2026-12-11. Yes, a rented house can be donated with the tenants in place. See what happens to the lease, the deposit and the rent, and what it does to the appraisal.
 
 ### [What is a bargain sale to charity, and how is it taxed?](/blog/bargain-sale-to-charity-explained/)
 

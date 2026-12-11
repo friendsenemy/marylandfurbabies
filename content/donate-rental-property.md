@@ -7,7 +7,7 @@ intro: A rental you have owned for years is usually worth far more than its depr
 crumb: Rental property
 parent: Donate real estate|/donate-real-estate/
 source_page: rental
-updated: 2026-12-03
+updated: 2026-12-11
 ---
 
 ## The short answer
@@ -42,7 +42,7 @@ A rental can be donated with tenants living there. The lease carries over to the
 - the rent, the security deposits held and whether rent is current;
 - any open repair requests, code notices or rent-control registration.
 
-We do not ask you to evict anyone, and a paying tenant usually makes a property easier to sell to another investor.
+We do not ask you to evict anyone, and a paying tenant usually makes a property easier to sell to another investor. Our post on [donating a rental house with tenants in it](/blog/donate-a-house-with-tenants/) covers the deposit, the rent split and housing vouchers.
 
 ## Property that fits
 

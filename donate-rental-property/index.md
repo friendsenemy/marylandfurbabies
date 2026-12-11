@@ -4,7 +4,7 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/donate-rental-property/
-- Last reviewed: 2026-12-03
+- Last reviewed: 2026-12-11
 
 ## The short answer
 
@@ -39,7 +39,7 @@ A rental can be donated with tenants living there. The lease carries over to the
 - the rent, the security deposits held and whether rent is current;
 - any open repair requests, code notices or rent-control registration.
 
-We do not ask you to evict anyone, and a paying tenant usually makes a property easier to sell to another investor.
+We do not ask you to evict anyone, and a paying tenant usually makes a property easier to sell to another investor. Our post on [donating a rental house with tenants in it](https://marylandfurbabies.org/blog/donate-a-house-with-tenants/) covers the deposit, the rent split and housing vouchers.
 
 ## Property that fits
 

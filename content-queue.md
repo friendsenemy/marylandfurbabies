@@ -45,7 +45,7 @@ The daily blog engine publishes the next 5 `todo` rows every weekday (P1 first, 
 | 37 | P2 | bargain-sale-to-charity-explained | bargain sale to charity | real-estate-donation-tax-deduction | done |
 | 38 | P2 | how-long-a-real-estate-donation-takes | how long does it take to donate a house | donate-real-estate | done |
 | 39 | P2 | who-pays-closing-costs-on-donated-property | who pays closing costs donated property | donate-real-estate | done |
-| 40 | P2 | donate-a-house-with-tenants | donate rental house with tenants | donate-rental-property | todo |
+| 40 | P2 | donate-a-house-with-tenants | donate rental house with tenants | donate-rental-property | done |
 | 41 | P2 | donate-a-house-that-needs-major-repairs | donate house needs repairs / condemned | donate-house-to-charity | todo |
 | 42 | P2 | donate-an-unwanted-lot-with-hoa-dues | donate vacant lot hoa dues | donate-land | todo |
 | 43 | P2 | donate-landlocked-land | donate land no road access | donate-land | todo |

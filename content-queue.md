@@ -48,7 +48,7 @@ The daily blog engine publishes the next 5 `todo` rows every weekday (P1 first, 
 | 40 | P2 | donate-a-house-with-tenants | donate rental house with tenants | donate-rental-property | done |
 | 41 | P2 | donate-a-house-that-needs-major-repairs | donate house needs repairs / condemned | donate-house-to-charity | done |
 | 42 | P2 | donate-an-unwanted-lot-with-hoa-dues | donate vacant lot hoa dues | donate-land | done |
-| 43 | P2 | donate-landlocked-land | donate land no road access | donate-land | todo |
+| 43 | P2 | donate-landlocked-land | donate land no road access | donate-land | done |
 | 44 | P2 | donate-land-in-a-flood-zone-or-wetlands | donate wetlands / flood zone land | donate-land | todo |
 | 45 | P2 | why-charities-decline-contaminated-property | donate property environmental issues | donate-real-estate | todo |
 | 46 | P2 | donate-inherited-land-in-another-state | donate inherited land out of state | donate-inherited-house | todo |

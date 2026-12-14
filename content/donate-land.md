@@ -28,7 +28,7 @@ Vacant land can be donated to a 501(c)(3) charity the same way a house can: the 
 
 Land is simple to transfer and sometimes hard to sell. These are the things we check, and they are worth knowing before you offer land to any charity.
 
-**Legal access.** A parcel with no recorded road access or easement is called landlocked. It can still have value to a neighbor, but the list of buyers is short.
+**Legal access.** A parcel with no recorded road access or easement is called landlocked. It can still have value to a neighbor, but the list of buyers is short. Our post on [donating landlocked land with no road access](/blog/donate-landlocked-land/) shows how to check the records and what fixing access can cost.
 
 **Whether it can be built on.** Zoning, minimum lot size, wetlands, flood zones and steep slopes all affect this. In rural areas without public sewer, a failed soil percolation test can mean no septic system and no house.
 

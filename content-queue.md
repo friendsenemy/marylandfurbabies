@@ -49,7 +49,7 @@ The daily blog engine publishes the next 5 `todo` rows every weekday (P1 first, 
 | 41 | P2 | donate-a-house-that-needs-major-repairs | donate house needs repairs / condemned | donate-house-to-charity | done |
 | 42 | P2 | donate-an-unwanted-lot-with-hoa-dues | donate vacant lot hoa dues | donate-land | done |
 | 43 | P2 | donate-landlocked-land | donate land no road access | donate-land | done |
-| 44 | P2 | donate-land-in-a-flood-zone-or-wetlands | donate wetlands / flood zone land | donate-land | todo |
+| 44 | P2 | donate-land-in-a-flood-zone-or-wetlands | donate wetlands / flood zone land | donate-land | done |
 | 45 | P2 | why-charities-decline-contaminated-property | donate property environmental issues | donate-real-estate | todo |
 | 46 | P2 | donate-inherited-land-in-another-state | donate inherited land out of state | donate-inherited-house | todo |
 | 47 | P2 | stepped-up-basis-and-donating-an-inherited-house | donating inherited property | donate-inherited-house | todo |

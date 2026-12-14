@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 1988
+  "words": 2034
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -214,6 +214,18 @@
   "tag": "Mortgages",
   "faqs": 4,
   "words": 970
+ },
+ {
+  "slug": "blog/donate-land-in-a-flood-zone-or-wetlands",
+  "url": "https://marylandfurbabies.org/blog/donate-land-in-a-flood-zone-or-wetlands/",
+  "title": "Can You Donate Wetlands or Land in a Flood Zone?",
+  "desc": "Flood zone land and wetlands can be donated, but the two labels mean different things for value and for who will take it. How to check both before you offer.",
+  "updated": "2026-12-14",
+  "published": "2026-12-14",
+  "h1": "Can you donate wetlands or land that sits in a flood zone?",
+  "tag": "Land",
+  "faqs": 4,
+  "words": 1765
  },
  {
   "slug": "blog/donate-landlocked-land",
@@ -561,7 +573,7 @@
   "h1": "Donate land you no longer use. It can feed animals instead of a tax bill.",
   "tag": "",
   "faqs": 7,
-  "words": 1178
+  "words": 1201
  },
  {
   "slug": "donate-real-estate",

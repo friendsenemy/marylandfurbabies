@@ -11,13 +11,17 @@ updated: 2026-12-14
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 42 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 43 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
 
 ### [Can you donate landlocked land that has no road access?](/blog/donate-landlocked-land/)
 
 Land · 2026-12-14. Landlocked land can be donated, but no legal access cuts its value and the list of charities that will take it. How to check access, fix it, or find a taker.
+
+### [Can you donate wetlands or land that sits in a flood zone?](/blog/donate-land-in-a-flood-zone-or-wetlands/)
+
+Land · 2026-12-14. Flood zone land and wetlands can be donated, but the two labels mean different things for value and for who will take it. How to check both before you offer.
 
 ### [Can you donate an unwanted vacant lot that comes with HOA or property owners association dues?](/blog/donate-an-unwanted-lot-with-hoa-dues/)
 

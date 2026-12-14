@@ -98,6 +98,7 @@ Maryland Fur Babies Inc is a 501(c)(3) animal rescue (EIN 83-4101673). Every pag
 ## Property giving blog
 
 - [Can You Donate Landlocked Land With No Road Access?](https://marylandfurbabies.org/blog/donate-landlocked-land/index.md): Landlocked land can be donated, but no legal access cuts its value and the list of charities that will take it. How to check access, fix it, or find a taker.
+- [Can You Donate Wetlands or Land in a Flood Zone?](https://marylandfurbabies.org/blog/donate-land-in-a-flood-zone-or-wetlands/index.md): Flood zone land and wetlands can be donated, but the two labels mean different things for value and for who will take it. How to check both before you offer.
 - [Can You Donate a Vacant Lot That Has HOA Dues?](https://marylandfurbabies.org/blog/donate-an-unwanted-lot-with-hoa-dues/index.md): A lot with association dues can be given to charity only when its likely sale price clearly beats the dues. See the math, the deduction limits and other exits.
 - [Who Pays Closing Costs When You Donate Property?](https://marylandfurbabies.org/blog/who-pays-closing-costs-on-donated-property/index.md): Donated real estate still has closing costs. See which bills fall on the donor, which a charity often covers, and how a paid-off debt changes your taxes.
 - [How Long Does It Take to Donate a House to Charity?](https://marylandfurbabies.org/blog/how-long-a-real-estate-donation-takes/index.md): A house with one owner and clear title can be donated in a few weeks. Probate, loans and liens add months. See each stage, who controls it and what can wait.

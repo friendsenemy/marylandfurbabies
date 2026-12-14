@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 2080
+  "words": 2123
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -214,6 +214,18 @@
   "tag": "Mortgages",
   "faqs": 4,
   "words": 970
+ },
+ {
+  "slug": "blog/donate-inherited-land-in-another-state",
+  "url": "https://marylandfurbabies.org/blog/donate-inherited-land-in-another-state/",
+  "title": "Donating Inherited Land in Another State: The Steps",
+  "desc": "Inherited land in a state you never visit can be donated without traveling, but that state's probate rules decide who may sign. The steps, costs and choices.",
+  "updated": "2026-12-14",
+  "published": "2026-12-14",
+  "h1": "How do you donate inherited land that is in another state?",
+  "tag": "Inherited property",
+  "faqs": 4,
+  "words": 1923
  },
  {
   "slug": "blog/donate-land-in-a-flood-zone-or-wetlands",
@@ -556,12 +568,12 @@
   "url": "https://marylandfurbabies.org/donate-inherited-house/",
   "title": "Donate an Inherited House to Charity | How It Works",
   "desc": "Inherited a house you do not want to keep or sell? How heirs and executors can donate it to a 501(c)(3) animal rescue, and what probate must do first.",
-  "updated": "2026-12-10",
+  "updated": "2026-12-14",
   "published": "",
   "h1": "Donate an inherited house instead of carrying it.",
   "tag": "",
   "faqs": 5,
-  "words": 869
+  "words": 895
  },
  {
   "slug": "donate-land-to-charity",

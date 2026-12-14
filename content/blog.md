@@ -11,7 +11,7 @@ updated: 2026-12-14
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 44 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 45 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
 
@@ -26,6 +26,10 @@ Land · 2026-12-14. Landlocked land can be donated, but no legal access cuts its
 ### [Can you donate wetlands or land that sits in a flood zone?](/blog/donate-land-in-a-flood-zone-or-wetlands/)
 
 Land · 2026-12-14. Flood zone land and wetlands can be donated, but the two labels mean different things for value and for who will take it. How to check both before you offer.
+
+### [How do you donate inherited land that is in another state?](/blog/donate-inherited-land-in-another-state/)
+
+Inherited property · 2026-12-14. Inherited land in a state you never visit can be donated without traveling, but that state's probate rules decide who may sign. The steps, costs and choices.
 
 ### [Can you donate an unwanted vacant lot that comes with HOA or property owners association dues?](/blog/donate-an-unwanted-lot-with-hoa-dues/)
 

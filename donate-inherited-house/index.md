@@ -4,7 +4,7 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/donate-inherited-house/
-- Last reviewed: 2026-12-10
+- Last reviewed: 2026-12-14
 
 ## The short answer
 
@@ -26,7 +26,7 @@ An inherited house can be donated to charity by whoever has legal authority over
 ## Why heirs choose to give a house
 
 - **It stops the bleeding.** Taxes, insurance, utilities, lawn care and winterizing continue every month a house sits.
-- **Nobody has to manage a sale from another state.** No repairs, no showings, no negotiating.
+- **Nobody has to manage a sale from another state.** No repairs, no showings, no negotiating. When the property is acreage far from home, see [how to donate inherited land in another state](https://marylandfurbabies.org/blog/donate-inherited-land-in-another-state/) for the probate step that state may require.
 - **It ends a disagreement.** When siblings cannot agree on a price or a buyer, a gift to a cause their parent cared about is often something everyone can accept.
 - **The contents are less of a barrier.** Tell us what is still in the house. A cleanout can be arranged as part of the plan.
 

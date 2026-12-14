@@ -97,6 +97,7 @@ Maryland Fur Babies Inc is a 501(c)(3) animal rescue (EIN 83-4101673). Every pag
 
 ## Property giving blog
 
+- [Can You Donate Property With Environmental Issues?](https://marylandfurbabies.org/blog/why-charities-decline-contaminated-property/index.md): Charities turn down property with environmental problems because the owner of record can be billed for cleanup. What counts, the costs and what to do instead.
 - [Can You Donate Landlocked Land With No Road Access?](https://marylandfurbabies.org/blog/donate-landlocked-land/index.md): Landlocked land can be donated, but no legal access cuts its value and the list of charities that will take it. How to check access, fix it, or find a taker.
 - [Can You Donate Wetlands or Land in a Flood Zone?](https://marylandfurbabies.org/blog/donate-land-in-a-flood-zone-or-wetlands/index.md): Flood zone land and wetlands can be donated, but the two labels mean different things for value and for who will take it. How to check both before you offer.
 - [Can You Donate a Vacant Lot That Has HOA Dues?](https://marylandfurbabies.org/blog/donate-an-unwanted-lot-with-hoa-dues/index.md): A lot with association dues can be given to charity only when its likely sale price clearly beats the dues. See the math, the deduction limits and other exits.

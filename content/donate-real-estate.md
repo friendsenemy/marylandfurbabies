@@ -6,7 +6,7 @@ eyebrow: Donate real estate
 intro: Maryland Fur Babies accepts gifts of houses, land and commercial property in any U.S. state. We sell the property and the net proceeds pay for food, vet care and spay/neuter surgeries for stray and abandoned animals.
 crumb: Donate real estate
 source_page: re-pillar
-updated: 2026-12-11
+updated: 2026-12-14
 ---
 
 ## The short answer
@@ -52,7 +52,7 @@ Our rule is simple: the property has to be worth clearly more than the debts aga
 
 - **Timeshares.**
 - **Property that owes more than it is worth**, counting mortgages, taxes, liens and dues.
-- **Property with known contamination** or other environmental cleanup liability.
+- **Property with known contamination** or other environmental cleanup liability. Our post on [donating property with environmental issues](/blog/why-charities-decline-contaminated-property/) explains the law behind that rule and the routes that do work.
 - **Property the owner has no legal authority to transfer** and no realistic way to get it.
 
 We tell you quickly and plainly either way, so you can try another route.

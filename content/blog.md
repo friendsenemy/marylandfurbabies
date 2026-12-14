@@ -11,9 +11,13 @@ updated: 2026-12-14
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 43 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 44 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
+
+### [Can you donate property with environmental issues, and why do charities decline contaminated land?](/blog/why-charities-decline-contaminated-property/)
+
+What charities accept · 2026-12-14. Charities turn down property with environmental problems because the owner of record can be billed for cleanup. What counts, the costs and what to do instead.
 
 ### [Can you donate landlocked land that has no road access?](/blog/donate-landlocked-land/)
 

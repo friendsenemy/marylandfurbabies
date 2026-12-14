@@ -4,7 +4,7 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/donate-land/
-- Last reviewed: 2026-12-10
+- Last reviewed: 2026-12-14
 
 ## The short answer
 
@@ -72,7 +72,7 @@ Often, yes. The question is whether the land can sell for clearly more than the 
 
 ### Can I donate a lot in a homeowners or property owners association?
 
-Yes, if the dues are reasonable next to what the lot can sell for. Tell us the yearly dues and whether any are overdue.
+Yes, if the dues are reasonable next to what the lot can sell for. Tell us the yearly dues and whether any are overdue. Our post on [donating a vacant lot that has HOA dues](https://marylandfurbabies.org/blog/donate-an-unwanted-lot-with-hoa-dues/) shows the comparison we run and what to try if the answer is no.
 
 ### What if I do not know exactly where the land is?
 

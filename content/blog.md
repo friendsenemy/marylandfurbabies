@@ -6,14 +6,18 @@ eyebrow: Blog
 intro: Short, plain answers to the questions people ask before they give a house or land to charity. Written by a small animal rescue that accepts real estate in all 50 states.
 crumb: Blog
 source_page: blog
-updated: 2026-12-11
+updated: 2026-12-14
 ---
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 40 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 41 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
+
+### [Can you donate an unwanted vacant lot that comes with HOA or property owners association dues?](/blog/donate-an-unwanted-lot-with-hoa-dues/)
+
+Land · 2026-12-14. A lot with association dues can be given to charity only when its likely sale price clearly beats the dues. See the math, the deduction limits and other exits.
 
 ### [Who pays the closing costs when you donate property to charity?](/blog/who-pays-closing-costs-on-donated-property/)
 

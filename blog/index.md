@@ -4,13 +4,17 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/blog/
-- Last reviewed: 2026-12-11
+- Last reviewed: 2026-12-14
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 40 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 41 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
+
+### [Can you donate an unwanted vacant lot that comes with HOA or property owners association dues?](https://marylandfurbabies.org/blog/donate-an-unwanted-lot-with-hoa-dues/)
+
+Land · 2026-12-14. A lot with association dues can be given to charity only when its likely sale price clearly beats the dues. See the math, the deduction limits and other exits.
 
 ### [Who pays the closing costs when you donate property to charity?](https://marylandfurbabies.org/blog/who-pays-closing-costs-on-donated-property/)
 

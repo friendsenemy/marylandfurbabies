@@ -6,7 +6,7 @@ eyebrow: Donate real estate
 intro: Maryland Fur Babies accepts gifts of houses, land and commercial property in any U.S. state. We sell the property and the net proceeds pay for food, vet care and spay/neuter surgeries for stray and abandoned animals.
 crumb: Donate real estate
 source_page: re-pillar
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 ## The short answer
@@ -29,7 +29,7 @@ Our non-cash giving program is real estate only right now. If you have a vehicle
 
 The most valuable gifts are ordinary ones: property with real equity that an owner no longer needs.
 
-- **A paid-off home** you are moving out of, downsizing from, or have inherited.
+- **A paid-off home** you are moving out of, downsizing from, or have inherited. If you still live there, compare [donating property now with leaving it in your will](/blog/donate-property-now-or-leave-it-in-your-will/).
 - **A rental you are tired of managing**, where selling would mean a large capital gains bill.
 - **Investment land or a second home** that has gone up in value over the years.
 - **A commercial building or lot** from a business that has closed or moved. When a company holds the title, see [how an LLC, partnership or S corporation donates real estate](/blog/can-an-llc-or-s-corp-donate-real-estate/).

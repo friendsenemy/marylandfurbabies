@@ -101,7 +101,7 @@ We would rather you make the right decision than give us a property you will reg
 
 Maryland Fur Babies is a small, family run, grass roots animal rescue based in Maryland with nationwide reach. We feed street cat colonies every day, pay for vaccines and spay/neuter surgeries, and cover emergency vet care for stray, abandoned and neglected animals. We have no paid staff and no office rent.
 
-- IRS-recognized 501(c)(3) public charity since 2019, EIN 83-4101673. Verify us with the [IRS Tax Exempt Organization Search](https://apps.irs.gov/app/eos/).
+- IRS-recognized 501(c)(3) public charity since 2019, EIN 83-4101673. Verify us with the [IRS Tax Exempt Organization Search](https://apps.irs.gov/app/eos/). Our guide to [checking a charity before donating property](https://marylandfurbabies.org/blog/how-to-check-a-charity-before-donating-property/) lists every check worth running.
 - 2026 Platinum Seal of Transparency from [Candid (GuideStar)](https://app.candid.org/profile/9790874/maryland-fur-babies-83-4101673), Candid's highest level.
 - Formal letter of support from a Baltimore City Council member, and approved by the State of Maryland for the Federal Surplus Property Donation Program. See our [press kit](https://marylandfurbabies.org/press.html).
 

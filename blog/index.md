@@ -8,7 +8,7 @@
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 48 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 49 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
 
@@ -19,6 +19,10 @@ Other ways to give · 2026-12-15. A transfer on death deed can name a charity to
 ### [How does stepped-up basis change the math when you donate an inherited house?](https://marylandfurbabies.org/blog/stepped-up-basis-and-donating-an-inherited-house/)
 
 Inherited property · 2026-12-15. An inherited house gets a new tax basis at the date of death. See what that does to the deduction, the capital gain and the choice between giving and selling.
+
+### [How do you check that a charity is legitimate before you donate real estate to it?](https://marylandfurbabies.org/blog/how-to-check-a-charity-before-donating-property/)
+
+How it works · 2026-12-15. Before you deed a house or land to a charity, run these checks: the IRS search tool, the Form 990, state registration and five questions about the transfer.
 
 ### [Should you donate property to charity now, or leave it to the charity in your will?](https://marylandfurbabies.org/blog/donate-property-now-or-leave-it-in-your-will/)
 

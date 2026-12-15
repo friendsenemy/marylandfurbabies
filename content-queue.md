@@ -55,7 +55,7 @@ The daily blog engine publishes the next 5 `todo` rows every weekday (P1 first, 
 | 47 | P2 | stepped-up-basis-and-donating-an-inherited-house | donating inherited property | donate-inherited-house | done |
 | 48 | P2 | donate-property-now-or-leave-it-in-your-will | leave house to charity in will | donate-real-estate | done |
 | 49 | P2 | transfer-on-death-deed-to-a-charity | transfer on death deed charity | donate-real-estate | done |
-| 50 | P2 | how-to-check-a-charity-before-donating-property | is real estate donation legit | donate-real-estate | todo |
+| 50 | P2 | how-to-check-a-charity-before-donating-property | is real estate donation legit | donate-real-estate | done |
 | 51 | P2 | why-give-real-estate-to-an-animal-rescue | donate property to animal rescue | donate-real-estate | todo |
 | 52 | P2 | transfer-taxes-and-recording-fees-on-donated-property | transfer tax on donated property | donate-real-estate | todo |
 | 53 | P2 | conservation-easement-or-outright-land-gift | donating land for conservation | donate-land-to-charity | todo |

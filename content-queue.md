@@ -52,7 +52,7 @@ The daily blog engine publishes the next 5 `todo` rows every weekday (P1 first, 
 | 44 | P2 | donate-land-in-a-flood-zone-or-wetlands | donate wetlands / flood zone land | donate-land | done |
 | 45 | P2 | why-charities-decline-contaminated-property | donate property environmental issues | donate-real-estate | done |
 | 46 | P2 | donate-inherited-land-in-another-state | donate inherited land out of state | donate-inherited-house | done |
-| 47 | P2 | stepped-up-basis-and-donating-an-inherited-house | donating inherited property | donate-inherited-house | todo |
+| 47 | P2 | stepped-up-basis-and-donating-an-inherited-house | donating inherited property | donate-inherited-house | done |
 | 48 | P2 | donate-property-now-or-leave-it-in-your-will | leave house to charity in will | donate-real-estate | todo |
 | 49 | P2 | transfer-on-death-deed-to-a-charity | transfer on death deed charity | donate-real-estate | todo |
 | 50 | P2 | how-to-check-a-charity-before-donating-property | is real estate donation legit | donate-real-estate | todo |

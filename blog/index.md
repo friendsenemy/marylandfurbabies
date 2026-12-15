@@ -4,13 +4,17 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/blog/
-- Last reviewed: 2026-12-14
+- Last reviewed: 2026-12-15
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 45 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 46 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
+
+### [How does stepped-up basis change the math when you donate an inherited house?](https://marylandfurbabies.org/blog/stepped-up-basis-and-donating-an-inherited-house/)
+
+Inherited property · 2026-12-15. An inherited house gets a new tax basis at the date of death. See what that does to the deduction, the capital gain and the choice between giving and selling.
 
 ### [Can you donate property with environmental issues, and why do charities decline contaminated land?](https://marylandfurbabies.org/blog/why-charities-decline-contaminated-property/)
 

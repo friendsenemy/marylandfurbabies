@@ -4,7 +4,7 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/donate-inherited-house/
-- Last reviewed: 2026-12-14
+- Last reviewed: 2026-12-15
 
 ## The short answer
 
@@ -34,7 +34,7 @@ An inherited house can be donated to charity by whoever has legal authority over
 
 General information only. An estate or heir should confirm this with a tax professional.
 
-When you inherit a house, your basis is generally its fair market value on the date of death, not what your parent paid. That means selling it soon after usually produces little or no capital gain. So for heirs, the main benefits of donating are the charitable deduction and getting out from under the property, not avoiding a large gain.
+When you inherit a house, your basis is generally its fair market value on the date of death, not what your parent paid. That means selling it soon after usually produces little or no capital gain. So for heirs, the main benefits of donating are the charitable deduction and getting out from under the property, not avoiding a large gain. Our post on [how stepped-up basis changes the math for a donated inherited house](https://marylandfurbabies.org/blog/stepped-up-basis-and-donating-an-inherited-house/) works through three versions of the same house.
 
 Who claims the deduction depends on who gives the house. If the estate donates it under the terms of the will, the estate may be able to take the deduction. If the heirs receive the house first and then donate it, each heir deducts their share on their own return, and each needs to itemize for it to count. A house worth more than $5,000 needs a qualified appraisal either way. The full rules are on our main [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 

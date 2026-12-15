@@ -4,12 +4,12 @@
   "url": "https://marylandfurbabies.org/blog/",
   "title": "Property Giving Blog | Maryland Fur Babies",
   "desc": "Plain answers about donating a house, land or other real estate to charity: deadlines, mortgages, appraisals, taxes and what charities really accept.",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "published": "",
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 2123
+  "words": 2171
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -480,6 +480,18 @@
   "words": 1498
  },
  {
+  "slug": "blog/stepped-up-basis-and-donating-an-inherited-house",
+  "url": "https://marylandfurbabies.org/blog/stepped-up-basis-and-donating-an-inherited-house/",
+  "title": "Stepped-Up Basis and Donating an Inherited House",
+  "desc": "An inherited house gets a new tax basis at the date of death. See what that does to the deduction, the capital gain and the choice between giving and selling.",
+  "updated": "2026-12-15",
+  "published": "2026-12-15",
+  "h1": "How does stepped-up basis change the math when you donate an inherited house?",
+  "tag": "Inherited property",
+  "faqs": 4,
+  "words": 1746
+ },
+ {
   "slug": "blog/the-30-percent-limit-and-five-year-carryforward",
   "url": "https://marylandfurbabies.org/blog/the-30-percent-limit-and-five-year-carryforward/",
   "title": "The 30 Percent Limit and Five-Year Carryforward",
@@ -568,12 +580,12 @@
   "url": "https://marylandfurbabies.org/donate-inherited-house/",
   "title": "Donate an Inherited House to Charity | How It Works",
   "desc": "Inherited a house you do not want to keep or sell? How heirs and executors can donate it to a 501(c)(3) animal rescue, and what probate must do first.",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "published": "",
   "h1": "Donate an inherited house instead of carrying it.",
   "tag": "",
   "faqs": 5,
-  "words": 895
+  "words": 918
  },
  {
   "slug": "donate-land-to-charity",

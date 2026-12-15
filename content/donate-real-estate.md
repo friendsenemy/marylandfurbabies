@@ -121,7 +121,7 @@ Deed form, recording office and transfer tax are set by the state where the prop
 
 ### Can I donate a house to an animal rescue?
 
-Yes. Any 501(c)(3) public charity that is willing to accept real estate can receive a house as a charitable gift, and Maryland Fur Babies accepts them. We review the title and the costs first, you sign a deed transferring the house to the charity, and we sell it and use the net proceeds for animal care.
+Yes. Any 501(c)(3) public charity that is willing to accept real estate can receive a house as a charitable gift, and Maryland Fur Babies accepts them. We review the title and the costs first, you sign a deed transferring the house to the charity, and we sell it and use the net proceeds for animal care. For the general rules, see [what to know before donating property to an animal rescue](/blog/why-give-real-estate-to-an-animal-rescue/).
 
 ### Do you accept property outside Maryland?
 

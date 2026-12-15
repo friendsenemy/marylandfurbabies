@@ -8,9 +8,13 @@
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 49 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 50 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
+
+### [Can you donate property to an animal rescue, and is it a good way to help animals?](https://marylandfurbabies.org/blog/why-give-real-estate-to-an-animal-rescue/)
+
+What charities accept · 2026-12-15. Giving a house or land to an animal rescue works like any property gift, with a few traps. See which groups qualify and why rent-free use earns no deduction.
 
 ### [Can you name a charity on a transfer on death deed, and what happens when you do?](https://marylandfurbabies.org/blog/transfer-on-death-deed-to-a-charity/)
 

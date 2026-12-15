@@ -97,6 +97,7 @@ Maryland Fur Babies Inc is a 501(c)(3) animal rescue (EIN 83-4101673). Every pag
 
 ## Property giving blog
 
+- [Donate Property to an Animal Rescue: What to Know](https://marylandfurbabies.org/blog/why-give-real-estate-to-an-animal-rescue/index.md): Giving a house or land to an animal rescue works like any property gift, with a few traps. See which groups qualify and why rent-free use earns no deduction.
 - [Transfer on Death Deed to a Charity: How It Works](https://marylandfurbabies.org/blog/transfer-on-death-deed-to-a-charity/index.md): A transfer on death deed can name a charity to receive your house with no probate. Learn the recording rule, the tax result and Maryland's new 2026 law.
 - [Stepped-Up Basis and Donating an Inherited House](https://marylandfurbabies.org/blog/stepped-up-basis-and-donating-an-inherited-house/index.md): An inherited house gets a new tax basis at the date of death. See what that does to the deduction, the capital gain and the choice between giving and selling.
 - [How to Check a Charity Before Donating Property](https://marylandfurbabies.org/blog/how-to-check-a-charity-before-donating-property/index.md): Before you deed a house or land to a charity, run these checks: the IRS search tool, the Form 990, state registration and five questions about the transfer.

@@ -11,9 +11,13 @@ updated: 2026-12-15
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 47 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 48 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
+
+### [Can you name a charity on a transfer on death deed, and what happens when you do?](/blog/transfer-on-death-deed-to-a-charity/)
+
+Other ways to give · 2026-12-15. A transfer on death deed can name a charity to receive your house with no probate. Learn the recording rule, the tax result and Maryland's new 2026 law.
 
 ### [How does stepped-up basis change the math when you donate an inherited house?](/blog/stepped-up-basis-and-donating-an-inherited-house/)
 

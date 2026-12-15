@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 2223
+  "words": 2275
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -516,6 +516,18 @@
   "words": 1645
  },
  {
+  "slug": "blog/transfer-on-death-deed-to-a-charity",
+  "url": "https://marylandfurbabies.org/blog/transfer-on-death-deed-to-a-charity/",
+  "title": "Transfer on Death Deed to a Charity: How It Works",
+  "desc": "A transfer on death deed can name a charity to receive your house with no probate. Learn the recording rule, the tax result and Maryland's new 2026 law.",
+  "updated": "2026-12-15",
+  "published": "2026-12-15",
+  "h1": "Can you name a charity on a transfer on death deed, and what happens when you do?",
+  "tag": "Other ways to give",
+  "faqs": 4,
+  "words": 1659
+ },
+ {
   "slug": "blog/what-a-property-donation-letter-must-say",
   "url": "https://marylandfurbabies.org/blog/what-a-property-donation-letter-must-say/",
   "title": "Property Donation Letter: What the IRS Requires It to Say",
@@ -633,7 +645,7 @@
   "h1": "Donate real estate and turn it into care for rescued animals.",
   "tag": "",
   "faqs": 8,
-  "words": 2349
+  "words": 2368
  },
  {
   "slug": "donate-real-estate/alabama",

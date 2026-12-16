@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 2463
+  "words": 2518
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -46,6 +46,18 @@
   "tag": "How it works",
   "faqs": 4,
   "words": 1753
+ },
+ {
+  "slug": "blog/can-donated-land-be-used-for-a-park",
+  "url": "https://marylandfurbabies.org/blog/can-donated-land-be-used-for-a-park/",
+  "title": "Donating Land for a Park: How to Make It Stay One",
+  "desc": "Land can be donated for a public park, but only if a park agency or land trust agrees to take it. See three ways to lock in park use and what each one costs.",
+  "updated": "2026-12-16",
+  "published": "2026-12-16",
+  "h1": "Can donated land be used for a park, and how do you make sure it stays one?",
+  "tag": "Land",
+  "faqs": 4,
+  "words": 2016
  },
  {
   "slug": "blog/can-you-donate-a-timeshare-to-charity",
@@ -669,7 +681,7 @@
   "h1": "Who accepts donated land, and what to do when they say no.",
   "tag": "",
   "faqs": 5,
-  "words": 1079
+  "words": 1110
  },
  {
   "slug": "donate-land",

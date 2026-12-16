@@ -6,14 +6,18 @@ eyebrow: Blog
 intro: Short, plain answers to the questions people ask before they give a house or land to charity. Written by a small animal rescue that accepts real estate in all 50 states.
 crumb: Blog
 source_page: blog
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 50 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 51 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
+
+### [Is there a transfer tax or recording fee when you donate property to charity?](/blog/transfer-taxes-and-recording-fees-on-donated-property/)
+
+Paperwork · 2026-12-16. Giving real estate to charity can still trigger a state transfer tax, mostly when there is a mortgage. Four states compared, plus the exemption forms.
 
 ### [Can you donate property to an animal rescue, and is it a good way to help animals?](/blog/why-give-real-estate-to-an-animal-rescue/)
 

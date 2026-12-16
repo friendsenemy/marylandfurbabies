@@ -4,13 +4,17 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/blog/
-- Last reviewed: 2026-12-15
+- Last reviewed: 2026-12-16
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 50 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 51 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
+
+### [Is there a transfer tax or recording fee when you donate property to charity?](https://marylandfurbabies.org/blog/transfer-taxes-and-recording-fees-on-donated-property/)
+
+Paperwork · 2026-12-16. Giving real estate to charity can still trigger a state transfer tax, mostly when there is a mortgage. Four states compared, plus the exemption forms.
 
 ### [Can you donate property to an animal rescue, and is it a good way to help animals?](https://marylandfurbabies.org/blog/why-give-real-estate-to-an-animal-rescue/)
 

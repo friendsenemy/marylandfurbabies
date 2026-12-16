@@ -62,6 +62,51 @@ The daily blog engine publishes the next 5 `todo` rows every weekday (P1 first, 
 | 54 | P2 | can-donated-land-be-used-for-a-park | donating land for a park | donate-land-to-charity | done |
 | 55 | P2 | depreciation-recapture-when-donating-a-rental | donating rental real estate to charity | donate-rental-property | done |
 
+## Queue #2: Google autocomplete file (tools/keyword-autocomplete-2026-12-03.json) and common follow-up questions, built 2026-12-16
+
+| # | Pri | Slug under /blog/ | Primary query | Match pillar | Status |
+|---|---|---|---|---|---|
+| 56 | P1 | can-a-donation-of-land-be-taken-back | can donated land be taken back | donate-land | todo |
+| 57 | P1 | the-half-percent-floor-and-a-real-estate-gift | how much do you have to donate before it's tax deductible | real-estate-donation-tax-deduction | todo |
+| 58 | P1 | donate-a-house-or-land-to-habitat-for-humanity | can you donate a house to habitat for humanity | donate-house-to-charity | todo |
+| 59 | P1 | donate-land-to-a-native-american-tribe | can you donate land to native american tribes | donate-land-to-charity | todo |
+| 60 | P1 | donate-land-to-a-school-or-university | land donation for school | donate-land-to-charity | todo |
+| 61 | P1 | which-deed-is-used-to-donate-property | land donation deed | donate-real-estate | todo |
+| 62 | P1 | donate-property-under-contract-to-sell | donate property already under contract | real-estate-donation-tax-deduction | todo |
+| 63 | P1 | donating-a-parents-house-and-the-medicaid-look-back | donate house medicaid look back | donate-house-to-charity | todo |
+| 64 | P1 | donate-property-using-a-power-of-attorney | donate property with power of attorney | donate-real-estate | todo |
+| 65 | P1 | donate-heirs-property-without-clear-title | donate property with no clear title | donate-inherited-house | todo |
+| 66 | P2 | does-donating-a-house-reduce-estate-tax | can you give away a house to avoid inheritance tax | donate-house-to-charity | todo |
+| 67 | P2 | sell-vacant-land-or-donate-it | companies that buy vacant land vs donate | donate-land | todo |
+| 68 | P2 | deed-in-lieu-or-donate-the-house | what happens when you give your house back to the bank | donate-house-to-charity | todo |
+| 69 | P2 | does-your-spouse-have-to-sign-to-donate-property | donated property conjugal / spouse signature | donate-real-estate | todo |
+| 70 | P2 | can-an-executor-donate-estate-property | can an executor donate a house to charity | donate-inherited-house | todo |
+| 71 | P2 | donate-a-house-in-foreclosure | donate house in foreclosure | donate-house-to-charity | todo |
+| 72 | P2 | donate-mineral-rights-to-charity | donate mineral rights to charity | donate-land | todo |
+| 73 | P2 | real-estate-for-a-charitable-gift-annuity | charitable gift annuity funded with real estate | donate-real-estate | todo |
+| 74 | P2 | state-tax-breaks-for-donating-real-estate | state tax deduction for donating property | real-estate-donation-tax-deduction | todo |
+| 75 | P2 | penalties-for-overvaluing-donated-property | penalty for overvaluing donated property | real-estate-donation-tax-deduction | todo |
+| 76 | P2 | land-bank-or-charity-for-a-vacant-city-lot | give vacant lot to land bank | donate-land | todo |
+| 77 | P2 | can-you-donate-real-estate-anonymously | donate property anonymously | donate-real-estate | todo |
+| 78 | P2 | records-to-keep-after-donating-real-estate | donation of property requirements / records | real-estate-donation-tax-deduction | todo |
+| 79 | P2 | donate-part-of-your-land-and-keep-the-rest | donate part of my land | donate-land | todo |
+| 80 | P2 | what-a-donation-appraisal-costs | cost of appraisal for donated property | real-estate-donation-tax-deduction | todo |
+| 81 | P2 | what-is-a-gift-acceptance-policy | land donation policy | donate-real-estate | todo |
+| 82 | P2 | donate-property-or-do-a-1031-exchange | 1031 exchange or donate rental property | donate-rental-property | todo |
+| 83 | P2 | real-estate-donations-and-the-net-investment-income-tax | donate property net investment income tax | real-estate-donation-tax-deduction | todo |
+| 84 | P2 | donating-property-you-owned-less-than-a-year | donate property owned less than one year | real-estate-donation-tax-deduction | todo |
+| 85 | P3 | donating-tangible-personal-property-to-charity | donating personal property to charity | real-estate-donation-tax-deduction | todo |
+| 86 | P3 | donate-a-house-a-relative-is-living-in | donate house someone is living in | donate-house-to-charity | todo |
+| 87 | P3 | can-a-foreign-owner-donate-us-real-estate | can a non-resident donate US property to charity | donate-real-estate | todo |
+| 88 | P3 | donate-land-with-a-cell-tower-or-solar-lease | donate land with cell tower lease | donate-land | todo |
+| 89 | P3 | donate-water-rights-or-development-rights | donate water rights to charity | donate-land | todo |
+| 90 | P3 | donate-a-closed-church-building | donate church building to nonprofit | donate-real-estate | todo |
+| 91 | P3 | donate-property-in-memory-of-someone | donate property in memory of someone | donate-real-estate | todo |
+| 92 | P3 | can-a-c-corporation-donate-real-estate | corporation donate real estate to charity | donate-real-estate | todo |
+| 93 | P3 | can-a-city-donate-land-to-a-nonprofit | can a city donate land to a nonprofit | donate-land-to-charity | todo |
+| 94 | P3 | how-nonprofits-record-donated-land | donated land journal entry | donate-land-to-charity | todo |
+| 95 | P3 | donate-a-house-with-a-solar-loan-or-lease | donate house with solar panels lease | donate-house-to-charity | todo |
+
 ## Held for an owner decision (do not publish)
 
 - Mobile and manufactured homes: no acceptance policy yet.

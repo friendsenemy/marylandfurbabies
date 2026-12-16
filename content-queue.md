@@ -58,7 +58,7 @@ The daily blog engine publishes the next 5 `todo` rows every weekday (P1 first, 
 | 50 | P2 | how-to-check-a-charity-before-donating-property | is real estate donation legit | donate-real-estate | done |
 | 51 | P2 | why-give-real-estate-to-an-animal-rescue | donate property to animal rescue | donate-real-estate | done |
 | 52 | P2 | transfer-taxes-and-recording-fees-on-donated-property | transfer tax on donated property | donate-real-estate | done |
-| 53 | P2 | conservation-easement-or-outright-land-gift | donating land for conservation | donate-land-to-charity | todo |
+| 53 | P2 | conservation-easement-or-outright-land-gift | donating land for conservation | donate-land-to-charity | done |
 | 54 | P2 | can-donated-land-be-used-for-a-park | donating land for a park | donate-land-to-charity | todo |
 | 55 | P2 | depreciation-recapture-when-donating-a-rental | donating rental real estate to charity | donate-rental-property | todo |
 

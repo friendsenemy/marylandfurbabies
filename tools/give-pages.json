@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 2420
+  "words": 2463
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -82,6 +82,18 @@
   "tag": "Inherited property",
   "faqs": 4,
   "words": 1957
+ },
+ {
+  "slug": "blog/conservation-easement-or-outright-land-gift",
+  "url": "https://marylandfurbabies.org/blog/conservation-easement-or-outright-land-gift/",
+  "title": "Donating Land for Conservation: Easement or Gift?",
+  "desc": "A conservation easement and an outright gift of land are taxed differently and end differently. Compare control, limits and costs before you choose a route.",
+  "updated": "2026-12-16",
+  "published": "2026-12-16",
+  "h1": "Donating land for conservation: should you grant an easement or give the land outright?",
+  "tag": "Land",
+  "faqs": 4,
+  "words": 2038
  },
  {
   "slug": "blog/donate-a-condo-to-charity",
@@ -652,12 +664,12 @@
   "url": "https://marylandfurbabies.org/donate-land-to-charity/",
   "title": "Donate Land to Charity: Who Accepts It and Who Won't",
   "desc": "Nature Conservancy, Habitat, land trusts and governments all turn down most donated land. See what each one takes, and where land they decline can still go.",
-  "updated": "2026-12-09",
+  "updated": "2026-12-16",
   "published": "",
   "h1": "Who accepts donated land, and what to do when they say no.",
   "tag": "",
   "faqs": 5,
-  "words": 1053
+  "words": 1079
  },
  {
   "slug": "donate-land",

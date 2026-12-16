@@ -11,13 +11,17 @@ updated: 2026-12-16
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 51 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 52 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
 
 ### [Is there a transfer tax or recording fee when you donate property to charity?](/blog/transfer-taxes-and-recording-fees-on-donated-property/)
 
 Paperwork · 2026-12-16. Giving real estate to charity can still trigger a state transfer tax, mostly when there is a mortgage. Four states compared, plus the exemption forms.
+
+### [Donating land for conservation: should you grant an easement or give the land outright?](/blog/conservation-easement-or-outright-land-gift/)
+
+Land · 2026-12-16. A conservation easement and an outright gift of land are taxed differently and end differently. Compare control, limits and costs before you choose a route.
 
 ### [Can you donate property to an animal rescue, and is it a good way to help animals?](/blog/why-give-real-estate-to-an-animal-rescue/)
 

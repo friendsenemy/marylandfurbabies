@@ -4,7 +4,7 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/donate-land/
-- Last reviewed: 2026-12-14
+- Last reviewed: 2026-12-16
 
 ## The short answer
 
@@ -24,7 +24,7 @@ Vacant land can be donated to a 501(c)(3) charity the same way a house can: the 
 
 ## What decides whether land can be donated
 
-Land is simple to transfer and sometimes hard to sell. These are the things we check, and they are worth knowing before you offer land to any charity.
+Land is simple to transfer and sometimes hard to sell. A transfer is also permanent, as our post on [whether donated land can be taken back](https://marylandfurbabies.org/blog/can-a-donation-of-land-be-taken-back/) explains. These are the things we check, and they are worth knowing before you offer land to any charity.
 
 **Legal access.** A parcel with no recorded road access or easement is called landlocked. It can still have value to a neighbor, but the list of buyers is short. Our post on [donating landlocked land with no road access](https://marylandfurbabies.org/blog/donate-landlocked-land/) shows how to check the records and what fixing access can cost.
 

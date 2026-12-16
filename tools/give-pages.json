@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 2563
+  "words": 2614
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -34,6 +34,18 @@
   "tag": "Tax deductions",
   "faqs": 4,
   "words": 1726
+ },
+ {
+  "slug": "blog/can-a-donation-of-land-be-taken-back",
+  "url": "https://marylandfurbabies.org/blog/can-a-donation-of-land-be-taken-back/",
+  "title": "Can Donated Land Be Taken Back? When a Gift Is Final",
+  "desc": "A completed gift of land to charity is generally final. See the point of no return, the few ways a gift can come undone, and what a return does to your taxes.",
+  "updated": "2026-12-16",
+  "published": "2026-12-16",
+  "h1": "Can donated land be taken back after you give it to a charity?",
+  "tag": "How it works",
+  "faqs": 4,
+  "words": 2046
  },
  {
   "slug": "blog/can-an-llc-or-s-corp-donate-real-estate",
@@ -700,12 +712,12 @@
   "url": "https://marylandfurbabies.org/donate-land/",
   "title": "Donate Land to Charity: Vacant Lots & Acreage",
   "desc": "Stop paying taxes on land you do not use. Donate a vacant lot, wooded acreage or farmland to Maryland Fur Babies, a 501(c)(3) animal rescue, in any state.",
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "published": "",
   "h1": "Donate land you no longer use. It can feed animals instead of a tax bill.",
   "tag": "",
   "faqs": 7,
-  "words": 1201
+  "words": 1219
  },
  {
   "slug": "donate-real-estate",

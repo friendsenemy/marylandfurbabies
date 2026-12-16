@@ -66,7 +66,7 @@ The daily blog engine publishes the next 5 `todo` rows every weekday (P1 first, 
 
 | # | Pri | Slug under /blog/ | Primary query | Match pillar | Status |
 |---|---|---|---|---|---|
-| 56 | P1 | can-a-donation-of-land-be-taken-back | can donated land be taken back | donate-land | todo |
+| 56 | P1 | can-a-donation-of-land-be-taken-back | can donated land be taken back | donate-land | done |
 | 57 | P1 | the-half-percent-floor-and-a-real-estate-gift | how much do you have to donate before it's tax deductible | real-estate-donation-tax-deduction | todo |
 | 58 | P1 | donate-a-house-or-land-to-habitat-for-humanity | can you donate a house to habitat for humanity | donate-house-to-charity | todo |
 | 59 | P1 | donate-land-to-a-native-american-tribe | can you donate land to native american tribes | donate-land-to-charity | todo |

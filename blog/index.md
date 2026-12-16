@@ -8,7 +8,7 @@
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 54 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 55 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
 
@@ -27,6 +27,10 @@ Land · 2026-12-16. A conservation easement and an outright gift of land are tax
 ### [Can donated land be used for a park, and how do you make sure it stays one?](https://marylandfurbabies.org/blog/can-donated-land-be-used-for-a-park/)
 
 Land · 2026-12-16. Land can be donated for a public park, but only if a park agency or land trust agrees to take it. See three ways to lock in park use and what each one costs.
+
+### [Can donated land be taken back after you give it to a charity?](https://marylandfurbabies.org/blog/can-a-donation-of-land-be-taken-back/)
+
+How it works · 2026-12-16. A completed gift of land to charity is generally final. See the point of no return, the few ways a gift can come undone, and what a return does to your taxes.
 
 ### [Can you donate property to an animal rescue, and is it a good way to help animals?](https://marylandfurbabies.org/blog/why-give-real-estate-to-an-animal-rescue/)
 

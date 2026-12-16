@@ -6,7 +6,7 @@ eyebrow: Donate land
 intro: A vacant lot costs money every year in taxes, association dues and mowing notices. Given to Maryland Fur Babies, the same lot becomes food and vet care for stray and abandoned animals, and may give you a tax deduction.
 crumb: Donate land
 source_page: land
-updated: 2026-12-14
+updated: 2026-12-16
 ---
 
 ## The short answer
@@ -26,7 +26,7 @@ Vacant land can be donated to a 501(c)(3) charity the same way a house can: the 
 
 ## What decides whether land can be donated
 
-Land is simple to transfer and sometimes hard to sell. These are the things we check, and they are worth knowing before you offer land to any charity.
+Land is simple to transfer and sometimes hard to sell. A transfer is also permanent, as our post on [whether donated land can be taken back](/blog/can-a-donation-of-land-be-taken-back/) explains. These are the things we check, and they are worth knowing before you offer land to any charity.
 
 **Legal access.** A parcel with no recorded road access or easement is called landlocked. It can still have value to a neighbor, but the list of buyers is short. Our post on [donating landlocked land with no road access](/blog/donate-landlocked-land/) shows how to check the records and what fixing access can cost.
 

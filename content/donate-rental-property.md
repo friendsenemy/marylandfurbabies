@@ -7,7 +7,7 @@ intro: A rental you have owned for years is usually worth far more than its depr
 crumb: Rental property
 parent: Donate real estate|/donate-real-estate/
 source_page: rental
-updated: 2026-12-11
+updated: 2026-12-16
 ---
 
 ## The short answer
@@ -28,7 +28,7 @@ General information only. Rental property is where a tax professional earns thei
 - **A deduction based on appraised value.** For real estate held more than one year, the deduction generally starts at fair market value.
 - **A possible reduction.** If you took accelerated depreciation, or the property includes equipment and fixtures depreciated as personal property, the deduction is reduced by the amount that would have been ordinary income in a sale. Buildings depreciated on the straight-line method, which covers most residential rentals placed in service after 1986, usually are not affected by this.
 - **The usual limits.** The deduction for appreciated property is generally capped at 30 percent of adjusted gross income, with five more years to use the rest. From 2026, only giving above 0.5 percent of adjusted gross income counts.
-- **Suspended passive losses.** A gift does not free up unused passive losses the way a sale does. Ask your preparer what happens to yours.
+- **Suspended passive losses.** A gift does not free up unused passive losses the way a sale does. Ask your preparer what happens to yours. Our post on [depreciation recapture when you donate a rental](/blog/depreciation-recapture-when-donating-a-rental/) works through a sale and a gift of the same house, side by side.
 
 ## If there is a mortgage
 

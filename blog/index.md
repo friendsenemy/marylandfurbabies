@@ -8,13 +8,17 @@
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 53 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 54 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
 
 ### [Is there a transfer tax or recording fee when you donate property to charity?](https://marylandfurbabies.org/blog/transfer-taxes-and-recording-fees-on-donated-property/)
 
 Paperwork · 2026-12-16. Giving real estate to charity can still trigger a state transfer tax, mostly when there is a mortgage. Four states compared, plus the exemption forms.
+
+### [Depreciation recapture when you donate a rental: what happens to it when rental real estate goes to charity?](https://marylandfurbabies.org/blog/depreciation-recapture-when-donating-a-rental/)
+
+Tax deductions · 2026-12-16. Donating rental real estate to charity generally avoids the tax on past depreciation, but appliances, bonus write-offs and unused passive losses matter.
 
 ### [Donating land for conservation: should you grant an easement or give the land outright?](https://marylandfurbabies.org/blog/conservation-easement-or-outright-land-gift/)
 

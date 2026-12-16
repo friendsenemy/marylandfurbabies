@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 2518
+  "words": 2563
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -106,6 +106,18 @@
   "tag": "Land",
   "faqs": 4,
   "words": 2038
+ },
+ {
+  "slug": "blog/depreciation-recapture-when-donating-a-rental",
+  "url": "https://marylandfurbabies.org/blog/depreciation-recapture-when-donating-a-rental/",
+  "title": "Depreciation Recapture When You Donate a Rental",
+  "desc": "Donating rental real estate to charity generally avoids the tax on past depreciation, but appliances, bonus write-offs and unused passive losses matter.",
+  "updated": "2026-12-16",
+  "published": "2026-12-16",
+  "h1": "Depreciation recapture when you donate a rental: what happens to it when rental real estate goes to charity?",
+  "tag": "Tax deductions",
+  "faqs": 4,
+  "words": 1864
  },
  {
   "slug": "blog/donate-a-condo-to-charity",
@@ -1624,12 +1636,12 @@
   "url": "https://marylandfurbabies.org/donate-rental-property/",
   "title": "Donate a Rental Property to Charity | Tax Guide",
   "desc": "Tired of being a landlord? Donating a rental property to a 501(c)(3) can avoid capital gains and depreciation recapture. See how it works, tenants included.",
-  "updated": "2026-12-11",
+  "updated": "2026-12-16",
   "published": "",
   "h1": "Done being a landlord? Donate the rental.",
   "tag": "",
   "faqs": 5,
-  "words": 773
+  "words": 798
  },
  {
   "slug": "real-estate-donation-statistics",

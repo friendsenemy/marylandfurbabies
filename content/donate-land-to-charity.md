@@ -7,7 +7,7 @@ intro: Most people who want to give land away start with a well-known name and a
 crumb: Who accepts donated land
 parent: Donate land|/donate-land/
 source_page: land-who
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 ## The short answer
@@ -40,7 +40,7 @@ Habitat is not one organization that takes land everywhere. Each local affiliate
 
 ## Giving land to the government
 
-A gift to a city, county, state or the federal government for a public purpose is deductible the same way a gift to a charity is. The hard part is acceptance. A local government usually has to vote to take title, and it will ask what the land would be used for and what it will cost to maintain. Parcels next to existing parks, in floodplains a town wants to clear, or along a planned trail or road have the best odds. Start with the parks department or the county administrator. If the goal is a park in particular, our post on [donating land for a park and making sure it stays one](/blog/can-donated-land-be-used-for-a-park/) explains deed conditions and the protections that follow. For the offices to call at each level and what they require, see [how donating land to the government works](/blog/can-you-donate-land-to-the-government/).
+A gift to a city, county, state or the federal government for a public purpose is deductible the same way a gift to a charity is. The same rule reaches tribal governments, and our post on [donating land to a Native American tribe](/blog/donate-land-to-a-native-american-tribe/) explains who takes title and what trust status means. The hard part is acceptance. A local government usually has to vote to take title, and it will ask what the land would be used for and what it will cost to maintain. Parcels next to existing parks, in floodplains a town wants to clear, or along a planned trail or road have the best odds. Start with the parks department or the county administrator. If the goal is a park in particular, our post on [donating land for a park and making sure it stays one](/blog/can-donated-land-be-used-for-a-park/) explains deed conditions and the protections that follow. For the offices to call at each level and what they require, see [how donating land to the government works](/blog/can-you-donate-land-to-the-government/).
 
 ## Land that nobody on that list wants
 

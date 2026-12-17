@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 2717
+  "words": 2765
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -298,6 +298,18 @@
   "tag": "Land",
   "faqs": 4,
   "words": 1765
+ },
+ {
+  "slug": "blog/donate-land-to-a-native-american-tribe",
+  "url": "https://marylandfurbabies.org/blog/donate-land-to-a-native-american-tribe/",
+  "title": "Can You Donate Land to a Native American Tribe?",
+  "desc": "You can give land to a tribe, and a gift to a federally recognized tribal government can be tax deductible. See who takes title and what trust status means.",
+  "updated": "2026-12-17",
+  "published": "2026-12-17",
+  "h1": "Can you donate land to a Native American tribe, and is the gift tax deductible?",
+  "tag": "Land",
+  "faqs": 4,
+  "words": 1996
  },
  {
   "slug": "blog/donate-landlocked-land",
@@ -724,12 +736,12 @@
   "url": "https://marylandfurbabies.org/donate-land-to-charity/",
   "title": "Donate Land to Charity: Who Accepts It and Who Won't",
   "desc": "Nature Conservancy, Habitat, land trusts and governments all turn down most donated land. See what each one takes, and where land they decline can still go.",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "published": "",
   "h1": "Who accepts donated land, and what to do when they say no.",
   "tag": "",
   "faqs": 5,
-  "words": 1110
+  "words": 1137
  },
  {
   "slug": "donate-land",

@@ -11,13 +11,17 @@ updated: 2026-12-17
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 57 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 58 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
 
 ### [How much do you have to donate before it is tax deductible, and what does the half-percent floor do to a gift of real estate?](/blog/the-half-percent-floor-and-a-real-estate-gift/)
 
 Tax deductions · 2026-12-17. Since 2026 the first 0.5 percent of income you give to charity is not deductible. See how that floor lands on a gift of a house or land, with worked numbers.
+
+### [Can you donate land to a Native American tribe, and is the gift tax deductible?](/blog/donate-land-to-a-native-american-tribe/)
+
+Land · 2026-12-17. You can give land to a tribe, and a gift to a federally recognized tribal government can be tax deductible. See who takes title and what trust status means.
 
 ### [Can you donate a house or land to Habitat for Humanity?](/blog/donate-a-house-or-land-to-habitat-for-humanity/)
 

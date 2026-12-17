@@ -7,7 +7,7 @@ intro: Giving away a house is simpler than selling one, but only if you pick a c
 crumb: Donate a house
 parent: Donate real estate|/donate-real-estate/
 source_page: house
-updated: 2026-12-11
+updated: 2026-12-17
 ---
 
 ## The short answer
@@ -36,7 +36,7 @@ The house does not have to be updated or empty. It does not have to be in good r
 
 ## Options people ask about
 
-**Habitat for Humanity.** Local Habitat affiliates sometimes accept houses they can repair and sell to a family in their program, or sell outright. Each affiliate decides for itself, and they favor houses in the neighborhoods where they already work.
+**Habitat for Humanity.** Local Habitat affiliates sometimes accept houses they can repair and sell to a family in their program, or sell outright. Each affiliate decides for itself, and they favor houses in the neighborhoods where they already work. Our post on [donating a house or land to Habitat for Humanity](/blog/donate-a-house-or-land-to-habitat-for-humanity/) compares the local affiliate route with the national program and its stated minimum value.
 
 **Your church.** A church can accept a house, and some do. Many decline because nobody on staff can manage insurance, upkeep and a sale. Ask before you assume.
 

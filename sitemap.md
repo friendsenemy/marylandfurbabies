@@ -97,6 +97,7 @@ Maryland Fur Babies Inc is a 501(c)(3) animal rescue (EIN 83-4101673). Every pag
 
 ## Property giving blog
 
+- [Which Deed Is Used to Donate Property to Charity?](https://marylandfurbabies.org/blog/which-deed-is-used-to-donate-property/index.md): A quitclaim, special warranty or general warranty deed can each transfer donated property. See what each one promises and which a charity prefers.
 - [How Much Must You Donate Before It's Deductible?](https://marylandfurbabies.org/blog/the-half-percent-floor-and-a-real-estate-gift/index.md): Since 2026 the first 0.5 percent of income you give to charity is not deductible. See how that floor lands on a gift of a house or land, with worked numbers.
 - [Donating Land to a School or University: How It Works](https://marylandfurbabies.org/blog/donate-land-to-a-school-or-university/index.md): Land can be given to a public school district, a private school or a university. See who must approve it, what they do with it and how the deduction works.
 - [Can You Donate Land to a Native American Tribe?](https://marylandfurbabies.org/blog/donate-land-to-a-native-american-tribe/index.md): You can give land to a tribe, and a gift to a federally recognized tribal government can be tax deductible. See who takes title and what trust status means.

@@ -11,9 +11,13 @@ updated: 2026-12-17
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 59 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 60 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
+
+### [Which deed is used to donate property to a charity: quitclaim, warranty or something else?](/blog/which-deed-is-used-to-donate-property/)
+
+Paperwork · 2026-12-17. A quitclaim, special warranty or general warranty deed can each transfer donated property. See what each one promises and which a charity prefers.
 
 ### [How much do you have to donate before it is tax deductible, and what does the half-percent floor do to a gift of real estate?](/blog/the-half-percent-floor-and-a-real-estate-gift/)
 

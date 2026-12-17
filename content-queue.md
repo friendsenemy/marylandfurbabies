@@ -71,7 +71,7 @@ The daily blog engine publishes the next 5 `todo` rows every weekday (P1 first, 
 | 58 | P1 | donate-a-house-or-land-to-habitat-for-humanity | can you donate a house to habitat for humanity | donate-house-to-charity | done |
 | 59 | P1 | donate-land-to-a-native-american-tribe | can you donate land to native american tribes | donate-land-to-charity | done |
 | 60 | P1 | donate-land-to-a-school-or-university | land donation for school | donate-land-to-charity | done |
-| 61 | P1 | which-deed-is-used-to-donate-property | land donation deed | donate-real-estate | todo |
+| 61 | P1 | which-deed-is-used-to-donate-property | land donation deed | donate-real-estate | done |
 | 62 | P1 | donate-property-under-contract-to-sell | donate property already under contract | real-estate-donation-tax-deduction | todo |
 | 63 | P1 | donating-a-parents-house-and-the-medicaid-look-back | donate house medicaid look back | donate-house-to-charity | todo |
 | 64 | P1 | donate-property-using-a-power-of-attorney | donate property with power of attorney | donate-real-estate | todo |

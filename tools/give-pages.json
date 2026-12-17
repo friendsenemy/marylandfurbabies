@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 2765
+  "words": 2814
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -310,6 +310,18 @@
   "tag": "Land",
   "faqs": 4,
   "words": 1996
+ },
+ {
+  "slug": "blog/donate-land-to-a-school-or-university",
+  "url": "https://marylandfurbabies.org/blog/donate-land-to-a-school-or-university/",
+  "title": "Donating Land to a School or University: How It Works",
+  "desc": "Land can be given to a public school district, a private school or a university. See who must approve it, what they do with it and how the deduction works.",
+  "updated": "2026-12-17",
+  "published": "2026-12-17",
+  "h1": "Can you donate land to a school or a university, and what happens to it?",
+  "tag": "Land",
+  "faqs": 4,
+  "words": 1907
  },
  {
   "slug": "blog/donate-landlocked-land",
@@ -741,7 +753,7 @@
   "h1": "Who accepts donated land, and what to do when they say no.",
   "tag": "",
   "faqs": 5,
-  "words": 1137
+  "words": 1159
  },
  {
   "slug": "donate-land",

@@ -8,13 +8,17 @@
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 58 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 59 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
 
 ### [How much do you have to donate before it is tax deductible, and what does the half-percent floor do to a gift of real estate?](https://marylandfurbabies.org/blog/the-half-percent-floor-and-a-real-estate-gift/)
 
 Tax deductions · 2026-12-17. Since 2026 the first 0.5 percent of income you give to charity is not deductible. See how that floor lands on a gift of a house or land, with worked numbers.
+
+### [Can you donate land to a school or a university, and what happens to it?](https://marylandfurbabies.org/blog/donate-land-to-a-school-or-university/)
+
+Land · 2026-12-17. Land can be given to a public school district, a private school or a university. See who must approve it, what they do with it and how the deduction works.
 
 ### [Can you donate land to a Native American tribe, and is the gift tax deductible?](https://marylandfurbabies.org/blog/donate-land-to-a-native-american-tribe/)
 

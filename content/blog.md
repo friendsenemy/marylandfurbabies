@@ -6,14 +6,18 @@ eyebrow: Blog
 intro: Short, plain answers to the questions people ask before they give a house or land to charity. Written by a small animal rescue that accepts real estate in all 50 states.
 crumb: Blog
 source_page: blog
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 55 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 56 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
+
+### [How much do you have to donate before it is tax deductible, and what does the half-percent floor do to a gift of real estate?](/blog/the-half-percent-floor-and-a-real-estate-gift/)
+
+Tax deductions · 2026-12-17. Since 2026 the first 0.5 percent of income you give to charity is not deductible. See how that floor lands on a gift of a house or land, with worked numbers.
 
 ### [Is there a transfer tax or recording fee when you donate property to charity?](/blog/transfer-taxes-and-recording-fees-on-donated-property/)
 

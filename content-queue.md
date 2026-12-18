@@ -73,7 +73,7 @@ The daily blog engine publishes the next 5 `todo` rows every weekday (P1 first, 
 | 60 | P1 | donate-land-to-a-school-or-university | land donation for school | donate-land-to-charity | done |
 | 61 | P1 | which-deed-is-used-to-donate-property | land donation deed | donate-real-estate | done |
 | 62 | P1 | donate-property-under-contract-to-sell | donate property already under contract | real-estate-donation-tax-deduction | done |
-| 63 | P1 | donating-a-parents-house-and-the-medicaid-look-back | donate house medicaid look back | donate-house-to-charity | todo |
+| 63 | P1 | donating-a-parents-house-and-the-medicaid-look-back | donate house medicaid look back | donate-house-to-charity | done |
 | 64 | P1 | donate-property-using-a-power-of-attorney | donate property with power of attorney | donate-real-estate | todo |
 | 65 | P1 | donate-heirs-property-without-clear-title | donate property with no clear title | donate-inherited-house | todo |
 | 66 | P2 | does-donating-a-house-reduce-estate-tax | can you give away a house to avoid inheritance tax | donate-house-to-charity | todo |

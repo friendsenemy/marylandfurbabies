@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 2905
+  "words": 2946
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -444,6 +444,18 @@
   "words": 1508
  },
  {
+  "slug": "blog/donating-a-parents-house-and-the-medicaid-look-back",
+  "url": "https://marylandfurbabies.org/blog/donating-a-parents-house-and-the-medicaid-look-back/",
+  "title": "Donating a Parent's House and the Medicaid Look-Back",
+  "desc": "A house given to charity counts as a transfer under Medicaid's 60-month look-back. See how the penalty is figured and what families can do instead.",
+  "updated": "2026-12-18",
+  "published": "2026-12-18",
+  "h1": "Does donating a parent's house to charity trigger the Medicaid look-back penalty?",
+  "tag": "Houses",
+  "faqs": 4,
+  "words": 1803
+ },
+ {
   "slug": "blog/donating-appreciated-property-vs-selling-it",
   "url": "https://marylandfurbabies.org/blog/donating-appreciated-property-vs-selling-it/",
   "title": "Donating Appreciated Property vs. Selling It First",
@@ -748,12 +760,12 @@
   "url": "https://marylandfurbabies.org/donate-house-to-charity/",
   "title": "Donate a House to Charity: How It Works in 2026",
   "desc": "How to donate a house to charity: who accepts houses, what Habitat, churches and fire departments actually do with them, the steps, and the tax deduction.",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "published": "",
   "h1": "How to donate a house to charity.",
   "tag": "",
   "faqs": 5,
-  "words": 1071
+  "words": 1088
  },
  {
   "slug": "donate-inherited-house",

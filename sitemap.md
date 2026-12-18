@@ -97,6 +97,7 @@ Maryland Fur Babies Inc is a 501(c)(3) animal rescue (EIN 83-4101673). Every pag
 
 ## Property giving blog
 
+- [Donating a Parent's House and the Medicaid Look-Back](https://marylandfurbabies.org/blog/donating-a-parents-house-and-the-medicaid-look-back/index.md): A house given to charity counts as a transfer under Medicaid's 60-month look-back. See how the penalty is figured and what families can do instead.
 - [Donating Property Already Under Contract to Sell](https://marylandfurbabies.org/blog/donate-property-under-contract-to-sell/index.md): Once a buyer has a binding contract, giving the property to charity rarely saves the capital gains tax. See where the line is and what to do if you signed.
 - [Which Deed Is Used to Donate Property to Charity?](https://marylandfurbabies.org/blog/which-deed-is-used-to-donate-property/index.md): A quitclaim, special warranty or general warranty deed can each transfer donated property. See what each one promises and which a charity prefers.
 - [How Much Must You Donate Before It's Deductible?](https://marylandfurbabies.org/blog/the-half-percent-floor-and-a-real-estate-gift/index.md): Since 2026 the first 0.5 percent of income you give to charity is not deductible. See how that floor lands on a gift of a house or land, with worked numbers.

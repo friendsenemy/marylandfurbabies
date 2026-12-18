@@ -11,9 +11,13 @@ updated: 2026-12-18
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 61 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 62 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
+
+### [Does donating a parent's house to charity trigger the Medicaid look-back penalty?](/blog/donating-a-parents-house-and-the-medicaid-look-back/)
+
+Houses · 2026-12-18. A house given to charity counts as a transfer under Medicaid's 60-month look-back. See how the penalty is figured and what families can do instead.
 
 ### [Can you donate property to charity when it is already under contract to sell?](/blog/donate-property-under-contract-to-sell/)
 

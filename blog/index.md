@@ -8,7 +8,7 @@
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 63 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 64 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
 
@@ -23,6 +23,10 @@ Paperwork · 2026-12-18. An agent can deed an owner's property to charity only w
 ### [Can you donate property to charity when it is already under contract to sell?](https://marylandfurbabies.org/blog/donate-property-under-contract-to-sell/)
 
 Tax deductions · 2026-12-18. Once a buyer has a binding contract, giving the property to charity rarely saves the capital gains tax. See where the line is and what to do if you signed.
+
+### [Can you donate heirs' property, or any property with no clear title, to charity?](https://marylandfurbabies.org/blog/donate-heirs-property-without-clear-title/)
+
+Inherited property · 2026-12-18. Heirs' property can be given to charity, but one heir can give only a share and the title must usually be cleared first. Here are the paths and the costs.
 
 ### [Which deed is used to donate property to a charity: quitclaim, warranty or something else?](https://marylandfurbabies.org/blog/which-deed-is-used-to-donate-property/)
 

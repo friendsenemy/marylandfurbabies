@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 2991
+  "words": 3040
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -238,6 +238,18 @@
   "tag": "Land",
   "faqs": 4,
   "words": 1709
+ },
+ {
+  "slug": "blog/donate-heirs-property-without-clear-title",
+  "url": "https://marylandfurbabies.org/blog/donate-heirs-property-without-clear-title/",
+  "title": "Can You Donate Heirs' Property Without Clear Title?",
+  "desc": "Heirs' property can be given to charity, but one heir can give only a share and the title must usually be cleared first. Here are the paths and the costs.",
+  "updated": "2026-12-18",
+  "published": "2026-12-18",
+  "h1": "Can you donate heirs' property, or any property with no clear title, to charity?",
+  "tag": "Inherited property",
+  "faqs": 4,
+  "words": 1834
  },
  {
   "slug": "blog/donate-house-to-fire-department-tax-deduction",
@@ -784,12 +796,12 @@
   "url": "https://marylandfurbabies.org/donate-inherited-house/",
   "title": "Donate an Inherited House to Charity | How It Works",
   "desc": "Inherited a house you do not want to keep or sell? How heirs and executors can donate it to a 501(c)(3) animal rescue, and what probate must do first.",
-  "updated": "2026-12-15",
+  "updated": "2026-12-18",
   "published": "",
   "h1": "Donate an inherited house instead of carrying it.",
   "tag": "",
   "faqs": 5,
-  "words": 918
+  "words": 939
  },
  {
   "slug": "donate-land-to-charity",

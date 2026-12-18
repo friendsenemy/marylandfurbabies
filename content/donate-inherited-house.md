@@ -7,7 +7,7 @@ intro: An inherited house keeps costing money while a family decides what to do 
 crumb: Inherited house
 parent: Donate real estate|/donate-real-estate/
 source_page: inherited
-updated: 2026-12-15
+updated: 2026-12-18
 ---
 
 ## The short answer
@@ -22,7 +22,7 @@ An inherited house can be donated to charity by whoever has legal authority over
 
 **The estate is closed and the house was deeded to the heirs.** Every heir on the new deed signs.
 
-**No estate was ever opened.** This is common. The deed still shows a parent or grandparent, and the family has simply kept paying the taxes. Someone has to be given authority first, usually by opening a probate estate or using the state's small-estate or affidavit-of-heirship procedure. We can tell you which applies after looking at the records.
+**No estate was ever opened.** This is common. The deed still shows a parent or grandparent, and the family has simply kept paying the taxes. Someone has to be given authority first, usually by opening a probate estate or using the state's small-estate or affidavit-of-heirship procedure. We can tell you which applies after looking at the records. Our post on [donating heirs' property without clear title](/blog/donate-heirs-property-without-clear-title/) lays out each path and when the cost is worth it.
 
 **The house is in a living trust.** The successor trustee signs, and probate is usually not needed at all. Who may claim a deduction depends on the kind of trust, as explained in [donating property that is held in a trust](/blog/can-you-donate-property-held-in-a-trust/).
 

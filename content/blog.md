@@ -11,7 +11,7 @@ updated: 2026-12-18
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 64 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 65 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
 
@@ -30,6 +30,10 @@ Tax deductions · 2026-12-18. Once a buyer has a binding contract, giving the pr
 ### [Can you donate heirs' property, or any property with no clear title, to charity?](/blog/donate-heirs-property-without-clear-title/)
 
 Inherited property · 2026-12-18. Heirs' property can be given to charity, but one heir can give only a share and the title must usually be cleared first. Here are the paths and the costs.
+
+### [Does donating a house to charity reduce estate tax or inheritance tax?](/blog/does-donating-a-house-reduce-estate-tax/)
+
+Tax deductions · 2026-12-18. A house given or left to charity escapes estate and inheritance tax. See who owes those taxes in 2026, which states charge them, and why family gifts differ.
 
 ### [Which deed is used to donate property to a charity: quitclaim, warranty or something else?](/blog/which-deed-is-used-to-donate-property/)
 

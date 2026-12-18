@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 3040
+  "words": 3085
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -130,6 +130,18 @@
   "tag": "Tax deductions",
   "faqs": 4,
   "words": 1864
+ },
+ {
+  "slug": "blog/does-donating-a-house-reduce-estate-tax",
+  "url": "https://marylandfurbabies.org/blog/does-donating-a-house-reduce-estate-tax/",
+  "title": "Does Donating a House Reduce Estate or Inheritance Tax?",
+  "desc": "A house given or left to charity escapes estate and inheritance tax. See who owes those taxes in 2026, which states charge them, and why family gifts differ.",
+  "updated": "2026-12-18",
+  "published": "2026-12-18",
+  "h1": "Does donating a house to charity reduce estate tax or inheritance tax?",
+  "tag": "Tax deductions",
+  "faqs": 4,
+  "words": 1667
  },
  {
   "slug": "blog/donate-a-condo-to-charity",
@@ -789,7 +801,7 @@
   "h1": "How to donate a house to charity.",
   "tag": "",
   "faqs": 5,
-  "words": 1088
+  "words": 1104
  },
  {
   "slug": "donate-inherited-house",

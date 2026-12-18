@@ -4,7 +4,7 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/real-estate-donation-tax-deduction/
-- Last reviewed: 2026-12-17
+- Last reviewed: 2026-12-18
 
 ## The short answer
 
@@ -46,7 +46,7 @@ This is a rough illustration, not tax advice. It assumes the property was held m
 
 ## Three mistakes that cost donors the deduction
 
-- **Selling first.** If you sell the property and donate the cash, you pay capital gains tax first. Our comparison of [donating appreciated property versus selling it first](https://marylandfurbabies.org/blog/donating-appreciated-property-vs-selling-it/) puts numbers on the difference. Worse, if a sale is already under contract when you give the property, the IRS can treat you as the seller.
+- **Selling first.** If you sell the property and donate the cash, you pay capital gains tax first. Our comparison of [donating appreciated property versus selling it first](https://marylandfurbabies.org/blog/donating-appreciated-property-vs-selling-it/) puts numbers on the difference. Worse, if a sale is already under contract when you give the property, the IRS can treat you as the seller. Our post on [donating property that is already under contract to sell](https://marylandfurbabies.org/blog/donate-property-under-contract-to-sell/) shows where that line falls.
 - **A late or unqualified appraisal.** Courts regularly deny six- and seven-figure deductions because the appraisal was dated wrong, missing required statements or done by someone without the right credentials.
 - **Taking the standard deduction.** A non-cash gift gives no federal benefit unless you itemize in the year of the gift or a carryforward year. Our post on [donating property when you take the standard deduction](https://marylandfurbabies.org/blog/real-estate-donation-if-you-take-the-standard-deduction/) shows when a gift is large enough to change that.
 

@@ -4,13 +4,17 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/blog/
-- Last reviewed: 2026-12-17
+- Last reviewed: 2026-12-18
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 60 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 61 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
+
+### [Can you donate property to charity when it is already under contract to sell?](https://marylandfurbabies.org/blog/donate-property-under-contract-to-sell/)
+
+Tax deductions · 2026-12-18. Once a buyer has a binding contract, giving the property to charity rarely saves the capital gains tax. See where the line is and what to do if you signed.
 
 ### [Which deed is used to donate property to a charity: quitclaim, warranty or something else?](https://marylandfurbabies.org/blog/which-deed-is-used-to-donate-property/)
 

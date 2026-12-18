@@ -4,7 +4,7 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/donate-real-estate/
-- Last reviewed: 2026-12-17
+- Last reviewed: 2026-12-18
 
 ## The short answer
 
@@ -61,7 +61,7 @@ We tell you quickly and plainly either way, so you can try another route.
 2. **We research the property.** We check ownership, liens, taxes owed and what the property is likely to sell for. This costs you nothing.
 3. **You get a straight answer.** We tell you whether we can accept the gift, what has to be cleared up first, and every cost involved, in writing, before you sign anything. When those terms go into a contract, our guide to [what a real estate donation agreement contains](https://marylandfurbabies.org/blog/what-is-in-a-real-estate-donation-agreement/) explains each clause.
 4. **You get your appraisal, if you want the deduction.** For real estate worth more than $5,000, the IRS requires a qualified appraisal that you arrange and pay for. The charity is not allowed to do this for you.
-5. **The deed is signed and recorded.** The transfer is handled through a title company or attorney in the state where the property sits. Our post on [which deed is used to donate property](https://marylandfurbabies.org/blog/which-deed-is-used-to-donate-property/) compares quitclaim and warranty deeds and what each one promises. Once the deed records, the property and its carrying costs are no longer yours.
+5. **The deed is signed and recorded.** The transfer is handled through a title company or attorney in the state where the property sits. Our post on [which deed is used to donate property](https://marylandfurbabies.org/blog/which-deed-is-used-to-donate-property/) compares quitclaim and warranty deeds and what each one promises. Once the deed records, the property and its carrying costs are no longer yours. If an agent will sign for the owner, see [when a power of attorney allows a gift of property](https://marylandfurbabies.org/blog/donate-property-using-a-power-of-attorney/).
 6. **We send your paperwork.** You receive a written acknowledgment of the gift, and we sign the donee section of IRS Form 8283.
 7. **We sell the property.** The net proceeds fund food, medicine, spay/neuter and emergency vet care.
 

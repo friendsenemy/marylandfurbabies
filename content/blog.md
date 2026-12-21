@@ -11,13 +11,17 @@ updated: 2026-12-21
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 69 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 70 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
 
 ### [Should you sell vacant land to a company that buys land, or donate it?](/blog/sell-vacant-land-or-donate-it/)
 
 Land · 2026-12-21. Cash land buyers pay fast but low. A donation pays nothing but can cut your tax bill. Here is how to compare the two, with a break-even rule and an example.
+
+### [Can you donate a house that is in foreclosure?](/blog/donate-a-house-in-foreclosure/)
+
+Deadlines · 2026-12-21. A house in foreclosure can be donated only if it has equity and the gift closes before the auction. See the timeline, a five-day rule and better options.
 
 ### [Does your spouse have to sign when you donate property that is in your name alone?](/blog/does-your-spouse-have-to-sign-to-donate-property/)
 

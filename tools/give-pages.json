@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 3280
+  "words": 3321
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -214,6 +214,18 @@
   "tag": "Houses",
   "faqs": 4,
   "words": 1629
+ },
+ {
+  "slug": "blog/donate-a-house-in-foreclosure",
+  "url": "https://marylandfurbabies.org/blog/donate-a-house-in-foreclosure/",
+  "title": "Can You Donate a House in Foreclosure? Timing Rules",
+  "desc": "A house in foreclosure can be donated only if it has equity and the gift closes before the auction. See the timeline, a five-day rule and better options.",
+  "updated": "2026-12-21",
+  "published": "2026-12-21",
+  "h1": "Can you donate a house that is in foreclosure?",
+  "tag": "Deadlines",
+  "faqs": 4,
+  "words": 1956
  },
  {
   "slug": "blog/donate-a-house-or-land-to-habitat-for-humanity",
@@ -849,7 +861,7 @@
   "h1": "How to donate a house to charity.",
   "tag": "",
   "faqs": 5,
-  "words": 1124
+  "words": 1148
  },
  {
   "slug": "donate-inherited-house",

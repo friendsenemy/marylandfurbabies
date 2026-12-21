@@ -47,7 +47,7 @@ For a wider comparison, including donor-advised funds and bargain sales, see [si
 
 ## What happens to the mortgage
 
-If the house has a mortgage, the charity either pays it off from the sale or declines the gift. For the donor, giving a mortgaged house is treated partly as a sale, which can create taxable gain. A house that owes close to what it is worth is usually not a workable donation. For that situation, see our post on [a deed in lieu of foreclosure compared with donating the house](https://marylandfurbabies.org/blog/deed-in-lieu-or-donate-the-house/).
+If the house has a mortgage, the charity either pays it off from the sale or declines the gift. When the lender has already started to foreclose, timing decides it, as our post on [donating a house that is in foreclosure](https://marylandfurbabies.org/blog/donate-a-house-in-foreclosure/) explains. For the donor, giving a mortgaged house is treated partly as a sale, which can create taxable gain. A house that owes close to what it is worth is usually not a workable donation. For that situation, see our post on [a deed in lieu of foreclosure compared with donating the house](https://marylandfurbabies.org/blog/deed-in-lieu-or-donate-the-house/).
 
 ## The deduction in brief
 

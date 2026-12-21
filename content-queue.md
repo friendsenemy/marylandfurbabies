@@ -81,7 +81,7 @@ The daily blog engine publishes the next 5 `todo` rows every weekday (P1 first, 
 | 68 | P2 | deed-in-lieu-or-donate-the-house | what happens when you give your house back to the bank | donate-house-to-charity | done |
 | 69 | P2 | does-your-spouse-have-to-sign-to-donate-property | donated property conjugal / spouse signature | donate-real-estate | done |
 | 70 | P2 | can-an-executor-donate-estate-property | can an executor donate a house to charity | donate-inherited-house | done |
-| 71 | P2 | donate-a-house-in-foreclosure | donate house in foreclosure | donate-house-to-charity | todo |
+| 71 | P2 | donate-a-house-in-foreclosure | donate house in foreclosure | donate-house-to-charity | done |
 | 72 | P2 | donate-mineral-rights-to-charity | donate mineral rights to charity | donate-land | todo |
 | 73 | P2 | real-estate-for-a-charitable-gift-annuity | charitable gift annuity funded with real estate | donate-real-estate | todo |
 | 74 | P2 | state-tax-breaks-for-donating-real-estate | state tax deduction for donating property | real-estate-donation-tax-deduction | todo |

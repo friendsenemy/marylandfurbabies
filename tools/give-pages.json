@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 3232
+  "words": 3280
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -46,6 +46,18 @@
   "tag": "How it works",
   "faqs": 4,
   "words": 2046
+ },
+ {
+  "slug": "blog/can-an-executor-donate-estate-property",
+  "url": "https://marylandfurbabies.org/blog/can-an-executor-donate-estate-property/",
+  "title": "Can an Executor Donate Estate Property to Charity?",
+  "desc": "An executor can deed a house to charity only when the will or the heirs allow it. See who must consent, who gets the tax deduction, and the nine-month rule.",
+  "updated": "2026-12-21",
+  "published": "2026-12-21",
+  "h1": "Can an executor donate a house or land from an estate to charity?",
+  "tag": "Inherited property",
+  "faqs": 4,
+  "words": 1991
  },
  {
   "slug": "blog/can-an-llc-or-s-corp-donate-real-estate",
@@ -844,12 +856,12 @@
   "url": "https://marylandfurbabies.org/donate-inherited-house/",
   "title": "Donate an Inherited House to Charity | How It Works",
   "desc": "Inherited a house you do not want to keep or sell? How heirs and executors can donate it to a 501(c)(3) animal rescue, and what probate must do first.",
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "published": "",
   "h1": "Donate an inherited house instead of carrying it.",
   "tag": "",
   "faqs": 5,
-  "words": 939
+  "words": 960
  },
  {
   "slug": "donate-land-to-charity",

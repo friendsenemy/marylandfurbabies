@@ -8,7 +8,7 @@
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 68 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 69 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
 
@@ -23,6 +23,10 @@ Paperwork · 2026-12-21. A house in one spouse's name may still need both signat
 ### [What happens when you give your house back to the bank, and is donating it a better option?](https://marylandfurbabies.org/blog/deed-in-lieu-or-donate-the-house/)
 
 Mortgages · 2026-12-21. Giving a house back to the bank is called a deed in lieu of foreclosure. See what happens next, the tax on forgiven debt, and when donating is the better road.
+
+### [Can an executor donate a house or land from an estate to charity?](https://marylandfurbabies.org/blog/can-an-executor-donate-estate-property/)
+
+Inherited property · 2026-12-21. An executor can deed a house to charity only when the will or the heirs allow it. See who must consent, who gets the tax deduction, and the nine-month rule.
 
 ### [Does donating a parent's house to charity trigger the Medicaid look-back penalty?](https://marylandfurbabies.org/blog/donating-a-parents-house-and-the-medicaid-look-back/)
 

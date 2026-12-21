@@ -4,7 +4,7 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/donate-inherited-house/
-- Last reviewed: 2026-12-18
+- Last reviewed: 2026-12-21
 
 ## The short answer
 
@@ -15,7 +15,7 @@ An inherited house can be donated to charity by whoever has legal authority over
 
 ## Who can sign
 
-**The estate is open.** The executor or personal representative named by the probate court signs the deed. The will or the court's order has to allow it, and in some states the court or the beneficiaries must approve a transfer that is not a sale.
+**The estate is open.** The executor or personal representative named by the probate court signs the deed. The will or the court's order has to allow it, and in some states the court or the beneficiaries must approve a transfer that is not a sale. Our post on [when an executor can donate estate property](https://marylandfurbabies.org/blog/can-an-executor-donate-estate-property/) explains whose consent is needed and who gets the deduction.
 
 **The estate is closed and the house was deeded to the heirs.** Every heir on the new deed signs.
 

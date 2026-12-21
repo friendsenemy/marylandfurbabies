@@ -11,13 +11,17 @@ updated: 2026-12-21
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 67 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 68 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
 
 ### [Should you sell vacant land to a company that buys land, or donate it?](/blog/sell-vacant-land-or-donate-it/)
 
 Land · 2026-12-21. Cash land buyers pay fast but low. A donation pays nothing but can cut your tax bill. Here is how to compare the two, with a break-even rule and an example.
+
+### [Does your spouse have to sign when you donate property that is in your name alone?](/blog/does-your-spouse-have-to-sign-to-donate-property/)
+
+Paperwork · 2026-12-21. A house in one spouse's name may still need both signatures to donate. See the homestead, community property and dower rules, with four state examples.
 
 ### [What happens when you give your house back to the bank, and is donating it a better option?](/blog/deed-in-lieu-or-donate-the-house/)
 

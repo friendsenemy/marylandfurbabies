@@ -77,7 +77,7 @@ The daily blog engine publishes the next 5 `todo` rows every weekday (P1 first, 
 | 64 | P1 | donate-property-using-a-power-of-attorney | donate property with power of attorney | donate-real-estate | done |
 | 65 | P1 | donate-heirs-property-without-clear-title | donate property with no clear title | donate-inherited-house | done |
 | 66 | P2 | does-donating-a-house-reduce-estate-tax | can you give away a house to avoid inheritance tax | donate-house-to-charity | done |
-| 67 | P2 | sell-vacant-land-or-donate-it | companies that buy vacant land vs donate | donate-land | todo |
+| 67 | P2 | sell-vacant-land-or-donate-it | companies that buy vacant land vs donate | donate-land | done |
 | 68 | P2 | deed-in-lieu-or-donate-the-house | what happens when you give your house back to the bank | donate-house-to-charity | todo |
 | 69 | P2 | does-your-spouse-have-to-sign-to-donate-property | donated property conjugal / spouse signature | donate-real-estate | todo |
 | 70 | P2 | can-an-executor-donate-estate-property | can an executor donate a house to charity | donate-inherited-house | todo |

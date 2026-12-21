@@ -6,14 +6,18 @@ eyebrow: Blog
 intro: Short, plain answers to the questions people ask before they give a house or land to charity. Written by a small animal rescue that accepts real estate in all 50 states.
 crumb: Blog
 source_page: blog
-updated: 2026-12-18
+updated: 2026-12-21
 ---
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 65 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 66 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
+
+### [Should you sell vacant land to a company that buys land, or donate it?](/blog/sell-vacant-land-or-donate-it/)
+
+Land · 2026-12-21. Cash land buyers pay fast but low. A donation pays nothing but can cut your tax bill. Here is how to compare the two, with a break-even rule and an example.
 
 ### [Does donating a parent's house to charity trigger the Medicaid look-back penalty?](/blog/donating-a-parents-house-and-the-medicaid-look-back/)
 

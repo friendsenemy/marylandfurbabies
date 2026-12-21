@@ -4,7 +4,7 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/donate-land/
-- Last reviewed: 2026-12-16
+- Last reviewed: 2026-12-21
 
 ## The short answer
 
@@ -42,7 +42,7 @@ If the numbers do not work, we say so quickly. Declining a parcel is never a com
 
 ## Why people donate land instead of selling it
 
-- **Low-value land is slow and costly to sell.** Agent commissions on a $6,000 lot are small, so few agents will list one, and a private sale can take years.
+- **Low-value land is slow and costly to sell.** Agent commissions on a $6,000 lot are small, so few agents will list one, and a private sale can take years. If a cash buyer has made an offer, our post on [selling vacant land to a land buyer versus donating it](https://marylandfurbabies.org/blog/sell-vacant-land-or-donate-it/) gives a break-even test.
 - **The carrying costs never stop.** Taxes and dues continue for as long as your name is on the deed.
 - **The deduction can be worth more than the sale.** For land held more than one year, the deduction is generally based on appraised fair market value, and you generally avoid capital gains tax on the appreciation.
 - **It settles an estate.** Heirs who each own a sliver of a parcel can give it together rather than fight over how to sell it.

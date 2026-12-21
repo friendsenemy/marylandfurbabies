@@ -4,12 +4,12 @@
   "url": "https://marylandfurbabies.org/blog/",
   "title": "Property Giving Blog | Maryland Fur Babies",
   "desc": "Plain answers about donating a house, land or other real estate to charity: deadlines, mortgages, appraisals, taxes and what charities really accept.",
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "published": "",
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 3085
+  "words": 3134
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -648,6 +648,18 @@
   "words": 1498
  },
  {
+  "slug": "blog/sell-vacant-land-or-donate-it",
+  "url": "https://marylandfurbabies.org/blog/sell-vacant-land-or-donate-it/",
+  "title": "Sell Vacant Land to a Land Buyer or Donate It?",
+  "desc": "Cash land buyers pay fast but low. A donation pays nothing but can cut your tax bill. Here is how to compare the two, with a break-even rule and an example.",
+  "updated": "2026-12-21",
+  "published": "2026-12-21",
+  "h1": "Should you sell vacant land to a company that buys land, or donate it?",
+  "tag": "Land",
+  "faqs": 4,
+  "words": 1743
+ },
+ {
   "slug": "blog/stepped-up-basis-and-donating-an-inherited-house",
   "url": "https://marylandfurbabies.org/blog/stepped-up-basis-and-donating-an-inherited-house/",
   "title": "Stepped-Up Basis and Donating an Inherited House",
@@ -832,12 +844,12 @@
   "url": "https://marylandfurbabies.org/donate-land/",
   "title": "Donate Land to Charity: Vacant Lots & Acreage",
   "desc": "Stop paying taxes on land you do not use. Donate a vacant lot, wooded acreage or farmland to Maryland Fur Babies, a 501(c)(3) animal rescue, in any state.",
-  "updated": "2026-12-16",
+  "updated": "2026-12-21",
   "published": "",
   "h1": "Donate land you no longer use. It can feed animals instead of a tax bill.",
   "tag": "",
   "faqs": 7,
-  "words": 1219
+  "words": 1245
  },
  {
   "slug": "donate-real-estate",

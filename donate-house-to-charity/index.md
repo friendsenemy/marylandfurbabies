@@ -4,7 +4,7 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/donate-house-to-charity/
-- Last reviewed: 2026-12-18
+- Last reviewed: 2026-12-21
 
 ## The short answer
 
@@ -47,7 +47,7 @@ For a wider comparison, including donor-advised funds and bargain sales, see [si
 
 ## What happens to the mortgage
 
-If the house has a mortgage, the charity either pays it off from the sale or declines the gift. For the donor, giving a mortgaged house is treated partly as a sale, which can create taxable gain. A house that owes close to what it is worth is usually not a workable donation.
+If the house has a mortgage, the charity either pays it off from the sale or declines the gift. For the donor, giving a mortgaged house is treated partly as a sale, which can create taxable gain. A house that owes close to what it is worth is usually not a workable donation. For that situation, see our post on [a deed in lieu of foreclosure compared with donating the house](https://marylandfurbabies.org/blog/deed-in-lieu-or-donate-the-house/).
 
 ## The deduction in brief
 

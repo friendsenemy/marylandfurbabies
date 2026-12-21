@@ -7,7 +7,7 @@ intro: Giving away a house is simpler than selling one, but only if you pick a c
 crumb: Donate a house
 parent: Donate real estate|/donate-real-estate/
 source_page: house
-updated: 2026-12-18
+updated: 2026-12-21
 ---
 
 ## The short answer
@@ -50,7 +50,7 @@ For a wider comparison, including donor-advised funds and bargain sales, see [si
 
 ## What happens to the mortgage
 
-If the house has a mortgage, the charity either pays it off from the sale or declines the gift. For the donor, giving a mortgaged house is treated partly as a sale, which can create taxable gain. A house that owes close to what it is worth is usually not a workable donation.
+If the house has a mortgage, the charity either pays it off from the sale or declines the gift. For the donor, giving a mortgaged house is treated partly as a sale, which can create taxable gain. A house that owes close to what it is worth is usually not a workable donation. For that situation, see our post on [a deed in lieu of foreclosure compared with donating the house](/blog/deed-in-lieu-or-donate-the-house/).
 
 ## The deduction in brief
 

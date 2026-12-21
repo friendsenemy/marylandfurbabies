@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 3134
+  "words": 3187
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -118,6 +118,18 @@
   "tag": "Land",
   "faqs": 4,
   "words": 2038
+ },
+ {
+  "slug": "blog/deed-in-lieu-or-donate-the-house",
+  "url": "https://marylandfurbabies.org/blog/deed-in-lieu-or-donate-the-house/",
+  "title": "Deed in Lieu or Donate the House? What Each Does",
+  "desc": "Giving a house back to the bank is called a deed in lieu of foreclosure. See what happens next, the tax on forgiven debt, and when donating is the better road.",
+  "updated": "2026-12-21",
+  "published": "2026-12-21",
+  "h1": "What happens when you give your house back to the bank, and is donating it a better option?",
+  "tag": "Mortgages",
+  "faqs": 4,
+  "words": 1798
  },
  {
   "slug": "blog/depreciation-recapture-when-donating-a-rental",
@@ -808,12 +820,12 @@
   "url": "https://marylandfurbabies.org/donate-house-to-charity/",
   "title": "Donate a House to Charity: How It Works in 2026",
   "desc": "How to donate a house to charity: who accepts houses, what Habitat, churches and fire departments actually do with them, the steps, and the tax deduction.",
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "published": "",
   "h1": "How to donate a house to charity.",
   "tag": "",
   "faqs": 5,
-  "words": 1104
+  "words": 1124
  },
  {
   "slug": "donate-inherited-house",

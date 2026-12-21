@@ -8,13 +8,17 @@
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 66 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 67 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
 
 ### [Should you sell vacant land to a company that buys land, or donate it?](https://marylandfurbabies.org/blog/sell-vacant-land-or-donate-it/)
 
 Land · 2026-12-21. Cash land buyers pay fast but low. A donation pays nothing but can cut your tax bill. Here is how to compare the two, with a break-even rule and an example.
+
+### [What happens when you give your house back to the bank, and is donating it a better option?](https://marylandfurbabies.org/blog/deed-in-lieu-or-donate-the-house/)
+
+Mortgages · 2026-12-21. Giving a house back to the bank is called a deed in lieu of foreclosure. See what happens next, the tax on forgiven debt, and when donating is the better road.
 
 ### [Does donating a parent's house to charity trigger the Medicaid look-back penalty?](https://marylandfurbabies.org/blog/donating-a-parents-house-and-the-medicaid-look-back/)
 

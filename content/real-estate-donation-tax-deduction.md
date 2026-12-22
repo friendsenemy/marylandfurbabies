@@ -7,7 +7,7 @@ intro: A gift of real estate can produce one of the largest deductions an indivi
 crumb: Tax deduction
 parent: Donate real estate|/donate-real-estate/
 source_page: tax
-updated: 2026-12-18
+updated: 2026-12-22
 ---
 
 ## The short answer
@@ -38,7 +38,7 @@ This is a rough illustration, not tax advice. It assumes the property was held m
 - **Five-year carryforward** for anything over the limit. Our post on [how the 30 percent limit and the five-year carryforward work](/blog/the-30-percent-limit-and-five-year-carryforward/) follows one gift across six returns and shows how a carryover can be lost.
 - **A 50 percent option.** You may elect to deduct your cost basis in place of fair market value, which raises the limit to 50 percent of adjusted gross income. That helps only when basis is close to value. The same limits apply when the property goes into a giving account, as explained in [donating real estate to a donor-advised fund](/blog/donate-real-estate-to-a-donor-advised-fund/).
 - **The 0.5 percent floor, new for 2026.** The first slice of your charitable giving each year, equal to 0.5 percent of adjusted gross income, is not deductible. Our post on [how the half-percent floor lands on a gift of real estate](/blog/the-half-percent-floor-and-a-real-estate-gift/) shows which gift it is taken from and when it is carried forward.
-- **The top-bracket cap, new for 2026.** For taxpayers in the 37 percent bracket, the tax benefit of itemized deductions is limited to 35 cents on the dollar.
+- **The top-bracket cap, new for 2026.** For taxpayers in the 37 percent bracket, the tax benefit of itemized deductions is limited to 35 cents on the dollar. All of these are federal limits, and your state return follows its own rules, set out in [state tax breaks for donating real estate](/blog/state-tax-breaks-for-donating-real-estate/).
 
 ## The paperwork
 

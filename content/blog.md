@@ -11,9 +11,13 @@ updated: 2026-12-22
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 72 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 73 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
+
+### [Is there a state tax deduction or credit for donating real estate?](/blog/state-tax-breaks-for-donating-real-estate/)
+
+Tax deductions · 2026-12-22. Your state may add a deduction or a credit when you donate real estate, or nothing at all. See the three patterns and how a credit cuts the federal one.
 
 ### [Can you fund a charitable gift annuity with real estate?](/blog/real-estate-for-a-charitable-gift-annuity/)
 

@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 3414
+  "words": 3461
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -730,6 +730,18 @@
   "tag": "Land",
   "faqs": 4,
   "words": 1743
+ },
+ {
+  "slug": "blog/state-tax-breaks-for-donating-real-estate",
+  "url": "https://marylandfurbabies.org/blog/state-tax-breaks-for-donating-real-estate/",
+  "title": "State Tax Breaks for Donating Real Estate, Explained",
+  "desc": "Your state may add a deduction or a credit when you donate real estate, or nothing at all. See the three patterns and how a credit cuts the federal one.",
+  "updated": "2026-12-22",
+  "published": "2026-12-22",
+  "h1": "Is there a state tax deduction or credit for donating real estate?",
+  "tag": "Tax deductions",
+  "faqs": 4,
+  "words": 1848
  },
  {
   "slug": "blog/stepped-up-basis-and-donating-an-inherited-house",
@@ -1876,11 +1888,11 @@
   "url": "https://marylandfurbabies.org/real-estate-donation-tax-deduction/",
   "title": "Real Estate Donation Tax Deduction: 2026 Rules",
   "desc": "How the tax deduction for donating a house or land works in 2026: fair market value, the 30% limit, the new 0.5% floor and appraisals. Free estimator.",
-  "updated": "2026-12-18",
+  "updated": "2026-12-22",
   "published": "",
   "h1": "The tax deduction for donating real estate, explained for 2026.",
   "tag": "",
   "faqs": 5,
-  "words": 1258
+  "words": 1284
  }
 ]

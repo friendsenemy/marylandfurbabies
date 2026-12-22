@@ -97,6 +97,7 @@ Maryland Fur Babies Inc is a 501(c)(3) animal rescue (EIN 83-4101673). Every pag
 
 ## Property giving blog
 
+- [State Tax Breaks for Donating Real Estate, Explained](https://marylandfurbabies.org/blog/state-tax-breaks-for-donating-real-estate/index.md): Your state may add a deduction or a credit when you donate real estate, or nothing at all. See the three patterns and how a credit cuts the federal one.
 - [Gift Annuity Funded With Real Estate: How It Works](https://marylandfurbabies.org/blog/real-estate-for-a-charitable-gift-annuity/index.md): A charitable gift annuity can be funded with a house or land, but many charities lower the rate or delay payments. See the tax math and the questions to ask.
 - [Can You Donate Mineral Rights to Charity? What Works](https://marylandfurbabies.org/blog/donate-mineral-rights-to-charity/index.md): Mineral rights can be given to charity, but the deduction depends on which interest you own and whether you give all of it. See the IRS rulings and options.
 - [Sell Vacant Land to a Land Buyer or Donate It?](https://marylandfurbabies.org/blog/sell-vacant-land-or-donate-it/index.md): Cash land buyers pay fast but low. A donation pays nothing but can cut your tax bill. Here is how to compare the two, with a break-even rule and an example.

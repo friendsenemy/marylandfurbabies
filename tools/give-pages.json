@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 3507
+  "words": 3559
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -684,6 +684,18 @@
   "words": 1946
  },
  {
+  "slug": "blog/land-bank-or-charity-for-a-vacant-city-lot",
+  "url": "https://marylandfurbabies.org/blog/land-bank-or-charity-for-a-vacant-city-lot/",
+  "title": "Land Bank or Charity for a Vacant City Lot?",
+  "desc": "A vacant city lot can go to a land bank, a charity or a neighbor. See what each one takes, how long it takes, and which route fits a lot with little value.",
+  "updated": "2026-12-22",
+  "published": "2026-12-22",
+  "h1": "Should you give a vacant city lot to a land bank or to a charity?",
+  "tag": "Land",
+  "faqs": 4,
+  "words": 1872
+ },
+ {
   "slug": "blog/penalties-for-overvaluing-donated-property",
   "url": "https://marylandfurbabies.org/blog/penalties-for-overvaluing-donated-property/",
   "title": "Penalties for Overvaluing Donated Property: 20% or 40%",
@@ -945,7 +957,7 @@
   "h1": "Donate land you no longer use. It can feed animals instead of a tax bill.",
   "tag": "",
   "faqs": 7,
-  "words": 1271
+  "words": 1292
  },
  {
   "slug": "donate-real-estate",

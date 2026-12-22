@@ -32,7 +32,7 @@ Land is simple to transfer and sometimes hard to sell. A transfer is also perman
 
 **Whether it can be built on.** Zoning, minimum lot size, wetlands, flood zones and steep slopes all affect this. Our post on [donating wetlands or land in a flood zone](/blog/donate-land-in-a-flood-zone-or-wetlands/) explains how those two labels differ and which maps to check. In rural areas without public sewer, a failed soil percolation test can mean no septic system and no house.
 
-**Taxes and dues owed.** Unpaid property taxes, tax-sale certificates and overdue association or road-maintenance dues come off the top when land sells. On a low-value lot they can exceed the price.
+**Taxes and dues owed.** Unpaid property taxes, tax-sale certificates and overdue association or road-maintenance dues come off the top when land sells. On a low-value lot they can exceed the price. For a city lot in that position, compare [a land bank with a charity for a vacant city lot](/blog/land-bank-or-charity-for-a-vacant-city-lot/).
 
 **Association rules.** Some lot-owner associations charge yearly dues whether or not anything is built. Those dues would become the charity's bill, so we weigh them against the likely sale price.
 

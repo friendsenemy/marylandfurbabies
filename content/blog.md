@@ -11,7 +11,7 @@ updated: 2026-12-22
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 74 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 75 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
 
@@ -26,6 +26,10 @@ Other ways to give · 2026-12-22. A charitable gift annuity can be funded with a
 ### [What is the penalty for overvaluing donated property?](/blog/penalties-for-overvaluing-donated-property/)
 
 Tax deductions · 2026-12-22. Claim too high a value for donated real estate and the IRS can add a 20 or 40 percent penalty on top of the tax. See the thresholds, the math and the defenses.
+
+### [Should you give a vacant city lot to a land bank or to a charity?](/blog/land-bank-or-charity-for-a-vacant-city-lot/)
+
+Land · 2026-12-22. A vacant city lot can go to a land bank, a charity or a neighbor. See what each one takes, how long it takes, and which route fits a lot with little value.
 
 ### [Can you donate mineral rights to charity, and is the gift tax deductible?](/blog/donate-mineral-rights-to-charity/)
 

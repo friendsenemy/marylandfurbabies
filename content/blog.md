@@ -6,14 +6,18 @@ eyebrow: Blog
 intro: Short, plain answers to the questions people ask before they give a house or land to charity. Written by a small animal rescue that accepts real estate in all 50 states.
 crumb: Blog
 source_page: blog
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 70 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 71 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
+
+### [Can you donate mineral rights to charity, and is the gift tax deductible?](/blog/donate-mineral-rights-to-charity/)
+
+Land · 2026-12-22. Mineral rights can be given to charity, but the deduction depends on which interest you own and whether you give all of it. See the IRS rulings and options.
 
 ### [Should you sell vacant land to a company that buys land, or donate it?](/blog/sell-vacant-land-or-donate-it/)
 

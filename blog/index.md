@@ -4,13 +4,17 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/blog/
-- Last reviewed: 2026-12-21
+- Last reviewed: 2026-12-22
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 70 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 71 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
+
+### [Can you donate mineral rights to charity, and is the gift tax deductible?](https://marylandfurbabies.org/blog/donate-mineral-rights-to-charity/)
+
+Land · 2026-12-22. Mineral rights can be given to charity, but the deduction depends on which interest you own and whether you give all of it. See the IRS rulings and options.
 
 ### [Should you sell vacant land to a company that buys land, or donate it?](https://marylandfurbabies.org/blog/sell-vacant-land-or-donate-it/)
 

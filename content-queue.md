@@ -83,7 +83,7 @@ The daily blog engine publishes the next 5 `todo` rows every weekday (P1 first, 
 | 70 | P2 | can-an-executor-donate-estate-property | can an executor donate a house to charity | donate-inherited-house | done |
 | 71 | P2 | donate-a-house-in-foreclosure | donate house in foreclosure | donate-house-to-charity | done |
 | 72 | P2 | donate-mineral-rights-to-charity | donate mineral rights to charity | donate-land | done |
-| 73 | P2 | real-estate-for-a-charitable-gift-annuity | charitable gift annuity funded with real estate | donate-real-estate | todo |
+| 73 | P2 | real-estate-for-a-charitable-gift-annuity | charitable gift annuity funded with real estate | donate-real-estate | done |
 | 74 | P2 | state-tax-breaks-for-donating-real-estate | state tax deduction for donating property | real-estate-donation-tax-deduction | todo |
 | 75 | P2 | penalties-for-overvaluing-donated-property | penalty for overvaluing donated property | real-estate-donation-tax-deduction | todo |
 | 76 | P2 | land-bank-or-charity-for-a-vacant-city-lot | give vacant lot to land bank | donate-land | todo |

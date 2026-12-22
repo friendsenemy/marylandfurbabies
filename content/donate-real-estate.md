@@ -6,7 +6,7 @@ eyebrow: Donate real estate
 intro: Maryland Fur Babies accepts gifts of houses, land and commercial property in any U.S. state. We sell the property and the net proceeds pay for food, vet care and spay/neuter surgeries for stray and abandoned animals.
 crumb: Donate real estate
 source_page: re-pillar
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 ## The short answer
@@ -96,7 +96,7 @@ We would rather you make the right decision than give us a property you will reg
 
 - **If you need the money**, sell the property. A donation gives you a deduction, not cash.
 - **If you do not itemize deductions**, a real estate gift may give you little or no tax benefit. The new deduction for non-itemizers covers cash gifts only.
-- **If the property is worth a great deal and you want income from it**, ask an estate attorney about a charitable remainder trust, which we do not offer. Our plain explanation of [how real estate works inside a charitable remainder trust](/blog/real-estate-and-charitable-remainder-trusts/) covers the rules and the traps.
+- **If the property is worth a great deal and you want income from it**, ask an estate attorney about a charitable remainder trust, which we do not offer. Our plain explanation of [how real estate works inside a charitable remainder trust](/blog/real-estate-and-charitable-remainder-trusts/) covers the rules and the traps. A simpler contract some large charities offer is covered in [how a charitable gift annuity funded with real estate works](/blog/real-estate-for-a-charitable-gift-annuity/), and we do not issue those either.
 - **If you want to support several charities over time**, a donor-advised fund may fit better. Our [comparison of the ways to donate real estate](/donate-real-estate/options/) walks through each route.
 
 ## Who you are giving to

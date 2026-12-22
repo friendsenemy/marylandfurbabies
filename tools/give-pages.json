@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 3367
+  "words": 3414
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -708,6 +708,18 @@
   "words": 1498
  },
  {
+  "slug": "blog/real-estate-for-a-charitable-gift-annuity",
+  "url": "https://marylandfurbabies.org/blog/real-estate-for-a-charitable-gift-annuity/",
+  "title": "Gift Annuity Funded With Real Estate: How It Works",
+  "desc": "A charitable gift annuity can be funded with a house or land, but many charities lower the rate or delay payments. See the tax math and the questions to ask.",
+  "updated": "2026-12-22",
+  "published": "2026-12-22",
+  "h1": "Can you fund a charitable gift annuity with real estate?",
+  "tag": "Other ways to give",
+  "faqs": 4,
+  "words": 1854
+ },
+ {
   "slug": "blog/sell-vacant-land-or-donate-it",
   "url": "https://marylandfurbabies.org/blog/sell-vacant-land-or-donate-it/",
   "title": "Sell Vacant Land to a Land Buyer or Donate It?",
@@ -916,12 +928,12 @@
   "url": "https://marylandfurbabies.org/donate-real-estate/",
   "title": "Donate Real Estate to Charity | Help Rescue Animals",
   "desc": "Donate a house, land or commercial property to Maryland Fur Babies, a 501(c)(3) animal rescue. Any U.S. state, title problems considered. Here is how it works.",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "published": "",
   "h1": "Donate real estate and turn it into care for rescued animals.",
   "tag": "",
   "faqs": 8,
-  "words": 2491
+  "words": 2520
  },
  {
   "slug": "donate-real-estate/alabama",

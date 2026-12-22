@@ -8,9 +8,13 @@
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 71 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 72 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
+
+### [Can you fund a charitable gift annuity with real estate?](https://marylandfurbabies.org/blog/real-estate-for-a-charitable-gift-annuity/)
+
+Other ways to give · 2026-12-22. A charitable gift annuity can be funded with a house or land, but many charities lower the rate or delay payments. See the tax math and the questions to ask.
 
 ### [Can you donate mineral rights to charity, and is the gift tax deductible?](https://marylandfurbabies.org/blog/donate-mineral-rights-to-charity/)
 

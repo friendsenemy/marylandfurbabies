@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 3461
+  "words": 3507
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -682,6 +682,18 @@
   "tag": "Tax deductions",
   "faqs": 4,
   "words": 1946
+ },
+ {
+  "slug": "blog/penalties-for-overvaluing-donated-property",
+  "url": "https://marylandfurbabies.org/blog/penalties-for-overvaluing-donated-property/",
+  "title": "Penalties for Overvaluing Donated Property: 20% or 40%",
+  "desc": "Claim too high a value for donated real estate and the IRS can add a 20 or 40 percent penalty on top of the tax. See the thresholds, the math and the defenses.",
+  "updated": "2026-12-22",
+  "published": "2026-12-22",
+  "h1": "What is the penalty for overvaluing donated property?",
+  "tag": "Tax deductions",
+  "faqs": 4,
+  "words": 1994
  },
  {
   "slug": "blog/real-estate-and-charitable-remainder-trusts",
@@ -1893,6 +1905,6 @@
   "h1": "The tax deduction for donating real estate, explained for 2026.",
   "tag": "",
   "faqs": 5,
-  "words": 1284
+  "words": 1308
  }
 ]

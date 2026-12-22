@@ -8,7 +8,7 @@
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 73 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 74 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
 
@@ -19,6 +19,10 @@ Tax deductions · 2026-12-22. Your state may add a deduction or a credit when yo
 ### [Can you fund a charitable gift annuity with real estate?](https://marylandfurbabies.org/blog/real-estate-for-a-charitable-gift-annuity/)
 
 Other ways to give · 2026-12-22. A charitable gift annuity can be funded with a house or land, but many charities lower the rate or delay payments. See the tax math and the questions to ask.
+
+### [What is the penalty for overvaluing donated property?](https://marylandfurbabies.org/blog/penalties-for-overvaluing-donated-property/)
+
+Tax deductions · 2026-12-22. Claim too high a value for donated real estate and the IRS can add a 20 or 40 percent penalty on top of the tax. See the thresholds, the math and the defenses.
 
 ### [Can you donate mineral rights to charity, and is the gift tax deductible?](https://marylandfurbabies.org/blog/donate-mineral-rights-to-charity/)
 

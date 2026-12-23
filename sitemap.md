@@ -97,6 +97,7 @@ Maryland Fur Babies Inc is a 501(c)(3) animal rescue (EIN 83-4101673). Every pag
 
 ## Property giving blog
 
+- [What Does an Appraisal for Donated Property Cost?](https://marylandfurbabies.org/blog/what-a-donation-appraisal-costs/index.md): Price guides put appraisals from a few hundred dollars for a house to several thousand for land or commercial property. See the IRS fee rules and the math.
 - [Records to Keep After Donating Real Estate, and How Long](https://marylandfurbabies.org/blog/records-to-keep-after-donating-real-estate/index.md): The deed, the charity's letter, the appraisal, Form 8283 and your cost records all need a home after a property gift. See what to keep and for how many years.
 - [Can You Donate Part of Your Land and Keep the Rest?](https://marylandfurbabies.org/blog/donate-part-of-your-land-and-keep-the-rest/index.md): You can give away a piece of a larger parcel, but it has to be legally split first and valued by itself. See the steps, the tax rule and a worked example.
 - [Can You Donate Real Estate Anonymously? What Shows](https://marylandfurbabies.org/blog/can-you-donate-real-estate-anonymously/index.md): A property gift can stay out of newsletters and donor lists, but the deed is a public record. See which documents name you, who can read them and what helps.

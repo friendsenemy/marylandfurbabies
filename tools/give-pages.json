@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 3700
+  "words": 3748
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -862,6 +862,18 @@
   "tag": "Paperwork",
   "faqs": 4,
   "words": 1854
+ },
+ {
+  "slug": "blog/what-a-donation-appraisal-costs",
+  "url": "https://marylandfurbabies.org/blog/what-a-donation-appraisal-costs/",
+  "title": "What Does an Appraisal for Donated Property Cost?",
+  "desc": "Price guides put appraisals from a few hundred dollars for a house to several thousand for land or commercial property. See the IRS fee rules and the math.",
+  "updated": "2026-12-23",
+  "published": "2026-12-23",
+  "h1": "What does an appraisal for donated real estate cost, and is the fee worth paying?",
+  "tag": "Tax deductions",
+  "faqs": 4,
+  "words": 1777
  },
  {
   "slug": "blog/what-a-property-donation-letter-must-say",
@@ -1953,6 +1965,6 @@
   "h1": "The tax deduction for donating real estate, explained for 2026.",
   "tag": "",
   "faqs": 5,
-  "words": 1339
+  "words": 1362
  }
 ]

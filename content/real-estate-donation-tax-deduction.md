@@ -70,7 +70,7 @@ Generally its appraised fair market value if you owned it more than a year, used
 
 ### Do I need an appraisal to donate real estate?
 
-Yes, if you are claiming a deduction of more than $5,000, which covers nearly all real estate. You hire and pay the appraiser. The charity cannot do it for you.
+Yes, if you are claiming a deduction of more than $5,000, which covers nearly all real estate. You hire and pay the appraiser. The charity cannot do it for you. Typical fees, and a test of whether the fee is worth paying, are in [what an appraisal for donated property costs](/blog/what-a-donation-appraisal-costs/).
 
 ### Can I deduct donated land the same way as a house?
 

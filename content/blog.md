@@ -11,9 +11,13 @@ updated: 2026-12-23
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 78 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 79 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
+
+### [What does an appraisal for donated real estate cost, and is the fee worth paying?](/blog/what-a-donation-appraisal-costs/)
+
+Tax deductions · 2026-12-23. Price guides put appraisals from a few hundred dollars for a house to several thousand for land or commercial property. See the IRS fee rules and the math.
 
 ### [What records should you keep after donating real estate, and for how long?](/blog/records-to-keep-after-donating-real-estate/)
 

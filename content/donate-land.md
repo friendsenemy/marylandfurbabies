@@ -6,7 +6,7 @@ eyebrow: Donate land
 intro: A vacant lot costs money every year in taxes, association dues and mowing notices. Given to Maryland Fur Babies, the same lot becomes food and vet care for stray and abandoned animals, and may give you a tax deduction.
 crumb: Donate land
 source_page: land
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 ## The short answer
@@ -22,7 +22,7 @@ Vacant land can be donated to a 501(c)(3) charity the same way a house can: the 
 - **Wooded or recreational parcels**, including hunting land. When the trees have value, see [how a gift of timberland is valued and taxed](/blog/donate-timberland-to-charity/).
 - **Farmland and pasture**, leased or idle.
 - **Commercial or road-frontage lots.**
-- **Odd leftovers**: strips, corner pieces and parcels cut off when a road went through.
+- **Odd leftovers**: strips, corner pieces and parcels cut off when a road went through. If the land you would give is only a piece of a larger tract, see [how to donate part of your land and keep the rest](/blog/donate-part-of-your-land-and-keep-the-rest/).
 
 ## What decides whether land can be donated
 

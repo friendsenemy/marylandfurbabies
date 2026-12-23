@@ -11,13 +11,17 @@ updated: 2026-12-23
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 77 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 78 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
 
 ### [What records should you keep after donating real estate, and for how long?](/blog/records-to-keep-after-donating-real-estate/)
 
 Paperwork · 2026-12-23. The deed, the charity's letter, the appraisal, Form 8283 and your cost records all need a home after a property gift. See what to keep and for how many years.
+
+### [Can you donate part of your land to charity and keep the rest?](/blog/donate-part-of-your-land-and-keep-the-rest/)
+
+Land · 2026-12-23. You can give away a piece of a larger parcel, but it has to be legally split first and valued by itself. See the steps, the tax rule and a worked example.
 
 ### [Can you donate real estate to a charity anonymously?](/blog/can-you-donate-real-estate-anonymously/)
 

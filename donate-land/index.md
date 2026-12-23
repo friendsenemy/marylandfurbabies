@@ -4,7 +4,7 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/donate-land/
-- Last reviewed: 2026-12-22
+- Last reviewed: 2026-12-23
 
 ## The short answer
 
@@ -20,7 +20,7 @@ Vacant land can be donated to a 501(c)(3) charity the same way a house can: the 
 - **Wooded or recreational parcels**, including hunting land. When the trees have value, see [how a gift of timberland is valued and taxed](https://marylandfurbabies.org/blog/donate-timberland-to-charity/).
 - **Farmland and pasture**, leased or idle.
 - **Commercial or road-frontage lots.**
-- **Odd leftovers**: strips, corner pieces and parcels cut off when a road went through.
+- **Odd leftovers**: strips, corner pieces and parcels cut off when a road went through. If the land you would give is only a piece of a larger tract, see [how to donate part of your land and keep the rest](https://marylandfurbabies.org/blog/donate-part-of-your-land-and-keep-the-rest/).
 
 ## What decides whether land can be donated
 

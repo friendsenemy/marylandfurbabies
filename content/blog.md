@@ -11,9 +11,13 @@ updated: 2026-12-23
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 79 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 80 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
+
+### [What is a gift acceptance policy, and what does it mean for a donation of land or a house?](/blog/what-is-a-gift-acceptance-policy/)
+
+What charities accept · 2026-12-23. A gift acceptance policy is a charity's written rules for taking land or a house. See what it covers, the IRS form that asks about it and how to read one.
 
 ### [What does an appraisal for donated real estate cost, and is the fee worth paying?](/blog/what-a-donation-appraisal-costs/)
 

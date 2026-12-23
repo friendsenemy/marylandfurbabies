@@ -91,7 +91,7 @@ The daily blog engine publishes the next 5 `todo` rows every weekday (P1 first, 
 | 78 | P2 | records-to-keep-after-donating-real-estate | donation of property requirements / records | real-estate-donation-tax-deduction | done |
 | 79 | P2 | donate-part-of-your-land-and-keep-the-rest | donate part of my land | donate-land | done |
 | 80 | P2 | what-a-donation-appraisal-costs | cost of appraisal for donated property | real-estate-donation-tax-deduction | done |
-| 81 | P2 | what-is-a-gift-acceptance-policy | land donation policy | donate-real-estate | todo |
+| 81 | P2 | what-is-a-gift-acceptance-policy | land donation policy | donate-real-estate | done |
 | 82 | P2 | donate-property-or-do-a-1031-exchange | 1031 exchange or donate rental property | donate-rental-property | todo |
 | 83 | P2 | real-estate-donations-and-the-net-investment-income-tax | donate property net investment income tax | real-estate-donation-tax-deduction | todo |
 | 84 | P2 | donating-property-you-owned-less-than-a-year | donate property owned less than one year | real-estate-donation-tax-deduction | todo |

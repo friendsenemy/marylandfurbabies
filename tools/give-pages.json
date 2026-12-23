@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 3748
+  "words": 3804
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -900,6 +900,18 @@
   "words": 942
  },
  {
+  "slug": "blog/what-is-a-gift-acceptance-policy",
+  "url": "https://marylandfurbabies.org/blog/what-is-a-gift-acceptance-policy/",
+  "title": "What Is a Gift Acceptance Policy for Donated Land?",
+  "desc": "A gift acceptance policy is a charity's written rules for taking land or a house. See what it covers, the IRS form that asks about it and how to read one.",
+  "updated": "2026-12-23",
+  "published": "2026-12-23",
+  "h1": "What is a gift acceptance policy, and what does it mean for a donation of land or a house?",
+  "tag": "What charities accept",
+  "faqs": 4,
+  "words": 1812
+ },
+ {
   "slug": "blog/what-is-in-a-real-estate-donation-agreement",
   "url": "https://marylandfurbabies.org/blog/what-is-in-a-real-estate-donation-agreement/",
   "title": "What Is in a Real Estate Donation Agreement?",
@@ -1017,7 +1029,7 @@
   "h1": "Donate real estate and turn it into care for rescued animals.",
   "tag": "",
   "faqs": 8,
-  "words": 2547
+  "words": 2580
  },
  {
   "slug": "donate-real-estate/alabama",

@@ -4,13 +4,17 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/blog/
-- Last reviewed: 2026-12-22
+- Last reviewed: 2026-12-23
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 75 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 76 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
+
+### [Can you donate real estate to a charity anonymously?](https://marylandfurbabies.org/blog/can-you-donate-real-estate-anonymously/)
+
+How it works · 2026-12-23. A property gift can stay out of newsletters and donor lists, but the deed is a public record. See which documents name you, who can read them and what helps.
 
 ### [Is there a state tax deduction or credit for donating real estate?](https://marylandfurbabies.org/blog/state-tax-breaks-for-donating-real-estate/)
 

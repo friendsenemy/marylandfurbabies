@@ -6,14 +6,18 @@ eyebrow: Blog
 intro: Short, plain answers to the questions people ask before they give a house or land to charity. Written by a small animal rescue that accepts real estate in all 50 states.
 crumb: Blog
 source_page: blog
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 75 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 76 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
+
+### [Can you donate real estate to a charity anonymously?](/blog/can-you-donate-real-estate-anonymously/)
+
+How it works · 2026-12-23. A property gift can stay out of newsletters and donor lists, but the deed is a public record. See which documents name you, who can read them and what helps.
 
 ### [Is there a state tax deduction or credit for donating real estate?](/blog/state-tax-breaks-for-donating-real-estate/)
 

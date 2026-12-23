@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 3604
+  "words": 3651
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -754,6 +754,18 @@
   "tag": "Other ways to give",
   "faqs": 4,
   "words": 1854
+ },
+ {
+  "slug": "blog/records-to-keep-after-donating-real-estate",
+  "url": "https://marylandfurbabies.org/blog/records-to-keep-after-donating-real-estate/",
+  "title": "Records to Keep After Donating Real Estate, and How Long",
+  "desc": "The deed, the charity's letter, the appraisal, Form 8283 and your cost records all need a home after a property gift. See what to keep and for how many years.",
+  "updated": "2026-12-23",
+  "published": "2026-12-23",
+  "h1": "What records should you keep after donating real estate, and for how long?",
+  "tag": "Paperwork",
+  "faqs": 4,
+  "words": 1908
  },
  {
   "slug": "blog/sell-vacant-land-or-donate-it",
@@ -1924,11 +1936,11 @@
   "url": "https://marylandfurbabies.org/real-estate-donation-tax-deduction/",
   "title": "Real Estate Donation Tax Deduction: 2026 Rules",
   "desc": "How the tax deduction for donating a house or land works in 2026: fair market value, the 30% limit, the new 0.5% floor and appraisals. Free estimator.",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "published": "",
   "h1": "The tax deduction for donating real estate, explained for 2026.",
   "tag": "",
   "faqs": 5,
-  "words": 1308
+  "words": 1339
  }
 ]

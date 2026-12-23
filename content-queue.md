@@ -88,7 +88,7 @@ The daily blog engine publishes the next 5 `todo` rows every weekday (P1 first, 
 | 75 | P2 | penalties-for-overvaluing-donated-property | penalty for overvaluing donated property | real-estate-donation-tax-deduction | done |
 | 76 | P2 | land-bank-or-charity-for-a-vacant-city-lot | give vacant lot to land bank | donate-land | done |
 | 77 | P2 | can-you-donate-real-estate-anonymously | donate property anonymously | donate-real-estate | done |
-| 78 | P2 | records-to-keep-after-donating-real-estate | donation of property requirements / records | real-estate-donation-tax-deduction | todo |
+| 78 | P2 | records-to-keep-after-donating-real-estate | donation of property requirements / records | real-estate-donation-tax-deduction | done |
 | 79 | P2 | donate-part-of-your-land-and-keep-the-rest | donate part of my land | donate-land | todo |
 | 80 | P2 | what-a-donation-appraisal-costs | cost of appraisal for donated property | real-estate-donation-tax-deduction | todo |
 | 81 | P2 | what-is-a-gift-acceptance-policy | land donation policy | donate-real-estate | todo |

@@ -7,7 +7,7 @@ intro: A rental you have owned for years is usually worth far more than its depr
 crumb: Rental property
 parent: Donate real estate|/donate-real-estate/
 source_page: rental
-updated: 2026-12-16
+updated: 2026-12-24
 ---
 
 ## The short answer
@@ -69,7 +69,7 @@ Nothing changes for them on the day of the gift. Their lease continues with the 
 
 ### Is a 1031 exchange better?
 
-An exchange defers tax but keeps you a landlord. A donation ends your involvement and supports a cause. Some owners sell part of a portfolio, exchange part and give part.
+An exchange defers tax but keeps you a landlord. A donation ends your involvement and supports a cause. Some owners sell part of a portfolio, exchange part and give part. Our post on [choosing between a 1031 exchange and donating a rental](/blog/donate-property-or-do-a-1031-exchange/) compares the deadlines and the numbers.
 
 ### Can my LLC donate the property?
 

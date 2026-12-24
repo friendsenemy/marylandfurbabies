@@ -6,14 +6,18 @@ eyebrow: Blog
 intro: Short, plain answers to the questions people ask before they give a house or land to charity. Written by a small animal rescue that accepts real estate in all 50 states.
 crumb: Blog
 source_page: blog
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 80 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 81 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
+
+### [Should you do a 1031 exchange or donate the rental property to charity?](/blog/donate-property-or-do-a-1031-exchange/)
+
+Tax deductions · 2026-12-24. A 1031 exchange postpones the tax on a rental and keeps you a landlord. A gift to charity ends both. Compare the deadlines, the numbers and who each one suits.
 
 ### [What is a gift acceptance policy, and what does it mean for a donation of land or a house?](/blog/what-is-a-gift-acceptance-policy/)
 

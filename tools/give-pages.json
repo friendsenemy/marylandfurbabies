@@ -4,12 +4,12 @@
   "url": "https://marylandfurbabies.org/blog/",
   "title": "Property Giving Blog | Maryland Fur Babies",
   "desc": "Plain answers about donating a house, land or other real estate to charity: deadlines, mortgages, appraisals, taxes and what charities really accept.",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "published": "",
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 3804
+  "words": 3852
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -454,6 +454,18 @@
   "tag": "Other ways to give",
   "faqs": 4,
   "words": 1651
+ },
+ {
+  "slug": "blog/donate-property-or-do-a-1031-exchange",
+  "url": "https://marylandfurbabies.org/blog/donate-property-or-do-a-1031-exchange/",
+  "title": "1031 Exchange or Donate a Rental? How to Choose",
+  "desc": "A 1031 exchange postpones the tax on a rental and keeps you a landlord. A gift to charity ends both. Compare the deadlines, the numbers and who each one suits.",
+  "updated": "2026-12-24",
+  "published": "2026-12-24",
+  "h1": "Should you do a 1031 exchange or donate the rental property to charity?",
+  "tag": "Tax deductions",
+  "faqs": 4,
+  "words": 1793
  },
  {
   "slug": "blog/donate-property-private-foundation-vs-public-charity",
@@ -1948,12 +1960,12 @@
   "url": "https://marylandfurbabies.org/donate-rental-property/",
   "title": "Donate a Rental Property to Charity | Tax Guide",
   "desc": "Tired of being a landlord? Donating a rental property to a 501(c)(3) can avoid capital gains and depreciation recapture. See how it works, tenants included.",
-  "updated": "2026-12-16",
+  "updated": "2026-12-24",
   "published": "",
   "h1": "Done being a landlord? Donate the rental.",
   "tag": "",
   "faqs": 5,
-  "words": 798
+  "words": 817
  },
  {
   "slug": "real-estate-donation-statistics",

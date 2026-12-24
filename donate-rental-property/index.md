@@ -4,7 +4,7 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/donate-rental-property/
-- Last reviewed: 2026-12-16
+- Last reviewed: 2026-12-24
 
 ## The short answer
 
@@ -66,7 +66,7 @@ Nothing changes for them on the day of the gift. Their lease continues with the 
 
 ### Is a 1031 exchange better?
 
-An exchange defers tax but keeps you a landlord. A donation ends your involvement and supports a cause. Some owners sell part of a portfolio, exchange part and give part.
+An exchange defers tax but keeps you a landlord. A donation ends your involvement and supports a cause. Some owners sell part of a portfolio, exchange part and give part. Our post on [choosing between a 1031 exchange and donating a rental](https://marylandfurbabies.org/blog/donate-property-or-do-a-1031-exchange/) compares the deadlines and the numbers.
 
 ### Can my LLC donate the property?
 

@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 3852
+  "words": 3899
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -766,6 +766,18 @@
   "tag": "Tax deductions",
   "faqs": 4,
   "words": 1498
+ },
+ {
+  "slug": "blog/real-estate-donations-and-the-net-investment-income-tax",
+  "url": "https://marylandfurbabies.org/blog/real-estate-donations-and-the-net-investment-income-tax/",
+  "title": "Does Donating Property Avoid the 3.8% Investment Tax?",
+  "desc": "Selling land or a rental can trigger the 3.8% net investment income tax. A gift to charity avoids it, but the deduction itself does not reduce it. See the math.",
+  "updated": "2026-12-24",
+  "published": "2026-12-24",
+  "h1": "Does donating real estate avoid the 3.8 percent net investment income tax?",
+  "tag": "Tax deductions",
+  "faqs": 4,
+  "words": 1608
  },
  {
   "slug": "blog/real-estate-for-a-charitable-gift-annuity",
@@ -1984,11 +1996,11 @@
   "url": "https://marylandfurbabies.org/real-estate-donation-tax-deduction/",
   "title": "Real Estate Donation Tax Deduction: 2026 Rules",
   "desc": "How the tax deduction for donating a house or land works in 2026: fair market value, the 30% limit, the new 0.5% floor and appraisals. Free estimator.",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "published": "",
   "h1": "The tax deduction for donating real estate, explained for 2026.",
   "tag": "",
   "faqs": 5,
-  "words": 1362
+  "words": 1388
  }
 ]

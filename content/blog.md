@@ -11,9 +11,13 @@ updated: 2026-12-24
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 81 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 82 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
+
+### [Does donating real estate avoid the 3.8 percent net investment income tax?](/blog/real-estate-donations-and-the-net-investment-income-tax/)
+
+Tax deductions · 2026-12-24. Selling land or a rental can trigger the 3.8% net investment income tax. A gift to charity avoids it, but the deduction itself does not reduce it. See the math.
 
 ### [Should you do a 1031 exchange or donate the rental property to charity?](/blog/donate-property-or-do-a-1031-exchange/)
 

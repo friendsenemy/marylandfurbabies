@@ -97,6 +97,7 @@ Maryland Fur Babies Inc is a 501(c)(3) animal rescue (EIN 83-4101673). Every pag
 
 ## Property giving blog
 
+- [Does Donating Property Avoid the 3.8% Investment Tax?](https://marylandfurbabies.org/blog/real-estate-donations-and-the-net-investment-income-tax/index.md): Selling land or a rental can trigger the 3.8% net investment income tax. A gift to charity avoids it, but the deduction itself does not reduce it. See the math.
 - [1031 Exchange or Donate a Rental? How to Choose](https://marylandfurbabies.org/blog/donate-property-or-do-a-1031-exchange/index.md): A 1031 exchange postpones the tax on a rental and keeps you a landlord. A gift to charity ends both. Compare the deadlines, the numbers and who each one suits.
 - [What Is a Gift Acceptance Policy for Donated Land?](https://marylandfurbabies.org/blog/what-is-a-gift-acceptance-policy/index.md): A gift acceptance policy is a charity's written rules for taking land or a house. See what it covers, the IRS form that asks about it and how to read one.
 - [What Does an Appraisal for Donated Property Cost?](https://marylandfurbabies.org/blog/what-a-donation-appraisal-costs/index.md): Price guides put appraisals from a few hundred dollars for a house to several thousand for land or commercial property. See the IRS fee rules and the math.

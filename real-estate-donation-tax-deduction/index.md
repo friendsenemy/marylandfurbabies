@@ -4,7 +4,7 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/real-estate-donation-tax-deduction/
-- Last reviewed: 2026-12-23
+- Last reviewed: 2026-12-24
 
 ## The short answer
 
@@ -14,7 +14,7 @@ When you donate real estate you have owned for more than one year to a 501(c)(3)
 
 An interactive estimator is on the web page: https://marylandfurbabies.org/real-estate-donation-tax-deduction/
 
-This is a rough illustration, not tax advice. It assumes the property was held more than one year, has no mortgage, and that you itemize. It leaves out state taxes, other gifts, the 3.8 percent net investment income tax and the limit on itemized deductions for top-bracket taxpayers.
+This is a rough illustration, not tax advice. It assumes the property was held more than one year, has no mortgage, and that you itemize. It leaves out state taxes, other gifts, the 3.8 percent net investment income tax and the limit on itemized deductions for top-bracket taxpayers. How that 3.8 percent tax meets a gift is covered in our post on [whether donating real estate avoids the net investment income tax](https://marylandfurbabies.org/blog/real-estate-donations-and-the-net-investment-income-tax/).
 
 ## How the amount is figured
 

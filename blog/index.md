@@ -8,7 +8,7 @@
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 84 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 85 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
 
@@ -27,6 +27,10 @@ Tax deductions · 2026-12-24. Give real estate you have held one year or less an
 ### [Should you do a 1031 exchange or donate the rental property to charity?](https://marylandfurbabies.org/blog/donate-property-or-do-a-1031-exchange/)
 
 Tax deductions · 2026-12-24. A 1031 exchange postpones the tax on a rental and keeps you a landlord. A gift to charity ends both. Compare the deadlines, the numbers and who each one suits.
+
+### [Can you donate a house that a relative is living in?](https://marylandfurbabies.org/blog/donate-a-house-a-relative-is-living-in/)
+
+Houses · 2026-12-24. You can give a house to charity while a family member lives there, but a promise that they can stay may cost you the deduction. Four plans, compared honestly.
 
 ### [What is a gift acceptance policy, and what does it mean for a donation of land or a house?](https://marylandfurbabies.org/blog/what-is-a-gift-acceptance-policy/)
 

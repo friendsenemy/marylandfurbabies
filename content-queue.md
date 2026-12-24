@@ -96,7 +96,7 @@ The daily blog engine publishes the next 5 `todo` rows every weekday (P1 first, 
 | 83 | P2 | real-estate-donations-and-the-net-investment-income-tax | donate property net investment income tax | real-estate-donation-tax-deduction | done |
 | 84 | P2 | donating-property-you-owned-less-than-a-year | donate property owned less than one year | real-estate-donation-tax-deduction | done |
 | 85 | P3 | donating-tangible-personal-property-to-charity | donating personal property to charity | real-estate-donation-tax-deduction | done |
-| 86 | P3 | donate-a-house-a-relative-is-living-in | donate house someone is living in | donate-house-to-charity | todo |
+| 86 | P3 | donate-a-house-a-relative-is-living-in | donate house someone is living in | donate-house-to-charity | done |
 | 87 | P3 | can-a-foreign-owner-donate-us-real-estate | can a non-resident donate US property to charity | donate-real-estate | todo |
 | 88 | P3 | donate-land-with-a-cell-tower-or-solar-lease | donate land with cell tower lease | donate-land | todo |
 | 89 | P3 | donate-water-rights-or-development-rights | donate water rights to charity | donate-land | todo |

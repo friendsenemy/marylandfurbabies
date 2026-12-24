@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 3953
+  "words": 3999
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -658,6 +658,18 @@
   "tag": "Tax deductions",
   "faqs": 4,
   "words": 1687
+ },
+ {
+  "slug": "blog/donating-tangible-personal-property-to-charity",
+  "url": "https://marylandfurbabies.org/blog/donating-tangible-personal-property-to-charity/",
+  "title": "Donating Personal Property to Charity: Deduction Rules",
+  "desc": "Art, jewelry, antiques and collections follow a rule real estate does not: the deduction depends on how the charity uses the item. See how to keep full value.",
+  "updated": "2026-12-24",
+  "published": "2026-12-24",
+  "h1": "Donating personal property to charity: how are art, jewelry, collections and equipment deducted?",
+  "tag": "Tax deductions",
+  "faqs": 4,
+  "words": 1772
  },
  {
   "slug": "blog/fair-market-value-of-donated-real-estate",
@@ -2013,6 +2025,6 @@
   "h1": "The tax deduction for donating real estate, explained for 2026.",
   "tag": "",
   "faqs": 5,
-  "words": 1415
+  "words": 1437
  }
 ]

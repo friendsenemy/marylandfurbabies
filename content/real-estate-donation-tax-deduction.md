@@ -74,7 +74,7 @@ Yes, if you are claiming a deduction of more than $5,000, which covers nearly al
 
 ### Can I deduct donated land the same way as a house?
 
-Yes. Land held more than a year as an investment or for personal use follows the same fair market value rule. Land held as inventory by a dealer or developer does not.
+Yes. Land held more than a year as an investment or for personal use follows the same fair market value rule. Land held as inventory by a dealer or developer does not. Furniture, art and other movable items follow a different rule, explained in [how personal property given to charity is deducted](/blog/donating-tangible-personal-property-to-charity/).
 
 ### What if I do not itemize?
 

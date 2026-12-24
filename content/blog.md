@@ -11,13 +11,17 @@ updated: 2026-12-24
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 83 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 84 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
 
 ### [Does donating real estate avoid the 3.8 percent net investment income tax?](/blog/real-estate-donations-and-the-net-investment-income-tax/)
 
 Tax deductions · 2026-12-24. Selling land or a rental can trigger the 3.8% net investment income tax. A gift to charity avoids it, but the deduction itself does not reduce it. See the math.
+
+### [Donating personal property to charity: how are art, jewelry, collections and equipment deducted?](/blog/donating-tangible-personal-property-to-charity/)
+
+Tax deductions · 2026-12-24. Art, jewelry, antiques and collections follow a rule real estate does not: the deduction depends on how the charity uses the item. See how to keep full value.
 
 ### [Can you donate property you have owned for less than a year, and what can you deduct?](/blog/donating-property-you-owned-less-than-a-year/)
 

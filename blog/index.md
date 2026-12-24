@@ -8,13 +8,17 @@
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 82 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 83 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
 
 ### [Does donating real estate avoid the 3.8 percent net investment income tax?](https://marylandfurbabies.org/blog/real-estate-donations-and-the-net-investment-income-tax/)
 
 Tax deductions · 2026-12-24. Selling land or a rental can trigger the 3.8% net investment income tax. A gift to charity avoids it, but the deduction itself does not reduce it. See the math.
+
+### [Can you donate property you have owned for less than a year, and what can you deduct?](https://marylandfurbabies.org/blog/donating-property-you-owned-less-than-a-year/)
+
+Tax deductions · 2026-12-24. Give real estate you have held one year or less and the deduction is generally capped at what you paid. See how the year is counted and who is exempt from it.
 
 ### [Should you do a 1031 exchange or donate the rental property to charity?](https://marylandfurbabies.org/blog/donate-property-or-do-a-1031-exchange/)
 

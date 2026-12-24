@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 3899
+  "words": 3953
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -646,6 +646,18 @@
   "tag": "What charities accept",
   "faqs": 4,
   "words": 1802
+ },
+ {
+  "slug": "blog/donating-property-you-owned-less-than-a-year",
+  "url": "https://marylandfurbabies.org/blog/donating-property-you-owned-less-than-a-year/",
+  "title": "Donating Property Owned Less Than a Year: The Rule",
+  "desc": "Give real estate you have held one year or less and the deduction is generally capped at what you paid. See how the year is counted and who is exempt from it.",
+  "updated": "2026-12-24",
+  "published": "2026-12-24",
+  "h1": "Can you donate property you have owned for less than a year, and what can you deduct?",
+  "tag": "Tax deductions",
+  "faqs": 4,
+  "words": 1687
  },
  {
   "slug": "blog/fair-market-value-of-donated-real-estate",
@@ -2001,6 +2013,6 @@
   "h1": "The tax deduction for donating real estate, explained for 2026.",
   "tag": "",
   "faqs": 5,
-  "words": 1388
+  "words": 1415
  }
 ]

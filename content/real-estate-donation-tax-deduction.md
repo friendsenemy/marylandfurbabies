@@ -24,7 +24,7 @@ This is a rough illustration, not tax advice. It assumes the property was held m
 
 **Held more than one year.** The deduction generally equals fair market value on the date of the gift. Our post on [how fair market value is worked out for donated real estate](/blog/fair-market-value-of-donated-real-estate/) shows the methods appraisers use and what lowers the figure.
 
-**Held one year or less.** The deduction is generally limited to your cost basis, what you paid plus improvements. When the value has fallen below what you paid, the rule changes again, as explained in [donating property that has lost value](/blog/donating-depreciated-property-to-charity/).
+**Held one year or less.** The deduction is generally limited to your cost basis, what you paid plus improvements. Our post on [donating property you have owned for less than a year](/blog/donating-property-you-owned-less-than-a-year/) shows how the year is counted and which owners are already past it. When the value has fallen below what you paid, the rule changes again, as explained in [donating property that has lost value](/blog/donating-depreciated-property-to-charity/).
 
 **Inherited property.** Your basis is generally the value at the date of death, and inherited property is treated as held long term, so the deduction is generally fair market value.
 

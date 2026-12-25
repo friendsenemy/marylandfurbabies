@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 4188
+  "words": 4232
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -202,6 +202,18 @@
   "tag": "Paperwork",
   "faqs": 4,
   "words": 1798
+ },
+ {
+  "slug": "blog/donate-a-closed-church-building",
+  "url": "https://marylandfurbabies.org/blog/donate-a-closed-church-building/",
+  "title": "Donating a Closed Church Building to a Nonprofit",
+  "desc": "A congregation that is closing can give its building to another charity. Who must approve, what the deed may forbid, and why there is no deduction to claim.",
+  "updated": "2026-12-25",
+  "published": "2026-12-25",
+  "h1": "Can a closed church donate its building to a nonprofit?",
+  "tag": "How it works",
+  "faqs": 4,
+  "words": 1752
  },
  {
   "slug": "blog/donate-a-condo-to-charity",
@@ -1125,7 +1137,7 @@
   "h1": "Donate real estate and turn it into care for rescued animals.",
   "tag": "",
   "faqs": 8,
-  "words": 2606
+  "words": 2628
  },
  {
   "slug": "donate-real-estate/alabama",

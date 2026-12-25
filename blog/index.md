@@ -8,7 +8,7 @@
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 88 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 89 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
 
@@ -19,6 +19,10 @@ Land · 2026-12-25. Water rights and development rights can be given away apart 
 ### [Can you donate land that has a cell tower lease or a solar lease on it?](https://marylandfurbabies.org/blog/donate-land-with-a-cell-tower-or-solar-lease/)
 
 Land · 2026-12-25. Land under a cell tower or solar lease can go to charity, and the lease goes with it. What to read in the lease first, how it is valued, and what fails.
+
+### [Can a closed church donate its building to a nonprofit?](https://marylandfurbabies.org/blog/donate-a-closed-church-building/)
+
+How it works · 2026-12-25. A congregation that is closing can give its building to another charity. Who must approve, what the deed may forbid, and why there is no deduction to claim.
 
 ### [Can a foreign owner or non-resident donate US real estate to charity?](https://marylandfurbabies.org/blog/can-a-foreign-owner-donate-us-real-estate/)
 

@@ -11,9 +11,13 @@ updated: 2026-12-25
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 86 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 87 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
+
+### [Can you donate land that has a cell tower lease or a solar lease on it?](/blog/donate-land-with-a-cell-tower-or-solar-lease/)
+
+Land · 2026-12-25. Land under a cell tower or solar lease can go to charity, and the lease goes with it. What to read in the lease first, how it is valued, and what fails.
 
 ### [Can a foreign owner or non-resident donate US real estate to charity?](/blog/can-a-foreign-owner-donate-us-real-estate/)
 

@@ -97,6 +97,7 @@ Maryland Fur Babies Inc is a 501(c)(3) animal rescue (EIN 83-4101673). Every pag
 
 ## Property giving blog
 
+- [Can You Donate Water Rights or Development Rights?](https://marylandfurbabies.org/blog/donate-water-rights-or-development-rights/index.md): Water rights and development rights can be given away apart from the land, but only to the right recipient, and the deduction is less certain than for land.
 - [Donating Land With a Cell Tower or Solar Lease on It](https://marylandfurbabies.org/blog/donate-land-with-a-cell-tower-or-solar-lease/index.md): Land under a cell tower or solar lease can go to charity, and the lease goes with it. What to read in the lease first, how it is valued, and what fails.
 - [Can a Foreign Owner Donate US Real Estate to Charity?](https://marylandfurbabies.org/blog/can-a-foreign-owner-donate-us-real-estate/index.md): A nonresident can give US real estate to a US charity. The deed is simple. The deduction, withholding and gift tax rules are not the ones residents use.
 - [Does Donating Property Avoid the 3.8% Investment Tax?](https://marylandfurbabies.org/blog/real-estate-donations-and-the-net-investment-income-tax/index.md): Selling land or a rental can trigger the 3.8% net investment income tax. A gift to charity avoids it, but the deduction itself does not reduce it. See the math.

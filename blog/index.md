@@ -8,9 +8,13 @@
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 87 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 88 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
+
+### [Can you donate water rights or development rights to charity without giving up the land?](https://marylandfurbabies.org/blog/donate-water-rights-or-development-rights/)
+
+Land · 2026-12-25. Water rights and development rights can be given away apart from the land, but only to the right recipient, and the deduction is less certain than for land.
 
 ### [Can you donate land that has a cell tower lease or a solar lease on it?](https://marylandfurbabies.org/blog/donate-land-with-a-cell-tower-or-solar-lease/)
 

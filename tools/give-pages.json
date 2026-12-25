@@ -4,12 +4,12 @@
   "url": "https://marylandfurbabies.org/blog/",
   "title": "Property Giving Blog | Maryland Fur Babies",
   "desc": "Plain answers about donating a house, land or other real estate to charity: deadlines, mortgages, appraisals, taxes and what charities really accept.",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "published": "",
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 4043
+  "words": 4089
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -46,6 +46,18 @@
   "tag": "How it works",
   "faqs": 4,
   "words": 2046
+ },
+ {
+  "slug": "blog/can-a-foreign-owner-donate-us-real-estate",
+  "url": "https://marylandfurbabies.org/blog/can-a-foreign-owner-donate-us-real-estate/",
+  "title": "Can a Foreign Owner Donate US Real Estate to Charity?",
+  "desc": "A nonresident can give US real estate to a US charity. The deed is simple. The deduction, withholding and gift tax rules are not the ones residents use.",
+  "updated": "2026-12-25",
+  "published": "2026-12-25",
+  "h1": "Can a foreign owner or non-resident donate US real estate to charity?",
+  "tag": "How it works",
+  "faqs": 4,
+  "words": 1959
  },
  {
   "slug": "blog/can-an-executor-donate-estate-property",
@@ -1084,12 +1096,12 @@
   "url": "https://marylandfurbabies.org/donate-real-estate/",
   "title": "Donate Real Estate to Charity | Help Rescue Animals",
   "desc": "Donate a house, land or commercial property to Maryland Fur Babies, a 501(c)(3) animal rescue. Any U.S. state, title problems considered. Here is how it works.",
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "published": "",
   "h1": "Donate real estate and turn it into care for rescued animals.",
   "tag": "",
   "faqs": 8,
-  "words": 2580
+  "words": 2606
  },
  {
   "slug": "donate-real-estate/alabama",

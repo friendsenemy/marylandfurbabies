@@ -4,7 +4,7 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/donate-real-estate/
-- Last reviewed: 2026-12-23
+- Last reviewed: 2026-12-25
 
 ## The short answer
 
@@ -33,7 +33,7 @@ The most valuable gifts are ordinary ones: property with real equity that an own
 - **A commercial building or lot** from a business that has closed or moved. When a company holds the title, see [how an LLC, partnership or S corporation donates real estate](https://marylandfurbabies.org/blog/can-an-llc-or-s-corp-donate-real-estate/).
 - **Property in an estate or trust** that the family would rather give than divide. An owner planning ahead can also read [how a transfer on death deed to a charity works](https://marylandfurbabies.org/blog/transfer-on-death-deed-to-a-charity/).
 
-For owners like these, giving the property can end the upkeep, avoid tax on the gain and fund a great deal of animal care in one step.
+For owners like these, giving the property can end the upkeep, avoid tax on the gain and fund a great deal of animal care in one step. Owners who live outside the country can read [how a foreign owner donates US real estate](https://marylandfurbabies.org/blog/can-a-foreign-owner-donate-us-real-estate/), because the tax rules for them are different.
 
 ## Property with complications: reviewed case by case
 

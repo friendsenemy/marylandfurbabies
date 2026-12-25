@@ -6,14 +6,18 @@ eyebrow: Blog
 intro: Short, plain answers to the questions people ask before they give a house or land to charity. Written by a small animal rescue that accepts real estate in all 50 states.
 crumb: Blog
 source_page: blog
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 85 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 86 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
+
+### [Can a foreign owner or non-resident donate US real estate to charity?](/blog/can-a-foreign-owner-donate-us-real-estate/)
+
+How it works · 2026-12-25. A nonresident can give US real estate to a US charity. The deed is simple. The deduction, withholding and gift tax rules are not the ones residents use.
 
 ### [Does donating real estate avoid the 3.8 percent net investment income tax?](/blog/real-estate-donations-and-the-net-investment-income-tax/)
 

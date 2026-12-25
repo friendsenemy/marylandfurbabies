@@ -4,13 +4,17 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/blog/
-- Last reviewed: 2026-12-24
+- Last reviewed: 2026-12-25
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 85 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 86 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
+
+### [Can a foreign owner or non-resident donate US real estate to charity?](https://marylandfurbabies.org/blog/can-a-foreign-owner-donate-us-real-estate/)
+
+How it works · 2026-12-25. A nonresident can give US real estate to a US charity. The deed is simple. The deduction, withholding and gift tax rules are not the ones residents use.
 
 ### [Does donating real estate avoid the 3.8 percent net investment income tax?](https://marylandfurbabies.org/blog/real-estate-donations-and-the-net-investment-income-tax/)
 

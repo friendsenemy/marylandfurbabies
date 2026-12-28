@@ -8,7 +8,7 @@
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 93 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 94 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
 
@@ -19,6 +19,10 @@ Paperwork · 2026-12-28. A nonprofit books donated land or a house at fair value
 ### [Can you donate property in memory of someone, and who gets the tax deduction?](https://marylandfurbabies.org/blog/donate-property-in-memory-of-someone/)
 
 Inherited property · 2026-12-28. You can give a house or land to charity in memory of someone. The tax deduction goes to whoever holds title on the day of the gift, not to the person honored.
+
+### [Can you donate a house that has leased or financed solar panels on the roof?](https://marylandfurbabies.org/blog/donate-a-house-with-a-solar-loan-or-lease/)
+
+Houses · 2026-12-28. A house with a solar loan, lease or power agreement can be donated, but the contract must be paid off, bought out or taken over first. See what each path costs.
 
 ### [Can a city or county donate land to a nonprofit?](https://marylandfurbabies.org/blog/can-a-city-donate-land-to-a-nonprofit/)
 

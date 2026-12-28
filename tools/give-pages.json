@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 4427
+  "words": 4477
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -322,6 +322,18 @@
   "tag": "Houses",
   "faqs": 4,
   "words": 1650
+ },
+ {
+  "slug": "blog/donate-a-house-with-a-solar-loan-or-lease",
+  "url": "https://marylandfurbabies.org/blog/donate-a-house-with-a-solar-loan-or-lease/",
+  "title": "Donate a House With Leased or Financed Solar Panels?",
+  "desc": "A house with a solar loan, lease or power agreement can be donated, but the contract must be paid off, bought out or taken over first. See what each path costs.",
+  "updated": "2026-12-28",
+  "published": "2026-12-28",
+  "h1": "Can you donate a house that has leased or financed solar panels on the roof?",
+  "tag": "Houses",
+  "faqs": 4,
+  "words": 1789
  },
  {
   "slug": "blog/donate-a-house-with-tenants",
@@ -1132,12 +1144,12 @@
   "url": "https://marylandfurbabies.org/donate-house-to-charity/",
   "title": "Donate a House to Charity: How It Works in 2026",
   "desc": "How to donate a house to charity: who accepts houses, what Habitat, churches and fire departments actually do with them, the steps, and the tax deduction.",
-  "updated": "2026-12-24",
+  "updated": "2026-12-28",
   "published": "",
   "h1": "How to donate a house to charity.",
   "tag": "",
   "faqs": 5,
-  "words": 1172
+  "words": 1194
  },
  {
   "slug": "donate-inherited-house",

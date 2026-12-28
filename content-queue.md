@@ -104,7 +104,7 @@ The daily blog engine publishes the next 5 `todo` rows every weekday (P1 first, 
 | 91 | P3 | donate-property-in-memory-of-someone | donate property in memory of someone | donate-real-estate | done |
 | 92 | P3 | can-a-c-corporation-donate-real-estate | corporation donate real estate to charity | donate-real-estate | done |
 | 93 | P3 | can-a-city-donate-land-to-a-nonprofit | can a city donate land to a nonprofit | donate-land-to-charity | done |
-| 94 | P3 | how-nonprofits-record-donated-land | donated land journal entry | donate-land-to-charity | todo |
+| 94 | P3 | how-nonprofits-record-donated-land | donated land journal entry | donate-land-to-charity | done |
 | 95 | P3 | donate-a-house-with-a-solar-loan-or-lease | donate house with solar panels lease | donate-house-to-charity | todo |
 
 ## Held for an owner decision (do not publish)

@@ -44,7 +44,7 @@ A gift to a city, county, state or the federal government for a public purpose i
 
 ## Land that nobody on that list wants
 
-A great deal of privately owned land in the United States has no special conservation value and no nearby affiliate: lots in subdivisions that never filled in, inherited acreage in another state, leftover parcels. That is the land we look at. We check the title, the taxes owed, legal access and what similar parcels have sold for. If the land can be sold for clearly more than what is owed on it, we can usually accept it. If it cannot, we tell you quickly. Our [land donation page](/donate-land/) explains what we check and why.
+A great deal of privately owned land in the United States has no special conservation value and no nearby affiliate: lots in subdivisions that never filled in, inherited acreage in another state, leftover parcels. That is the land we look at. We check the title, the taxes owed, legal access and what similar parcels have sold for. If the land can be sold for clearly more than what is owed on it, we can usually accept it. Board members and treasurers on the receiving side can read [how a nonprofit records donated land on its books](/blog/how-nonprofits-record-donated-land/). If it cannot, we tell you quickly. Our [land donation page](/donate-land/) explains what we check and why.
 
 ## Before you offer land to anyone
 

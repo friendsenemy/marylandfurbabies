@@ -11,9 +11,13 @@ updated: 2026-12-28
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 92 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 93 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
+
+### [How does a nonprofit record donated land or a donated house on its books?](/blog/how-nonprofits-record-donated-land/)
+
+Paperwork · 2026-12-28. A nonprofit books donated land or a house at fair value on the gift date, as an asset and as contribution revenue. See the entries, the sale and the IRS forms.
 
 ### [Can you donate property in memory of someone, and who gets the tax deduction?](/blog/donate-property-in-memory-of-someone/)
 

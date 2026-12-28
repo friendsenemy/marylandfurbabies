@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 4378
+  "words": 4427
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -804,6 +804,18 @@
   "words": 1796
  },
  {
+  "slug": "blog/how-nonprofits-record-donated-land",
+  "url": "https://marylandfurbabies.org/blog/how-nonprofits-record-donated-land/",
+  "title": "Donated Land Journal Entry: How Nonprofits Record It",
+  "desc": "A nonprofit books donated land or a house at fair value on the gift date, as an asset and as contribution revenue. See the entries, the sale and the IRS forms.",
+  "updated": "2026-12-28",
+  "published": "2026-12-28",
+  "h1": "How does a nonprofit record donated land or a donated house on its books?",
+  "tag": "Paperwork",
+  "faqs": 4,
+  "words": 1836
+ },
+ {
   "slug": "blog/how-to-check-a-charity-before-donating-property",
   "url": "https://marylandfurbabies.org/blog/how-to-check-a-charity-before-donating-property/",
   "title": "How to Check a Charity Before Donating Property",
@@ -1149,7 +1161,7 @@
   "h1": "Who accepts donated land, and what to do when they say no.",
   "tag": "",
   "faqs": 5,
-  "words": 1182
+  "words": 1203
  },
  {
   "slug": "donate-land",

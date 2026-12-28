@@ -8,13 +8,17 @@
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 90 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 91 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
 
 ### [Can you donate property in memory of someone, and who gets the tax deduction?](https://marylandfurbabies.org/blog/donate-property-in-memory-of-someone/)
 
 Inherited property · 2026-12-28. You can give a house or land to charity in memory of someone. The tax deduction goes to whoever holds title on the day of the gift, not to the person honored.
+
+### [Can a C corporation donate real estate to charity, and how much of the gift can it deduct?](https://marylandfurbabies.org/blog/can-a-c-corporation-donate-real-estate/)
+
+Tax deductions · 2026-12-28. A C corporation can deed real estate to charity, but its deduction sits between a 1 percent floor and a 10 percent ceiling on taxable income. See the math.
 
 ### [Can you donate water rights or development rights to charity without giving up the land?](https://marylandfurbabies.org/blog/donate-water-rights-or-development-rights/)
 

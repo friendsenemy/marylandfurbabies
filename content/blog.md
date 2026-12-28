@@ -11,13 +11,17 @@ updated: 2026-12-28
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 91 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 92 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
 
 ### [Can you donate property in memory of someone, and who gets the tax deduction?](/blog/donate-property-in-memory-of-someone/)
 
 Inherited property · 2026-12-28. You can give a house or land to charity in memory of someone. The tax deduction goes to whoever holds title on the day of the gift, not to the person honored.
+
+### [Can a city or county donate land to a nonprofit?](/blog/can-a-city-donate-land-to-a-nonprofit/)
+
+Land · 2026-12-28. A city can often convey land to a nonprofit for little or no money, but state law usually demands a public purpose, a public vote and a take-back clause.
 
 ### [Can a C corporation donate real estate to charity, and how much of the gift can it deduct?](/blog/can-a-c-corporation-donate-real-estate/)
 

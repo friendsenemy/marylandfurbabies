@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 4335
+  "words": 4378
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -46,6 +46,18 @@
   "tag": "Tax deductions",
   "faqs": 4,
   "words": 1763
+ },
+ {
+  "slug": "blog/can-a-city-donate-land-to-a-nonprofit",
+  "url": "https://marylandfurbabies.org/blog/can-a-city-donate-land-to-a-nonprofit/",
+  "title": "Can a City Donate Land to a Nonprofit? State Rules",
+  "desc": "A city can often convey land to a nonprofit for little or no money, but state law usually demands a public purpose, a public vote and a take-back clause.",
+  "updated": "2026-12-28",
+  "published": "2026-12-28",
+  "h1": "Can a city or county donate land to a nonprofit?",
+  "tag": "Land",
+  "faqs": 4,
+  "words": 1641
  },
  {
   "slug": "blog/can-a-donation-of-land-be-taken-back",
@@ -1132,12 +1144,12 @@
   "url": "https://marylandfurbabies.org/donate-land-to-charity/",
   "title": "Donate Land to Charity: Who Accepts It and Who Won't",
   "desc": "Nature Conservancy, Habitat, land trusts and governments all turn down most donated land. See what each one takes, and where land they decline can still go.",
-  "updated": "2026-12-17",
+  "updated": "2026-12-28",
   "published": "",
   "h1": "Who accepts donated land, and what to do when they say no.",
   "tag": "",
   "faqs": 5,
-  "words": 1159
+  "words": 1182
  },
  {
   "slug": "donate-land",

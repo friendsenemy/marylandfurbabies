@@ -6,14 +6,18 @@ eyebrow: Blog
 intro: Short, plain answers to the questions people ask before they give a house or land to charity. Written by a small animal rescue that accepts real estate in all 50 states.
 crumb: Blog
 source_page: blog
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 89 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 90 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
+
+### [Can you donate property in memory of someone, and who gets the tax deduction?](/blog/donate-property-in-memory-of-someone/)
+
+Inherited property · 2026-12-28. You can give a house or land to charity in memory of someone. The tax deduction goes to whoever holds title on the day of the gift, not to the person honored.
 
 ### [Can you donate water rights or development rights to charity without giving up the land?](/blog/donate-water-rights-or-development-rights/)
 

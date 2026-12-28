@@ -6,7 +6,7 @@ eyebrow: Donate real estate
 intro: Maryland Fur Babies accepts gifts of houses, land and commercial property in any U.S. state. We sell the property and the net proceeds pay for food, vet care and spay/neuter surgeries for stray and abandoned animals.
 crumb: Donate real estate
 source_page: re-pillar
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 ## The short answer
@@ -33,7 +33,7 @@ The most valuable gifts are ordinary ones: property with real equity that an own
 - **A rental you are tired of managing**, where selling would mean a large capital gains bill.
 - **Investment land or a second home** that has gone up in value over the years.
 - **A commercial building or lot** from a business that has closed or moved. When a company holds the title, see [how an LLC, partnership or S corporation donates real estate](/blog/can-an-llc-or-s-corp-donate-real-estate/). When the owner is a congregation that is closing, see [how a closed church building is given to a nonprofit](/blog/donate-a-closed-church-building/).
-- **Property in an estate or trust** that the family would rather give than divide. An owner planning ahead can also read [how a transfer on death deed to a charity works](/blog/transfer-on-death-deed-to-a-charity/).
+- **Property in an estate or trust** that the family would rather give than divide. An owner planning ahead can also read [how a transfer on death deed to a charity works](/blog/transfer-on-death-deed-to-a-charity/). A family giving in a loved one's name can read [who gets the deduction when property is donated in memory of someone](/blog/donate-property-in-memory-of-someone/).
 
 For owners like these, giving the property can end the upkeep, avoid tax on the gain and fund a great deal of animal care in one step. Owners who live outside the country can read [how a foreign owner donates US real estate](/blog/can-a-foreign-owner-donate-us-real-estate/), because the tax rules for them are different.
 

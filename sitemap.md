@@ -97,6 +97,7 @@ Maryland Fur Babies Inc is a 501(c)(3) animal rescue (EIN 83-4101673). Every pag
 
 ## Property giving blog
 
+- [Donate Property in Memory of Someone: Who Deducts It](https://marylandfurbabies.org/blog/donate-property-in-memory-of-someone/index.md): You can give a house or land to charity in memory of someone. The tax deduction goes to whoever holds title on the day of the gift, not to the person honored.
 - [Can You Donate Water Rights or Development Rights?](https://marylandfurbabies.org/blog/donate-water-rights-or-development-rights/index.md): Water rights and development rights can be given away apart from the land, but only to the right recipient, and the deduction is less certain than for land.
 - [Donating Land With a Cell Tower or Solar Lease on It](https://marylandfurbabies.org/blog/donate-land-with-a-cell-tower-or-solar-lease/index.md): Land under a cell tower or solar lease can go to charity, and the lease goes with it. What to read in the lease first, how it is valued, and what fails.
 - [Donating a Closed Church Building to a Nonprofit](https://marylandfurbabies.org/blog/donate-a-closed-church-building/index.md): A congregation that is closing can give its building to another charity. Who must approve, what the deed may forbid, and why there is no deduction to claim.

@@ -6,7 +6,7 @@ eyebrow: Donate land
 intro: A vacant lot costs money every year in taxes, association dues and mowing notices. Given to Maryland Fur Babies, the same lot becomes food and vet care for stray and abandoned animals, and may give you a tax deduction.
 crumb: Donate land
 source_page: land
-updated: 2026-12-25
+updated: 2026-12-29
 ---
 
 ## The short answer
@@ -34,7 +34,7 @@ Land is simple to transfer and sometimes hard to sell. A transfer is also perman
 
 **Taxes and dues owed.** Unpaid property taxes, tax-sale certificates and overdue association or road-maintenance dues come off the top when land sells. On a low-value lot they can exceed the price. For a city lot in that position, compare [a land bank with a charity for a vacant city lot](/blog/land-bank-or-charity-for-a-vacant-city-lot/).
 
-**Association rules.** Some lot-owner associations charge yearly dues whether or not anything is built. Those dues would become the charity's bill, so we weigh them against the likely sale price.
+**Association rules.** Some lot-owner associations charge yearly dues whether or not anything is built. Those dues would become the charity's bill, so we weigh them against the likely sale price. They also do not stop when an owner walks away, as our post on [whether you can abandon land you no longer want](/blog/can-you-abandon-land-you-no-longer-want/) explains.
 
 **Environmental history.** Old fuel tanks, dumping or a past commercial use can create cleanup liability that no charity should take on blindly.
 

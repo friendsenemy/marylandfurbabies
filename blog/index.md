@@ -8,7 +8,7 @@
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 98 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 99 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
 
@@ -27,6 +27,10 @@ Tax deductions · 2026-12-29. Taking a house apart and donating the lumber, cabi
 ### [Can you donate a house to Goodwill or the Salvation Army?](https://marylandfurbabies.org/blog/can-you-donate-a-house-to-goodwill-or-the-salvation-army/)
 
 What charities accept · 2026-12-29. Thrift stores do not take houses, but the organizations behind them sometimes do, through a gift planning office. Here is who to call and what to ask first.
+
+### [Can you abandon land you no longer want, or simply give it up?](https://marylandfurbabies.org/blog/can-you-abandon-land-you-no-longer-want/)
+
+Land · 2026-12-29. You cannot walk away from land you hold title to. The taxes and dues keep coming until someone else takes the deed. Here are the ways out that do work.
 
 ### [How does a nonprofit record donated land or a donated house on its books?](https://marylandfurbabies.org/blog/how-nonprofits-record-donated-land/)
 

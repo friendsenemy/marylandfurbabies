@@ -117,7 +117,7 @@ The daily blog engine publishes the next 5 `todo` rows every weekday (P1 first, 
 | 99 | P1 | deconstruct-a-house-and-donate-the-building-materials | donate house building materials / deconstruction tax deduction | donate-house-to-charity | done |
 | 100 | P1 | donate-a-mortgage-note-or-land-contract-to-charity | donate mortgage note or land contract to charity | donate-real-estate | done |
 | 101 | P1 | can-you-donate-a-house-to-goodwill-or-the-salvation-army | can you donate a house to goodwill | donate-house-to-charity | done |
-| 102 | P1 | can-you-abandon-land-you-no-longer-want | can i give land away / abandon land | donate-land | todo |
+| 102 | P1 | can-you-abandon-land-you-no-longer-want | can i give land away / abandon land | donate-land | done |
 | 103 | P1 | donate-a-cemetery-plot-to-charity | donate burial plot to charity | donate-real-estate | todo |
 | 104 | P1 | can-you-donate-real-estate-held-in-an-ira | donate real estate from self-directed ira | real-estate-donation-tax-deduction | todo |
 | 105 | P1 | can-you-donate-land-to-a-national-park | can you donate land to national parks | donate-land-to-charity | todo |

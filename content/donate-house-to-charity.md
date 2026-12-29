@@ -36,7 +36,7 @@ The house does not have to be updated or empty. It does not have to be in good r
 
 ## Options people ask about
 
-**Habitat for Humanity.** Local Habitat affiliates sometimes accept houses they can repair and sell to a family in their program, or sell outright. Each affiliate decides for itself, and they favor houses in the neighborhoods where they already work. Our post on [donating a house or land to Habitat for Humanity](/blog/donate-a-house-or-land-to-habitat-for-humanity/) compares the local affiliate route with the national program and its stated minimum value.
+**Habitat for Humanity.** Local Habitat affiliates sometimes accept houses they can repair and sell to a family in their program, or sell outright. Each affiliate decides for itself, and they favor houses in the neighborhoods where they already work. Our post on [donating a house or land to Habitat for Humanity](/blog/donate-a-house-or-land-to-habitat-for-humanity/) compares the local affiliate route with the national program and its stated minimum value. For the two thrift store names people think of first, see [whether you can donate a house to Goodwill or the Salvation Army](/blog/can-you-donate-a-house-to-goodwill-or-the-salvation-army/).
 
 **Your church.** A church can accept a house, and some do. Many decline because nobody on staff can manage insurance, upkeep and a sale. Ask before you assume.
 

@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 4626
+  "words": 4671
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -118,6 +118,18 @@
   "tag": "Land",
   "faqs": 4,
   "words": 2016
+ },
+ {
+  "slug": "blog/can-you-donate-a-house-to-goodwill-or-the-salvation-army",
+  "url": "https://marylandfurbabies.org/blog/can-you-donate-a-house-to-goodwill-or-the-salvation-army/",
+  "title": "Can You Donate a House to Goodwill or Salvation Army?",
+  "desc": "Thrift stores do not take houses, but the organizations behind them sometimes do, through a gift planning office. Here is who to call and what to ask first.",
+  "updated": "2026-12-29",
+  "published": "2026-12-29",
+  "h1": "Can you donate a house to Goodwill or the Salvation Army?",
+  "tag": "What charities accept",
+  "faqs": 4,
+  "words": 1552
  },
  {
   "slug": "blog/can-you-donate-a-timeshare-to-charity",
@@ -1185,7 +1197,7 @@
   "h1": "How to donate a house to charity.",
   "tag": "",
   "faqs": 5,
-  "words": 1239
+  "words": 1264
  },
  {
   "slug": "donate-inherited-house",

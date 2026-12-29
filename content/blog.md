@@ -11,7 +11,7 @@ updated: 2026-12-29
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 97 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 98 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
 
@@ -26,6 +26,10 @@ Mortgages · 2026-12-29. A house with a reverse mortgage can be donated only if 
 ### [Can you deconstruct a house, donate the building materials and take a tax deduction?](/blog/deconstruct-a-house-and-donate-the-building-materials/)
 
 Tax deductions · 2026-12-29. Taking a house apart and donating the lumber, cabinets and fixtures can earn a deduction, but a federal court denied a $675,000 claim. See what went wrong.
+
+### [Can you donate a house to Goodwill or the Salvation Army?](/blog/can-you-donate-a-house-to-goodwill-or-the-salvation-army/)
+
+What charities accept · 2026-12-29. Thrift stores do not take houses, but the organizations behind them sometimes do, through a gift planning office. Here is who to call and what to ask first.
 
 ### [How does a nonprofit record donated land or a donated house on its books?](/blog/how-nonprofits-record-donated-land/)
 

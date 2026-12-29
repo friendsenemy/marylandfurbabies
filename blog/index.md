@@ -4,13 +4,17 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/blog/
-- Last reviewed: 2026-12-28
+- Last reviewed: 2026-12-29
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 94 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 95 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
+
+### [Can you donate a house that has a reverse mortgage on it?](https://marylandfurbabies.org/blog/donate-a-house-with-a-reverse-mortgage/)
+
+Mortgages · 2026-12-29. A house with a reverse mortgage can be donated only if it is worth clearly more than the loan. See what the deed triggers, the tax math, and the heirs' clock.
 
 ### [How does a nonprofit record donated land or a donated house on its books?](https://marylandfurbabies.org/blog/how-nonprofits-record-donated-land/)
 

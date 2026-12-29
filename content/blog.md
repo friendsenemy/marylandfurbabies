@@ -6,14 +6,18 @@ eyebrow: Blog
 intro: Short, plain answers to the questions people ask before they give a house or land to charity. Written by a small animal rescue that accepts real estate in all 50 states.
 crumb: Blog
 source_page: blog
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 94 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 95 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
+
+### [Can you donate a house that has a reverse mortgage on it?](/blog/donate-a-house-with-a-reverse-mortgage/)
+
+Mortgages · 2026-12-29. A house with a reverse mortgage can be donated only if it is worth clearly more than the loan. See what the deed triggers, the tax math, and the heirs' clock.
 
 ### [How does a nonprofit record donated land or a donated house on its books?](/blog/how-nonprofits-record-donated-land/)
 

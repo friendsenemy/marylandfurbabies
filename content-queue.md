@@ -111,7 +111,7 @@ The daily blog engine publishes the next 5 `todo` rows every weekday (P1 first, 
 
 | # | Pri | Slug under /blog/ | Primary query | Match pillar | Status |
 |---|---|---|---|---|---|
-| 96 | P1 | donate-a-house-with-a-reverse-mortgage | donate house with reverse mortgage | donate-house-to-charity | todo |
+| 96 | P1 | donate-a-house-with-a-reverse-mortgage | donate house with reverse mortgage | donate-house-to-charity | done |
 | 97 | P1 | can-you-deduct-giving-a-house-to-a-person-in-need | can you donate a house to someone | donate-house-to-charity | todo |
 | 98 | P1 | donating-a-week-at-your-vacation-home-to-a-charity-auction | donating vacation home to charity auction | real-estate-donation-tax-deduction | todo |
 | 99 | P1 | deconstruct-a-house-and-donate-the-building-materials | donate house building materials / deconstruction tax deduction | donate-house-to-charity | todo |

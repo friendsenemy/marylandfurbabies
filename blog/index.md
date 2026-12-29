@@ -8,9 +8,13 @@
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 96 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 97 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
+
+### [Can you donate a mortgage note or a land contract to charity, and what does it do to your taxes?](https://marylandfurbabies.org/blog/donate-a-mortgage-note-or-land-contract-to-charity/)
+
+Other ways to give · 2026-12-29. A seller-financed note or land contract can be given to charity, but the gift makes you report the gain you had been spreading out. See the math and options.
 
 ### [Can you donate a house that has a reverse mortgage on it?](https://marylandfurbabies.org/blog/donate-a-house-with-a-reverse-mortgage/)
 

@@ -4,7 +4,7 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/donate-real-estate/
-- Last reviewed: 2026-12-28
+- Last reviewed: 2026-12-29
 
 ## The short answer
 
@@ -78,7 +78,7 @@ Maryland Fur Babies charges no fee to accept a gift of real estate. The costs a 
 These are general rules, not tax advice. Confirm your own situation with a tax professional.
 
 - **Deduction amount.** If you have owned the property for more than one year, the deduction is generally its fair market value. If you have owned it one year or less, the deduction is generally limited to what you paid for it.
-- **Capital gains.** Giving appreciated property directly to a charity generally means you do not pay capital gains tax on the appreciation, which you would owe if you sold it first.
+- **Capital gains.** Giving appreciated property directly to a charity generally means you do not pay capital gains tax on the appreciation, which you would owe if you sold it first. If you already sold and are collecting payments from the buyer, the rules reverse, as shown in [donating a mortgage note or land contract](https://marylandfurbabies.org/blog/donate-a-mortgage-note-or-land-contract-to-charity/).
 - **Annual limit.** A deduction for appreciated property given to a public charity is generally limited to 30% of your adjusted gross income for the year. Any unused amount can be carried forward for up to five more years.
 - **New in 2026.** Itemizers can now deduct only the part of their total charitable giving that exceeds 0.5% of adjusted gross income, and for taxpayers in the top 37% bracket the tax benefit of itemized deductions is capped at 35%.
 - **Paperwork.** A non-cash gift over $500 is reported on IRS Form 8283. Over $5,000 you need a qualified appraisal, and over $500,000 the appraisal is attached to your return. If the charity sells the property within three years, it reports the sale price to the IRS on Form 8282.

@@ -115,7 +115,7 @@ The daily blog engine publishes the next 5 `todo` rows every weekday (P1 first, 
 | 97 | P1 | can-you-deduct-giving-a-house-to-a-person-in-need | can you donate a house to someone | donate-house-to-charity | skipped (covered by blog__give-house-to-your-child-or-to-charity.md and blog__donate-house-to-veterans-charity.md) |
 | 98 | P1 | donating-a-week-at-your-vacation-home-to-a-charity-auction | donating vacation home to charity auction | real-estate-donation-tax-deduction | skipped (covered by blog__donate-a-vacation-home-to-charity.md) |
 | 99 | P1 | deconstruct-a-house-and-donate-the-building-materials | donate house building materials / deconstruction tax deduction | donate-house-to-charity | done |
-| 100 | P1 | donate-a-mortgage-note-or-land-contract-to-charity | donate mortgage note or land contract to charity | donate-real-estate | todo |
+| 100 | P1 | donate-a-mortgage-note-or-land-contract-to-charity | donate mortgage note or land contract to charity | donate-real-estate | done |
 | 101 | P1 | can-you-donate-a-house-to-goodwill-or-the-salvation-army | can you donate a house to goodwill | donate-house-to-charity | todo |
 | 102 | P1 | can-you-abandon-land-you-no-longer-want | can i give land away / abandon land | donate-land | todo |
 | 103 | P1 | donate-a-cemetery-plot-to-charity | donate burial plot to charity | donate-real-estate | todo |

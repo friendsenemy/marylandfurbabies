@@ -39,7 +39,7 @@ The house does not have to be updated or empty. It does not have to be in good r
 
 **Veterans' charities and large national nonprofits.** Most do not handle real estate themselves. They refer you to an outside processor that takes title, sells the house and passes along the net proceeds. Those programs generally want clear title and positive equity. Not every veterans group can offer a deduction, so see [what to check before donating a house to a veterans charity](https://marylandfurbabies.org/blog/donate-house-to-veterans-charity/).
 
-**The fire department.** Letting a fire department burn a house for training is not the same as donating real estate, because you keep the land. Courts have denied deductions for it: in a 2012 case the court found that the demolition the owners received was worth more than the house they gave. If your goal is a deduction, do not count on this route.
+**The fire department.** Letting a fire department burn a house for training is not the same as donating real estate, because you keep the land. Courts have denied deductions for it: in a 2012 case the court found that the demolition the owners received was worth more than the house they gave. If your goal is a deduction, do not count on this route. Taking the house apart for salvage is a separate idea with its own limits, covered in [deconstructing a house and donating the building materials](https://marylandfurbabies.org/blog/deconstruct-a-house-and-donate-the-building-materials/).
 
 **A charity that accepts and sells houses directly.** This is how we work. You deal with us from start to finish, and the net proceeds go to our animal rescue work. See [how our real estate donations work](https://marylandfurbabies.org/donate-real-estate/).
 

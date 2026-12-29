@@ -11,13 +11,17 @@ updated: 2026-12-29
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 95 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 96 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
 
 ### [Can you donate a house that has a reverse mortgage on it?](/blog/donate-a-house-with-a-reverse-mortgage/)
 
 Mortgages · 2026-12-29. A house with a reverse mortgage can be donated only if it is worth clearly more than the loan. See what the deed triggers, the tax math, and the heirs' clock.
+
+### [Can you deconstruct a house, donate the building materials and take a tax deduction?](/blog/deconstruct-a-house-and-donate-the-building-materials/)
+
+Tax deductions · 2026-12-29. Taking a house apart and donating the lumber, cabinets and fixtures can earn a deduction, but a federal court denied a $675,000 claim. See what went wrong.
 
 ### [How does a nonprofit record donated land or a donated house on its books?](/blog/how-nonprofits-record-donated-land/)
 

@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 4524
+  "words": 4570
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -178,6 +178,18 @@
   "tag": "Land",
   "faqs": 4,
   "words": 2038
+ },
+ {
+  "slug": "blog/deconstruct-a-house-and-donate-the-building-materials",
+  "url": "https://marylandfurbabies.org/blog/deconstruct-a-house-and-donate-the-building-materials/",
+  "title": "Deconstructing a House and Donating the Materials",
+  "desc": "Taking a house apart and donating the lumber, cabinets and fixtures can earn a deduction, but a federal court denied a $675,000 claim. See what went wrong.",
+  "updated": "2026-12-29",
+  "published": "2026-12-29",
+  "h1": "Can you deconstruct a house, donate the building materials and take a tax deduction?",
+  "tag": "Tax deductions",
+  "faqs": 4,
+  "words": 1638
  },
  {
   "slug": "blog/deed-in-lieu-or-donate-the-house",
@@ -1161,7 +1173,7 @@
   "h1": "How to donate a house to charity.",
   "tag": "",
   "faqs": 5,
-  "words": 1213
+  "words": 1239
  },
  {
   "slug": "donate-inherited-house",

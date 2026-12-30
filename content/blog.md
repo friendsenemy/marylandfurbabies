@@ -11,7 +11,7 @@ updated: 2026-12-30
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 101 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 102 posts so far, newest first. To start a gift, use the [real estate donation page](/donate-real-estate/).
 
 ## All posts
 
@@ -22,6 +22,10 @@ What charities accept · 2026-12-30. A burial plot can be given to charity, but 
 ### [Can you donate real estate that is held in a self-directed IRA?](/blog/can-you-donate-real-estate-held-in-an-ira/)
 
 Tax deductions · 2026-12-30. Property inside a self-directed IRA belongs to the IRA, not to you. See the four routes to a charity, what each one costs in tax, and the mistake to avoid.
+
+### [Can you donate land to a national park?](/blog/can-you-donate-land-to-a-national-park/)
+
+Land · 2026-12-30. The National Park Service can accept donated land only inside or touching a park's boundary. See the limits, the steps, the tax side and other options.
 
 ### [Can you donate a mortgage note or a land contract to charity, and what does it do to your taxes?](/blog/donate-a-mortgage-note-or-land-contract-to-charity/)
 

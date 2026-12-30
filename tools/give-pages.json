@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 4812
+  "words": 4850
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -154,6 +154,18 @@
   "tag": "What charities accept",
   "faqs": 4,
   "words": 920
+ },
+ {
+  "slug": "blog/can-you-donate-land-to-a-national-park",
+  "url": "https://marylandfurbabies.org/blog/can-you-donate-land-to-a-national-park/",
+  "title": "Can You Donate Land to a National Park? The Boundary Rule",
+  "desc": "The National Park Service can accept donated land only inside or touching a park's boundary. See the limits, the steps, the tax side and other options.",
+  "updated": "2026-12-30",
+  "published": "2026-12-30",
+  "h1": "Can you donate land to a national park?",
+  "tag": "Land",
+  "faqs": 4,
+  "words": 1737
  },
  {
   "slug": "blog/can-you-donate-land-to-the-government",
@@ -1252,12 +1264,12 @@
   "url": "https://marylandfurbabies.org/donate-land-to-charity/",
   "title": "Donate Land to Charity: Who Accepts It and Who Won't",
   "desc": "Nature Conservancy, Habitat, land trusts and governments all turn down most donated land. See what each one takes, and where land they decline can still go.",
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
   "published": "",
   "h1": "Who accepts donated land, and what to do when they say no.",
   "tag": "",
   "faqs": 5,
-  "words": 1203
+  "words": 1232
  },
  {
   "slug": "donate-land",

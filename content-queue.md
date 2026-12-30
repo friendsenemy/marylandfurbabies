@@ -119,7 +119,7 @@ The daily blog engine publishes the next 5 `todo` rows every weekday (P1 first, 
 | 101 | P1 | can-you-donate-a-house-to-goodwill-or-the-salvation-army | can you donate a house to goodwill | donate-house-to-charity | done |
 | 102 | P1 | can-you-abandon-land-you-no-longer-want | can i give land away / abandon land | donate-land | done |
 | 103 | P1 | donate-a-cemetery-plot-to-charity | donate burial plot to charity | donate-real-estate | done |
-| 104 | P1 | can-you-donate-real-estate-held-in-an-ira | donate real estate from self-directed ira | real-estate-donation-tax-deduction | todo |
+| 104 | P1 | can-you-donate-real-estate-held-in-an-ira | donate real estate from self-directed ira | real-estate-donation-tax-deduction | done |
 | 105 | P1 | can-you-donate-land-to-a-national-park | can you donate land to national parks | donate-land-to-charity | todo |
 | 106 | P2 | donating-property-before-or-during-bankruptcy | donate property before bankruptcy | donate-real-estate | todo |
 | 107 | P2 | donating-a-house-during-a-divorce | donate house during divorce | donate-house-to-charity | todo |

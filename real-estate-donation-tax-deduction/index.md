@@ -4,7 +4,7 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/real-estate-donation-tax-deduction/
-- Last reviewed: 2026-12-24
+- Last reviewed: 2026-12-30
 
 ## The short answer
 
@@ -22,7 +22,7 @@ This is a rough illustration, not tax advice. It assumes the property was held m
 
 **Held one year or less.** The deduction is generally limited to your cost basis, what you paid plus improvements. Our post on [donating property you have owned for less than a year](https://marylandfurbabies.org/blog/donating-property-you-owned-less-than-a-year/) shows how the year is counted and which owners are already past it. When the value has fallen below what you paid, the rule changes again, as explained in [donating property that has lost value](https://marylandfurbabies.org/blog/donating-depreciated-property-to-charity/).
 
-**Inherited property.** Your basis is generally the value at the date of death, and inherited property is treated as held long term, so the deduction is generally fair market value.
+**Inherited property.** Your basis is generally the value at the date of death, and inherited property is treated as held long term, so the deduction is generally fair market value. Property owned by a retirement account follows different rules altogether, covered in [donating real estate held in a self-directed IRA](https://marylandfurbabies.org/blog/can-you-donate-real-estate-held-in-an-ira/).
 
 **Property you depreciated.** For a rental or business property, part of the deduction can be reduced. See [donating a rental property](https://marylandfurbabies.org/donate-rental-property/).
 

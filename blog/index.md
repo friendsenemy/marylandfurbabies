@@ -8,13 +8,17 @@
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 100 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 101 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
 
 ### [Can you donate a cemetery plot or burial plot to charity?](https://marylandfurbabies.org/blog/donate-a-cemetery-plot-to-charity/)
 
 What charities accept · 2026-12-30. A burial plot can be given to charity, but you hold a burial right, not land. See who takes plots, what the cemetery must approve and what you can deduct.
+
+### [Can you donate real estate that is held in a self-directed IRA?](https://marylandfurbabies.org/blog/can-you-donate-real-estate-held-in-an-ira/)
+
+Tax deductions · 2026-12-30. Property inside a self-directed IRA belongs to the IRA, not to you. See the four routes to a charity, what each one costs in tax, and the mistake to avoid.
 
 ### [Can you donate a mortgage note or a land contract to charity, and what does it do to your taxes?](https://marylandfurbabies.org/blog/donate-a-mortgage-note-or-land-contract-to-charity/)
 

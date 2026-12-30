@@ -53,7 +53,7 @@ Our rule is simple: the property has to be worth clearly more than the debts aga
 - **Timeshares.**
 - **Property that owes more than it is worth**, counting mortgages, taxes, liens and dues.
 - **Property with known contamination** or other environmental cleanup liability. Our post on [donating property with environmental issues](/blog/why-charities-decline-contaminated-property/) explains the law behind that rule and the routes that do work.
-- **Property the owner has no legal authority to transfer** and no realistic way to get it.
+- **Property the owner has no legal authority to transfer** and no realistic way to get it. That includes property tied up in a bankruptcy case, for the reasons in [donating property before or during bankruptcy](/blog/donating-property-before-or-during-bankruptcy/).
 
 We tell you quickly and plainly either way, so you can try another route. A burial plot is one example of something that is not real estate in this sense, and our post on [donating a cemetery plot to charity](/blog/donate-a-cemetery-plot-to-charity/) names the groups that do take them. Larger charities call a list like this a gift acceptance policy, and our post on [what a gift acceptance policy means for donated land or a house](/blog/what-is-a-gift-acceptance-policy/) shows how to read one.
 

@@ -121,7 +121,7 @@ The daily blog engine publishes the next 5 `todo` rows every weekday (P1 first, 
 | 103 | P1 | donate-a-cemetery-plot-to-charity | donate burial plot to charity | donate-real-estate | done |
 | 104 | P1 | can-you-donate-real-estate-held-in-an-ira | donate real estate from self-directed ira | real-estate-donation-tax-deduction | done |
 | 105 | P1 | can-you-donate-land-to-a-national-park | can you donate land to national parks | donate-land-to-charity | done |
-| 106 | P2 | donating-property-before-or-during-bankruptcy | donate property before bankruptcy | donate-real-estate | todo |
+| 106 | P2 | donating-property-before-or-during-bankruptcy | donate property before bankruptcy | donate-real-estate | done |
 | 107 | P2 | donating-a-house-during-a-divorce | donate house during divorce | donate-house-to-charity | todo |
 | 108 | P2 | donate-a-house-damaged-by-fire-or-a-disaster | donate fire damaged house | donate-house-to-charity | todo |
 | 109 | P2 | donate-a-house-with-squatters-or-unauthorized-occupants | donate house with squatters | donate-house-to-charity | todo |

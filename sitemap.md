@@ -97,6 +97,7 @@ Maryland Fur Babies Inc is a 501(c)(3) animal rescue (EIN 83-4101673). Every pag
 
 ## Property giving blog
 
+- [Donating Property Before or During Bankruptcy: The Risk](https://marylandfurbabies.org/blog/donating-property-before-or-during-bankruptcy/index.md): A house or lot given to charity before bankruptcy can be taken back by the trustee, and the usual protection for charitable gifts covers cash only.
 - [Can You Donate a Burial Plot to Charity? What Works](https://marylandfurbabies.org/blog/donate-a-cemetery-plot-to-charity/index.md): A burial plot can be given to charity, but you hold a burial right, not land. See who takes plots, what the cemetery must approve and what you can deduct.
 - [Donating Real Estate Held in an IRA: 4 Ways It Works](https://marylandfurbabies.org/blog/can-you-donate-real-estate-held-in-an-ira/index.md): Property inside a self-directed IRA belongs to the IRA, not to you. See the four routes to a charity, what each one costs in tax, and the mistake to avoid.
 - [Can You Donate Land to a National Park? The Boundary Rule](https://marylandfurbabies.org/blog/can-you-donate-land-to-a-national-park/index.md): The National Park Service can accept donated land only inside or touching a park's boundary. See the limits, the steps, the tax side and other options.

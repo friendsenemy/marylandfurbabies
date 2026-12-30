@@ -9,7 +9,7 @@
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 4892
+  "words": 4935
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -780,6 +780,18 @@
   "words": 1508
  },
  {
+  "slug": "blog/donating-a-house-during-a-divorce",
+  "url": "https://marylandfurbabies.org/blog/donating-a-house-during-a-divorce/",
+  "title": "Donating a House During a Divorce: Timing and Taxes",
+  "desc": "A divorcing couple can give a house to charity, but both must agree, timing changes who deducts what, and selling a main home is often the better tax result.",
+  "updated": "2026-12-30",
+  "published": "2026-12-30",
+  "h1": "Can you donate a house to charity during a divorce?",
+  "tag": "Houses",
+  "faqs": 4,
+  "words": 1777
+ },
+ {
   "slug": "blog/donating-a-parents-house-and-the-medicaid-look-back",
   "url": "https://marylandfurbabies.org/blog/donating-a-parents-house-and-the-medicaid-look-back/",
   "title": "Donating a Parent's House and the Medicaid Look-Back",
@@ -1252,12 +1264,12 @@
   "url": "https://marylandfurbabies.org/donate-house-to-charity/",
   "title": "Donate a House to Charity: How It Works in 2026",
   "desc": "How to donate a house to charity: who accepts houses, what Habitat, churches and fire departments actually do with them, the steps, and the tax deduction.",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "published": "",
   "h1": "How to donate a house to charity.",
   "tag": "",
   "faqs": 5,
-  "words": 1264
+  "words": 1293
  },
  {
   "slug": "donate-inherited-house",

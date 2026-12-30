@@ -8,13 +8,17 @@
 
 ## The short answer
 
-This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 103 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
+This blog answers one real question per post about donating real estate to charity, from tax deadlines to what happens to a house after you give it. There are 104 posts so far, newest first. To start a gift, use the [real estate donation page](https://marylandfurbabies.org/donate-real-estate/).
 
 ## All posts
 
 ### [Can you donate property to charity before or during bankruptcy?](https://marylandfurbabies.org/blog/donating-property-before-or-during-bankruptcy/)
 
 How it works · 2026-12-30. A house or lot given to charity before bankruptcy can be taken back by the trustee, and the usual protection for charitable gifts covers cash only.
+
+### [Can you donate a house to charity during a divorce?](https://marylandfurbabies.org/blog/donating-a-house-during-a-divorce/)
+
+Houses · 2026-12-30. A divorcing couple can give a house to charity, but both must agree, timing changes who deducts what, and selling a main home is often the better tax result.
 
 ### [Can you donate a cemetery plot or burial plot to charity?](https://marylandfurbabies.org/blog/donate-a-cemetery-plot-to-charity/)
 

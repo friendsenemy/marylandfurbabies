@@ -4,7 +4,7 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/donate-house-to-charity/
-- Last reviewed: 2026-12-29
+- Last reviewed: 2026-12-30
 
 ## The short answer
 
@@ -76,7 +76,7 @@ No. A donation is a gift. If you need some cash from the house, a bargain sale, 
 
 ### How long does it take to donate a house?
 
-With one owner and clear title, a few weeks. An estate, several owners or a title problem adds time.
+With one owner and clear title, a few weeks. An estate, several owners or a title problem adds time. So does an open divorce case, and our post on [donating a house during a divorce](https://marylandfurbabies.org/blog/donating-a-house-during-a-divorce/) explains when a couple can make the gift and who deducts it.
 
 ### Can I choose what the money is used for?
 

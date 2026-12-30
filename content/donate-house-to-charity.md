@@ -7,7 +7,7 @@ intro: Giving away a house is simpler than selling one, but only if you pick a c
 crumb: Donate a house
 parent: Donate real estate|/donate-real-estate/
 source_page: house
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ## The short answer
@@ -79,7 +79,7 @@ No. A donation is a gift. If you need some cash from the house, a bargain sale, 
 
 ### How long does it take to donate a house?
 
-With one owner and clear title, a few weeks. An estate, several owners or a title problem adds time.
+With one owner and clear title, a few weeks. An estate, several owners or a title problem adds time. So does an open divorce case, and our post on [donating a house during a divorce](/blog/donating-a-house-during-a-divorce/) explains when a couple can make the gift and who deducts it.
 
 ### Can I choose what the money is used for?
 

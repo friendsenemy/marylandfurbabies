@@ -4,12 +4,12 @@
   "url": "https://marylandfurbabies.org/blog/",
   "title": "Property Giving Blog | Maryland Fur Babies",
   "desc": "Plain answers about donating a house, land or other real estate to charity: deadlines, mortgages, appraisals, taxes and what charities really accept.",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "published": "",
   "h1": "The property giving blog.",
   "tag": "",
   "faqs": 0,
-  "words": 4718
+  "words": 4765
  },
  {
   "slug": "blog/are-gifts-to-charity-subject-to-gift-tax",
@@ -262,6 +262,18 @@
   "tag": "Paperwork",
   "faqs": 4,
   "words": 1798
+ },
+ {
+  "slug": "blog/donate-a-cemetery-plot-to-charity",
+  "url": "https://marylandfurbabies.org/blog/donate-a-cemetery-plot-to-charity/",
+  "title": "Can You Donate a Burial Plot to Charity? What Works",
+  "desc": "A burial plot can be given to charity, but you hold a burial right, not land. See who takes plots, what the cemetery must approve and what you can deduct.",
+  "updated": "2026-12-30",
+  "published": "2026-12-30",
+  "h1": "Can you donate a cemetery plot or burial plot to charity?",
+  "tag": "What charities accept",
+  "faqs": 4,
+  "words": 1703
  },
  {
   "slug": "blog/donate-a-closed-church-building",
@@ -1252,12 +1264,12 @@
   "url": "https://marylandfurbabies.org/donate-real-estate/",
   "title": "Donate Real Estate to Charity | Help Rescue Animals",
   "desc": "Donate a house, land or commercial property to Maryland Fur Babies, a 501(c)(3) animal rescue. Any U.S. state, title problems considered. Here is how it works.",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "published": "",
   "h1": "Donate real estate and turn it into care for rescued animals.",
   "tag": "",
   "faqs": 8,
-  "words": 2704
+  "words": 2738
  },
  {
   "slug": "donate-real-estate/alabama",

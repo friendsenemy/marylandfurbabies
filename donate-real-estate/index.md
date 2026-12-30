@@ -4,7 +4,7 @@
 
 - Organization: Maryland Fur Babies Inc, 501(c)(3) public charity, EIN 83-4101673
 - Web page: https://marylandfurbabies.org/donate-real-estate/
-- Last reviewed: 2026-12-29
+- Last reviewed: 2026-12-30
 
 ## The short answer
 
@@ -53,7 +53,7 @@ Our rule is simple: the property has to be worth clearly more than the debts aga
 - **Property with known contamination** or other environmental cleanup liability. Our post on [donating property with environmental issues](https://marylandfurbabies.org/blog/why-charities-decline-contaminated-property/) explains the law behind that rule and the routes that do work.
 - **Property the owner has no legal authority to transfer** and no realistic way to get it.
 
-We tell you quickly and plainly either way, so you can try another route. Larger charities call a list like this a gift acceptance policy, and our post on [what a gift acceptance policy means for donated land or a house](https://marylandfurbabies.org/blog/what-is-a-gift-acceptance-policy/) shows how to read one.
+We tell you quickly and plainly either way, so you can try another route. A burial plot is one example of something that is not real estate in this sense, and our post on [donating a cemetery plot to charity](https://marylandfurbabies.org/blog/donate-a-cemetery-plot-to-charity/) names the groups that do take them. Larger charities call a list like this a gift acceptance policy, and our post on [what a gift acceptance policy means for donated land or a house](https://marylandfurbabies.org/blog/what-is-a-gift-acceptance-policy/) shows how to read one.
 
 ## How a real estate donation works
 

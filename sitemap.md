@@ -97,6 +97,7 @@ Maryland Fur Babies Inc is a 501(c)(3) animal rescue (EIN 83-4101673). Every pag
 
 ## Property giving blog
 
+- [Can You Donate a Burial Plot to Charity? What Works](https://marylandfurbabies.org/blog/donate-a-cemetery-plot-to-charity/index.md): A burial plot can be given to charity, but you hold a burial right, not land. See who takes plots, what the cemetery must approve and what you can deduct.
 - [Can You Donate a Mortgage Note or Land Contract?](https://marylandfurbabies.org/blog/donate-a-mortgage-note-or-land-contract-to-charity/index.md): A seller-financed note or land contract can be given to charity, but the gift makes you report the gain you had been spreading out. See the math and options.
 - [Can You Donate a House With a Reverse Mortgage?](https://marylandfurbabies.org/blog/donate-a-house-with-a-reverse-mortgage/index.md): A house with a reverse mortgage can be donated only if it is worth clearly more than the loan. See what the deed triggers, the tax math, and the heirs' clock.
 - [Deconstructing a House and Donating the Materials](https://marylandfurbabies.org/blog/deconstruct-a-house-and-donate-the-building-materials/index.md): Taking a house apart and donating the lumber, cabinets and fixtures can earn a deduction, but a federal court denied a $675,000 claim. See what went wrong.

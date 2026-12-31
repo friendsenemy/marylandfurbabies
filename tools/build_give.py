@@ -23,7 +23,7 @@ GTAG = """<!-- Google tag (gtag.js) - Google Ads AW-17659713729 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17659713729"></script>
 <script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
-gtag('js',new Date());gtag('config','AW-17659713729');
+gtag('js',new Date());gtag('config','AW-17659713729');gtag('config','G-85K1KG6R5Z');
 </script>"""
 
 HEADER = """<div class="stripe"></div>
